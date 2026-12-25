@@ -2,7 +2,7 @@
 
 ## App details
 - **App name** (30 chars max): Storyleaf: Read in 4 Languages
-- **Package name:** com.storyleaf.app
+- **Package name:** com.simplifiedmachine.storyleaf
 - **Category:** Education
 - **Tags:** Language learning, Reading
 - **Contains ads:** No

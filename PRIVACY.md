@@ -2,7 +2,7 @@
 
 Last updated: December 24, 2026
 
-This policy covers two Android apps, Windless (com.stillwater.app) and Storyleaf (com.storyleaf.app), published by simplifiedmachine ("we").
+This policy covers two Android apps, Windless (com.simplifiedmachine.windless) and Storyleaf (com.simplifiedmachine.storyleaf), published by simplifiedmachine ("we").
 
 ## Summary
 Neither app collects, stores on a server, sells or shares any personal data. There are no accounts, ads, analytics or tracking.
