@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Storyleaf</title>
+<style>
+@font-face{font-family:Newsreader;src:url(fonts/newsreader-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Newsreader;src:url(fonts/newsreader-latin-500-normal.woff2) format("woff2");font-weight:500 600;font-display:swap}
+@font-face{font-family:Newsreader;src:url(fonts/newsreader-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--bg:#f7f3ec;--card:#fffdf9;--ink:#1f1d1a;--mute:#6f6a62;--line:#e7e0d4;--soft:#efe8dc;--acc:#c4643c;--accs:#f6e4da;--learn:#f2c94c;--known:#3bbf7a;--shadow:0 1px 2px rgba(40,30,10,.05),0 8px 24px rgba(40,30,10,.06)}
+[data-lang=zh]{--acc:#2f7d6b;--accs:#dcefe9}
+[data-lang=ja]{--acc:#3c4f8f;--accs:#e1e6f5}
+[data-lang=ko]{--acc:#8a4f7d;--accs:#f1e2ee}
+[data-theme=dark]{--bg:#151413;--card:#1f1d1b;--ink:#ece7df;--mute:#9d968b;--line:#2f2c29;--soft:#262421;--accs:#2c2622;--shadow:none}
+[data-theme=dark][data-lang=es]{--acc:#e08a63}[data-theme=dark][data-lang=zh]{--acc:#5fb39d;--accs:#1f2a27}[data-theme=dark][data-lang=ja]{--acc:#8ea0e0;--accs:#22263a}[data-theme=dark][data-lang=ko]{--acc:#c98dbb;--accs:#2c2230}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500;margin:0;letter-spacing:-.01em}
+.serif{font-family:Newsreader,Georgia,serif}
+.mute{color:var(--mute)}.small{font-size:13px}
+.wrap{max-width:640px;margin:0 auto;padding:0 18px}
+.top{position:sticky;top:0;z-index:20;background:var(--bg);display:flex;align-items:center;gap:10px;padding:12px 16px 10px;padding-top:calc(12px + env(safe-area-inset-top))}
+.brand{font-family:Newsreader,serif;font-size:20px;font-weight:500;flex:0 0 auto}
+.brand i{color:var(--acc);font-style:normal}
+.langs{flex:1;display:flex;justify-content:center}
+.seg{display:flex;background:var(--soft);border-radius:999px;padding:3px}
+.seg button{padding:6px 12px;border-radius:999px;font-size:14px;font-weight:500;color:var(--mute);min-width:40px}
+.seg button.on{background:var(--card);color:var(--ink);box-shadow:var(--shadow)}
+.icon{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:var(--mute)}
+.icon svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.view{display:none}.view.on{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow)}
+.pad{padding:18px}
+.lab{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);font-weight:500}
+.btn{background:var(--acc);color:#fff;border-radius:999px;padding:12px 20px;font-weight:600;font-size:15px}
+[data-theme=dark] .btn{color:#151413}
+.btn.ghost{background:var(--soft);color:var(--ink)}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;font-size:14px}
+.chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
+[data-theme=dark] .chip.on{color:#151413}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+/* home */
+.hello{padding:8px 0 16px}.hello h1{font-size:34px;line-height:1.1;margin-top:4px}
+.goal{display:flex;align-items:center;gap:18px}
+.ring{width:92px;height:92px;flex:0 0 auto;position:relative}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:8}
+.ring .bg{stroke:var(--soft)}.ring .fg{stroke:var(--acc);stroke-linecap:round;transition:stroke-dashoffset .6s ease}
+.ring b{position:absolute;inset:0;display:grid;place-content:center;text-align:center;font-family:Newsreader,serif;font-size:26px;font-weight:500;line-height:1}
+.ring b small{display:block;font:500 11px Inter,sans-serif;color:var(--mute);margin-top:3px}
+.week{display:flex;gap:6px;margin-top:10px}
+.week i{width:22px;height:22px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-style:normal;font-size:10px;color:var(--mute)}
+.week i.d{background:var(--acc);color:#fff}.week i.t{outline:2px solid var(--acc);outline-offset:1px}
+.hero{overflow:hidden;margin-top:14px}
+.cover{height:150px;display:grid;place-items:center;font-size:64px;position:relative}
+.cover .lv{position:absolute;top:12px;left:12px;background:rgba(255,255,255,.75);color:#2a2620;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px}
+.hero h2{font-size:26px;line-height:1.15;margin:6px 0 2px}
+.row2{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.mini{display:flex;align-items:center;gap:14px;padding:14px 16px;margin-top:12px;width:100%;text-align:left}
+.mini .ic{width:44px;height:44px;border-radius:14px;background:var(--accs);display:grid;place-items:center;font-size:22px;flex:0 0 auto}
+.mini b{display:block;font-weight:600}.arrow{margin-left:auto;color:var(--mute);font-size:22px}
+/* library */
+.filters{margin:6px 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sc{overflow:hidden;text-align:left;display:flex;flex-direction:column}
+.sc .cover{height:104px;font-size:44px}
+.sc .in{padding:12px 12px 14px;display:flex;flex-direction:column;gap:2px;flex:1}
+.sc h3{font-size:18px;line-height:1.2}
+.sc .en{font-size:13px;color:var(--mute);line-height:1.3}
+.sc .meta{font-size:12px;color:var(--mute);margin-top:auto;padding-top:8px}
+.bar{height:4px;background:var(--soft);border-radius:4px;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--acc)}
+.done-tag{position:absolute;top:10px;right:10px;background:var(--known);color:#fff;font-size:11px;font-weight:600;padding:3px 8px;border-radius:999px}
+/* reader */
+#v-read{padding-bottom:120px}
+.rhead{display:flex;align-items:center;gap:6px;padding:4px 0 6px}
+.rhead .sp{flex:1}
+.tool{height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:13px;font-weight:500;display:flex;align-items:center;gap:6px}
+.tool.on{background:var(--accs);border-color:transparent;color:var(--acc)}
+.rtitle{margin:12px 0 4px}.rtitle h1{font-size:30px;line-height:1.15}
+.text{font-size:var(--fs,21px);line-height:1.9;margin-top:18px}
+.text[lang=es]{font-family:Newsreader,Georgia,serif;font-size:calc(var(--fs,21px) + 2px);line-height:1.7}
+.text[lang=ja],.text[lang=zh],.text[lang=ko]{font-family:"Noto Sans CJK JP","Noto Sans JP","Noto Sans CJK","Noto Sans KR","Noto Sans SC",system-ui,sans-serif}
+.text[lang=zh-CN]{line-height:2.1}
+.text[lang=ko]{word-break:keep-all;line-height:1.85}
+.sent{border-radius:8px;transition:background .3s;padding:2px 0}
+.sent.cur{background:var(--accs)}
+.text.tr .sent{display:block;margin-bottom:14px}
+.tr-en{display:none;font:15px/1.45 Inter,sans-serif;color:var(--mute);margin-top:2px}
+.text.tr .tr-en{display:block}
+.w{border-radius:5px;cursor:pointer;transition:background .15s}
+.w.l{background:linear-gradient(transparent 62%,color-mix(in srgb,var(--learn) 55%,transparent) 0)}
+.w.sel{background:var(--accs);box-shadow:0 0 0 2px var(--accs)}
+ruby{ruby-align:center}rt{font-size:.5em;color:var(--mute);font-family:Inter,"Noto Sans CJK JP",sans-serif;letter-spacing:0}
+.text:not(.rb) rt{display:none}
+.endcard{margin-top:28px}
+.q{margin-top:16px}.q p{font-weight:500;margin:0 0 8px}
+.opt{display:block;width:100%;text-align:left;padding:12px 14px;border:1px solid var(--line);border-radius:14px;margin-top:8px;background:var(--card)}
+.opt.ok{border-color:var(--known);background:color-mix(in srgb,var(--known) 14%,var(--card))}
+.opt.no{border-color:#d95b4a;background:color-mix(in srgb,#d95b4a 12%,var(--card))}
+.wl{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.wl span{background:var(--soft);border-radius:10px;padding:6px 10px;font-size:15px}
+/* popup */
+.pop{position:absolute;z-index:50;width:min(300px,calc(100vw - 24px));background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 40px rgba(0,0,0,.18);overflow:hidden;display:none;animation:pop .14s ease}
+@keyframes pop{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+.pop.on{display:block}
+.pop .pin{padding:14px 16px 12px}
+.pop .hw{display:flex;align-items:center;gap:10px}
+.pop .hw b{font-size:24px;font-weight:600;line-height:1.2}
+.pop .say{width:34px;height:34px;border-radius:50%;background:var(--accs);color:var(--acc);display:grid;place-items:center;flex:0 0 auto}
+.pop .say svg{width:18px;height:18px;fill:currentColor}
+.pop .rd{color:var(--acc);font-size:15px;margin-top:2px}
+.pop .mn{font-size:16px;margin-top:6px;line-height:1.35}
+.pop .nt{font-size:13px;color:var(--mute);margin-top:6px;line-height:1.4}
+.pop .bd{margin-top:8px;display:flex;flex-direction:column;gap:3px}
+.pop .bd span{font-size:13px;background:var(--soft);border-radius:8px;padding:4px 8px}
+.pop .tg{margin-top:10px;font-size:13px;display:flex;align-items:center;gap:8px;color:var(--mute)}
+.sw{width:36px;height:22px;border-radius:999px;background:var(--line);position:relative;flex:0 0 auto;transition:background .2s}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .2s}
+.sw.on{background:var(--acc)}.sw.on::after{transform:translateX(14px)}
+.pop .acts{display:grid;grid-template-columns:1fr 1fr}
+.pop .acts button{padding:13px;font-weight:600;font-size:15px}
+.pop .acts .k{background:color-mix(in srgb,var(--known) 85%,#000 0%);color:#fff}
+.pop .acts .le{background:var(--learn);color:#3a2f05}
+.pop .acts button.cur{box-shadow:inset 0 -4px 0 rgba(0,0,0,.25)}
+.pop .arr{position:absolute;width:14px;height:14px;background:var(--card);border:1px solid var(--line);transform:rotate(45deg)}
+/* player */
+.player{position:fixed;left:0;right:0;bottom:calc(70px + env(safe-area-inset-bottom));z-index:30;display:none;padding:0 12px}
+.player.on{display:block}
+.pl{max-width:620px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:0 8px 30px rgba(0,0,0,.14);padding:10px 12px;display:flex;align-items:center;gap:8px}
+.pl .pp{width:46px;height:46px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;flex:0 0 auto}
+[data-theme=dark] .pl .pp{color:#151413}
+.pl svg{width:20px;height:20px;fill:currentColor}
+.pl .nb{width:36px;height:36px;display:grid;place-items:center;color:var(--mute)}
+.pl .info{flex:1;min-width:0;font-size:13px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pl .spd{font-size:13px;font-weight:600;border:1px solid var(--line);border-radius:999px;padding:6px 10px}
+/* words */
+.tabs2{display:flex;background:var(--soft);border-radius:14px;padding:4px;margin:8px 0 14px}
+.tabs2 button{flex:1;padding:9px;border-radius:10px;font-weight:500;color:var(--mute);font-size:14px}
+.tabs2 button.on{background:var(--card);color:var(--ink);box-shadow:var(--shadow)}
+.wrow{display:flex;align-items:center;gap:12px;padding:12px 4px;border-bottom:1px solid var(--line)}
+.wrow b{font-size:19px;font-weight:600;min-width:72px}
+.wrow .m{flex:1;font-size:14px;color:var(--mute);line-height:1.35}
+.wrow .r{color:var(--acc);font-size:13px;display:block}
+.wrow .x{font-size:12px;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+.flash{min-height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:26px}
+.flash .fw{font-size:44px;font-weight:600;line-height:1.2}
+.flash .fr{color:var(--acc);font-size:18px;margin-top:8px}
+.flash .fm{font-size:18px;margin-top:12px}
+.flash .fs{font-size:14px;color:var(--mute);margin-top:12px;font-style:italic}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.stat{padding:14px}.stat b{display:block;font-family:Newsreader,serif;font-size:28px;font-weight:500}
+.set{padding:16px 18px;margin-top:12px}.set h3{font-size:20px;margin-bottom:8px}
+input[type=time]{font:16px Inter,sans-serif;color:var(--ink);background:var(--soft);border:0;border-radius:12px;padding:10px 12px}
+input[type=range]{width:100%;accent-color:var(--acc)}
+.empty{padding:40px 20px;text-align:center;color:var(--mute)}
+/* nav */
+nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:25;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);display:flex;padding-bottom:env(safe-area-inset-bottom)}
+nav.tabs a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 0 10px;font-size:11.5px;color:var(--mute);text-decoration:none;font-weight:500}
+nav.tabs a.on{color:var(--acc)}
+nav.tabs svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.badge{display:inline-block;min-width:18px;height:18px;border-radius:9px;background:var(--acc);color:#fff;font-size:11px;line-height:18px;text-align:center;padding:0 5px;margin-left:4px;font-weight:600}
+/* onboarding */
+.onb{position:fixed;inset:0;z-index:80;background:var(--bg);display:none;overflow:auto}
+.onb.on{display:block}
+.onb .in{max-width:480px;margin:0 auto;padding:calc(48px + env(safe-area-inset-top)) 24px 40px;display:flex;flex-direction:column;gap:16px}
+.onb h1{font-size:36px;line-height:1.1}
+.lgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.lgrid div{padding:14px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.lgrid b{display:block;font-size:20px;font-family:Newsreader,serif;font-weight:500}
+.toast{position:fixed;left:50%;top:calc(70px + env(safe-area-inset-top));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:14px;z-index:90;opacity:0;transition:opacity .25s;pointer-events:none}
+.toast.on{opacity:1}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">Story<i>leaf</i></div>
+  <div class="langs"><div class="seg" id="langSeg"></div></div>
+  <button class="icon" id="tBtn" data-act="theme" aria-label="Light or dark"></button>
+</header>
+
+<main class="wrap">
+  <section class="view" id="v-home">
+    <div class="hello"><div class="lab" id="hDate"></div><h1 id="hGreet"></h1></div>
+    <div class="card pad goal">
+      <div class="ring"><svg viewBox="0 0 100 100"><circle class="bg" cx="50" cy="50" r="42"/><circle class="fg" id="ringFg" cx="50" cy="50" r="42" stroke-dasharray="264" stroke-dashoffset="264"/></svg><b><span id="gMin">0</span><small id="gOf">of 10 min</small></b></div>
+      <div><div class="lab">Today</div><div class="serif" style="font-size:20px;line-height:1.25;margin-top:2px" id="gMsg"></div><div class="week" id="week"></div></div>
+    </div>
+    <div id="heroBox"></div>
+    <div id="homeMore"></div>
+  </section>
+
+  <section class="view" id="v-library">
+    <div class="hello" style="padding-bottom:4px"><div class="lab" id="libLev"></div><h1 id="libTitle">Stories</h1></div>
+    <div class="chips filters" id="libF"></div>
+    <div class="grid" id="libGrid"></div>
+  </section>
+
+  <section class="view" id="v-read"></section>
+
+  <section class="view" id="v-words">
+    <div class="hello" style="padding-bottom:4px"><div class="lab" id="wLev"></div><h1>Your words</h1></div>
+    <div class="tabs2" id="wTabs"></div>
+    <div id="wBody"></div>
+  </section>
+
+  <section class="view" id="v-you">
+    <div class="hello" style="padding-bottom:8px"><h1>Progress</h1></div>
+    <div class="stats" id="stats"></div>
+    <div class="card set"><h3>By language</h3><div id="perLang"></div></div>
+    <div class="card set"><h3>Daily goal</h3><div class="chips" id="goalChips"></div></div>
+    <div class="card set"><h3>Reading</h3>
+      <div class="mute small" style="margin-bottom:6px">Text size</div>
+      <input type="range" id="fsRange" min="17" max="28" step="1">
+      <div class="mute small" style="margin:12px 0 6px">Listening speed</div><div class="chips" id="spdChips"></div>
+    </div>
+    <div class="card set" id="remCard"><h3>Daily reminder</h3>
+      <div class="row2"><span class="mute small">Time</span><input type="time" id="rTime" value="20:00"></div>
+      <div class="row2" style="margin-top:12px"><span class="small" id="rState"></span><button class="btn ghost" data-act="rtoggle" id="rBtn">Turn on</button></div>
+      <button class="chip" data-act="rtest" style="margin-top:12px">Send a test notification</button>
+    </div>
+    <p class="mute small" style="text-align:center;margin:22px 0">Stories written for Storyleaf. Classic tales are retold from public-domain folklore and literature. Voices: Supertonic 3 (Spanish, Japanese, Korean) and Kokoro (Mandarin), recorded offline.</p>
+  </section>
+</main>
+
+<div class="pop" id="pop"><div class="arr" id="popArr"></div><div id="popIn"></div></div>
+
+<div class="player" id="player"><div class="pl">
+  <button class="nb" data-act="pprev" aria-label="Previous sentence"><svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+  <button class="pp" data-act="pplay" id="ppBtn" aria-label="Play"></button>
+  <button class="nb" data-act="pnext" aria-label="Next sentence"><svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+  <div class="info" id="plInfo"></div>
+  <button class="spd" data-act="pspd" id="spdBtn">1×</button>
+</div></div>
+
+<nav class="tabs">
+  <a href="#home" data-v="home"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg>Today</a>
+  <a href="#library" data-v="library"><svg viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H10a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4zM20 5.5A1.5 1.5 0 0 0 18.5 4H14a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/></svg>Stories</a>
+  <a href="#words" data-v="words"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="13" height="15" rx="2"/><path d="M8 3h10a2 2 0 0 1 2 2v12"/></svg><span>Words<span id="navBadge"></span></span></a>
+  <a href="#you" data-v="you"><svg viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Progress</a>
+</nav>
+
+<div class="onb" id="onb"><div class="in" id="onbIn"></div></div>
+<div class="toast" id="toast"></div>
+
+<script src="data.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const A=window.Android||null;
+const key=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const LANGS={es:{n:"Español",s:"ES",lv:"A2",html:"es",hi:["Buenos días","Buenas tardes","Buenas noches"]},zh:{n:"中文",s:"中",lv:"HSK 1",html:"zh-CN",hi:["早上好","下午好","晚上好"]},ja:{n:"日本語",s:"日",lv:"N2",html:"ja",hi:["おはようございます","こんにちは","こんばんは"]},ko:{n:"한국어",s:"한",lv:"TOPIK 2",html:"ko",hi:["좋은 아침이에요","안녕하세요","좋은 저녁이에요"]}};
+const EMO={bakery:"🥐",suitcase:"🧳",bus:"🚌",marigold:"🌼",windmill:"🌾",cinema:"🎞️",cat:"🐈",cake:"🎂",classroom:"✏️",rain:"☔",city:"🏯",parrot:"🦜",cafe:"☕",station:"🚉",sea:"🐢",store:"🍙",snow:"❄️",kitchen:"🍲",market:"🍎",swallow:"🐦",subway:"🚇",moon:"🌙",kimchi:"🥬"};
+const GRAD=[["#f6d8c4","#f2b9a0"],["#d9e8d8","#b8d5c2"],["#dce2f3","#b9c4e8"],["#f1dcea","#e2bdd6"],["#f4ead0","#e8d39d"],["#d6e9ee","#a9d1dc"],["#efe0d0","#dcc0a3"],["#e3dcf1","#c7b8e6"]];
+let S={lang:"es",log:{},prog:{},words:{},goal:10,fs:21,spd:1,tr:{},rb:{ja:false,zh:false},onb:0};
+try{const r=localStorage.getItem("storyleaf");if(r)S=Object.assign(S,JSON.parse(r))}catch(e){}
+for(const l in LANGS){S.prog[l]=S.prog[l]||{};S.words[l]=S.words[l]||{}}
+const save=()=>{try{localStorage.setItem("storyleaf",JSON.stringify(S))}catch(e){}};
+let L,D,ST;
+function useLang(l){S.lang=l;L=l;D=SL[l].dict;ST=SL[l].stories;document.documentElement.dataset.lang=l;save()}
+useLang(S.lang in LANGS?S.lang:"es");
+function hash(s){let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))|0;return Math.abs(h)}
+function coverHTML(st,lv){const g=GRAD[hash(st.id)%GRAD.length];return `<div class="cover" style="background:linear-gradient(135deg,${g[0]},${g[1]})">${lv?`<span class="lv">${lv}</span>`:""}<span>${EMO[st.sc]||"📖"}</span></div>`}
+const mins=st=>Math.max(3,Math.round(st.lines.reduce((a,l)=>a+l.w.length,0)/(L==="es"?55:L==="zh"?40:45)));
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("on"),1600)}
+/* ---------- time tracking ---------- */
+let readingOn=false,lastT=performance.now();
+setInterval(()=>{const n=performance.now(),dt=(n-lastT)/1000;lastT=n;if(readingOn&&!document.hidden&&dt<5){const k=key(new Date());const e=S.log[k]||(S.log[k]={s:0,l:{}});e.s+=dt;e.l[L]=(e.l[L]||0)+dt;if(Math.round(e.s)%10===0)save()}},1000);
+const todayMin=()=>Math.floor(((S.log[key(new Date())]||{}).s||0)/60);
+function streak(){const d=new Date();const ok=k=>(S.log[k]||{}).s>=60;if(!ok(key(d)))d.setDate(d.getDate()-1);let n=0;while(ok(key(d))){n++;d.setDate(d.getDate()-1)}return n}
+/* ---------- words / SRS ---------- */
+const IV=[0,1,2,4,8,16];
+const W=()=>S.words[L];
+function setWord(k,st){const w=W();if(st==="learn"){w[k]={s:"learn",b:0,due:Date.now(),t:Date.now()}}else if(st==="known"){w[k]={s:"known",t:Date.now()}}else delete w[k];save();paintMarks();renderBadge()}
+const dueList=()=>Object.entries(W()).filter(([k,v])=>v.s==="learn"&&v.due<=Date.now()&&D[k]).map(([k])=>k);
+function renderBadge(){const n=dueList().length;$("#navBadge").innerHTML=n?`<span class="badge">${n}</span>`:""}
+/* ---------- audio ---------- */
+const AU=new Audio();AU.preload="auto";
+function playSrc(h,rate){try{AU.pause();AU.src="audio/"+h+".ogg";AU.playbackRate=rate||1;const p=AU.play();if(p&&p.catch)p.catch(()=>{})}catch(e){}}
+/* ---------- render: home ---------- */
+function nextStory(){const p=S.prog[L];const ip=ST.find(s=>p[s.id]&&!p[s.id].done);return ip||ST.find(s=>!p[s.id])||ST[0]}
+function renderHome(){const now=new Date(),h=now.getHours();
+ $("#hDate").textContent=now.toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"})+" · "+LANGS[L].n+" "+LANGS[L].lv;
+ $("#hGreet").textContent=LANGS[L].hi[h<12?0:h<18?1:2];
+ const m=todayMin(),g=S.goal;$("#gMin").textContent=m;$("#gOf").textContent="of "+g+" min";$("#ringFg").style.strokeDashoffset=264*(1-Math.min(1,m/g));
+ const sk=streak();$("#gMsg").textContent=m>=g?"Goal reached. Lovely work.":m>0?(g-m)+" more minutes to go":"A few pages a day adds up.";
+ const mon=new Date(now);mon.setDate(now.getDate()-((now.getDay()+6)%7));let w="";for(let i=0;i<7;i++){const d=new Date(mon);d.setDate(mon.getDate()+i);const k=key(d);w+=`<i class="${(S.log[k]||{}).s>=60?"d":""} ${k===key(now)?"t":""}">${"MTWTFSS"[i]}</i>`}
+ $("#week").innerHTML=w+(sk?`<span class="small mute" style="margin-left:6px;align-self:center">🔥 ${sk}</span>`:"");
+ const st=nextStory(),p=S.prog[L][st.id],pc=p?Math.round((p.line||0)/st.lines.length*100):0;
+ $("#heroBox").innerHTML=`<button class="card hero" data-act="open" data-id="${st.id}" style="width:100%;text-align:left">${coverHTML(st,LANGS[L].lv)}<div class="pad"><div class="lab">${p&&!p.done?"Continue reading":"Next story"} · ${esc(st.g)} · ${mins(st)} min</div><h2 lang="${LANGS[L].html}">${esc(st.t)}</h2><div class="mute">${esc(st.en)}</div>${p&&!p.done?`<div class="bar"><i style="width:${pc}%"></i></div>`:""}<div class="row2" style="margin-top:14px"><span class="mute small">${ST.filter(s=>(S.prog[L][s.id]||{}).done).length} of ${ST.length} stories finished</span><span class="btn">${p&&!p.done?"Continue":"Start"}</span></div></div></button>`;
+ const due=dueList().length,learn=Object.values(W()).filter(v=>v.s==="learn").length;
+ $("#homeMore").innerHTML=`<button class="card mini" data-act="go" data-h="words" data-rev="1"><span class="ic">🃏</span><span><b>${due?due+" words to review":"Word review"}</b><span class="mute small">${learn?learn+" words you're learning":"Tap words while reading and choose Learn"}</span></span><span class="arrow">›</span></button><button class="card mini" data-act="go" data-h="library"><span class="ic">📚</span><span><b>All ${LANGS[L].n} stories</b><span class="mute small">${ST.length} stories at ${LANGS[L].lv}</span></span><span class="arrow">›</span></button>`;
+}
+/* ---------- library ---------- */
+let libF="all";
+function renderLib(){$("#libLev").textContent=LANGS[L].n+" · "+LANGS[L].lv;$("#libTitle").textContent=ST.length+" stories";
+ $("#libF").innerHTML=[["all","All"],["new","New"],["prog","In progress"],["done","Finished"]].map(([k,n])=>`<button class="chip ${libF===k?"on":""}" data-act="libf" data-f="${k}">${n}</button>`).join("");
+ const p=S.prog[L];const list=ST.filter(s=>libF==="all"||(libF==="new"&&!p[s.id])||(libF==="prog"&&p[s.id]&&!p[s.id].done)||(libF==="done"&&p[s.id]&&p[s.id].done));
+ $("#libGrid").innerHTML=list.length?list.map(s=>{const q=p[s.id];return `<button class="card sc" data-act="open" data-id="${s.id}" style="position:relative">${coverHTML(s)}${q&&q.done?'<span class="done-tag">Read</span>':""}<div class="in"><h3 lang="${LANGS[L].html}">${esc(s.t)}</h3><div class="en">${esc(s.en)}</div><div class="meta">${esc(s.g)} · ${mins(s)} min</div>${q&&!q.done?`<div class="bar"><i style="width:${Math.round((q.line||0)/s.lines.length*100)}%"></i></div>`:""}</div></button>`}).join(""):`<div class="empty" style="grid-column:1/-1">Nothing here yet.</div>`;
+}
+/* ---------- reader ---------- */
+let cur=null,pi=-1,playing=false;
+function wHTML(t,li,wi){if(t.length===1)return esc(t[0]);const s=esc(t[0]),r=t[2];const ws=W()[t[1]];const cls="w"+(ws&&ws.s==="learn"?" l":"");
+ const inner=r&&(L==="ja"||L==="zh")?`<ruby>${s}<rt>${esc(r)}</rt></ruby>`:s;return `<span class="${cls}" data-k="${esc(t[1])}" data-li="${li}" data-wi="${wi}">${inner}</span>`}
+function renderRead(id){const st=ST.find(s=>s.id===id);if(!st){go("library");return}cur=st;pi=-1;stopPlay();
+ const p=S.prog[L][id]||(S.prog[L][id]={line:0,t:Date.now()});save();
+ const tr=!!S.tr[L],rb=!!S.rb[L],sp=L==="ja"||L==="zh";
+ const body=st.lines.map((l,li)=>`<span class="sent" data-li="${li}">${l.w.map((t,wi)=>wHTML(t,li,wi)).join(L==="es"||L==="ko"?"":"")}<span class="tr-en">${esc(l.en)}</span></span>`).join(L==="es"||L==="ko"?" ":"");
+ $("#v-read").innerHTML=`<div class="rhead"><button class="tool" data-act="back">‹ Stories</button><span class="sp"></span>${sp?`<button class="tool ${rb?"on":""}" data-act="rb">${L==="ja"?"ふりがな":"Pinyin"}</button>`:""}<button class="tool ${tr?"on":""}" data-act="tr">EN</button><button class="tool" data-act="listen">▶ Listen</button></div>
+ <div class="card" style="overflow:hidden;margin-top:6px">${coverHTML(st,LANGS[L].lv)}</div>
+ <div class="rtitle"><div class="lab">${esc(st.g)} · ${mins(st)} min</div><h1 lang="${LANGS[L].html}">${esc(st.t)}</h1><div class="mute">${esc(st.en)}</div></div>
+ <div class="text ${tr?"tr":""} ${rb?"rb":""}" id="text" lang="${LANGS[L].html}" style="--fs:${S.fs}px">${body}</div>
+ <div class="endcard card pad" id="endCard"><div class="lab">Check your understanding</div>${st.q.map((q,qi)=>{const o=q[1].map((x,i)=>[x,i]);o.sort((a,b)=>hash(st.id+qi+a[0])-hash(st.id+qi+b[0]));return `<div class="q" data-qi="${qi}"><p lang="${LANGS[L].html}">${esc(q[0])}</p>${o.map(([x,i])=>`<button class="opt" data-act="ans" data-qi="${qi}" data-i="${i}" lang="${LANGS[L].html}">${esc(x)}</button>`).join("")}</div>`}).join("")}
+ <div id="endWords"></div><div class="row2" style="margin-top:18px"><span class="mute small" id="endNote"></span><button class="btn" data-act="finish">Finish story</button></div></div>`;
+ readingOn=true;
+ requestAnimationFrame(()=>{if(p.line>2&&!p.done){const e=$(`.sent[data-li="${p.line}"]`);if(e)e.scrollIntoView({block:"center"})}});
+ $("#player").classList.add("on");paintPlayer();
+}
+function paintMarks(){$$("#text .w").forEach(e=>{const ws=W()[e.dataset.k];e.classList.toggle("l",!!ws&&ws.s==="learn")})}
+/* progress by scroll */
+addEventListener("scroll",()=>{if(!cur||!$("#v-read").classList.contains("on"))return;const ss=$$("#text .sent");let n=0;const y=innerHeight*.7;for(const s of ss){if(s.getBoundingClientRect().top<y)n=+s.dataset.li;else break}const p=S.prog[L][cur.id];if(p&&n>(p.line||0)){p.line=n;save()}if(popEl&&Math.abs(scrollY-popY)>60)closePop()},{passive:true});
+/* ---------- popup ---------- */
+let popEl=null,popY=0;
+const SPK='<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zM16 8.5a4.5 4.5 0 0 1 0 7M18.5 6a8 8 0 0 1 0 12" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M4 9v6h4l5 4V5L8 9z"/></svg>';
+function openPop(el){const k=el.dataset.k,d=D[k];if(!d)return;closePop();popEl=el;popY=scrollY;el.classList.add("sel");
+ const li=+el.dataset.li,wi=+el.dataset.wi,tok=cur.lines[li].w[wi],r=tok[2]||d.r,ws=W()[k];
+ let h=`<div class="pin"><div class="hw"><b lang="${LANGS[L].html}">${esc(tok[0])}</b><button class="say" data-act="say" data-a="${d.a}" aria-label="Play">${SPK}</button></div>`;
+ if(L==="ja"&&r)h+=`<div class="rd">${esc(r)}</div>`;
+ if(L==="zh"&&r)h+=`<div class="rd">${esc(r)}</div>`;
+ h+=`<div class="mn">${esc(d.m)}</div>`;
+ if(L==="ko"&&d.b&&d.b.length)h+=`<div class="bd">${d.b.map(x=>`<span lang="ko">${esc(x)}</span>`).join("")}</div>`;
+ if(d.n)h+=`<div class="nt">${esc(d.n)}</div>`;
+ if(L==="ja"||L==="zh")h+=`<button class="tg" data-act="rbp"><span class="sw ${S.rb[L]?"on":""}"></span>${L==="ja"?"Show all readings":"Show all pinyin"}</button>`;
+ h+=`</div><div class="acts"><button class="k ${ws&&ws.s==="known"?"cur":""}" data-act="mark" data-s="known" data-k="${esc(k)}">Learned</button><button class="le ${ws&&ws.s==="learn"?"cur":""}" data-act="mark" data-s="learn" data-k="${esc(k)}">Learn</button></div>`;
+ $("#popIn").innerHTML=h;const P=$("#pop");P.classList.add("on");
+ const r0=el.getBoundingClientRect(),pw=P.offsetWidth,ph=P.offsetHeight,sx=scrollX,sy=scrollY;
+ let left=r0.left+r0.width/2-pw/2;left=Math.max(12,Math.min(innerWidth-pw-12,left));
+ const below=r0.bottom+ph+14<innerHeight-150||r0.top-ph-14<70;
+ const top=below?r0.bottom+10:r0.top-ph-10;P.style.left=left+sx+"px";P.style.top=top+sy+"px";
+ const ar=$("#popArr");ar.style.left=Math.max(14,Math.min(pw-28,r0.left+r0.width/2-left-7))+"px";ar.style.top=below?"-8px":"";ar.style.bottom=below?"":"-8px";ar.style.borderRight=below?"0":"";ar.style.borderBottom=below?"0":"";ar.style.borderLeft=below?"":"0";ar.style.borderTop=below?"":"0";
+ playSrc(d.a,1);
+}
+function closePop(){$("#pop").classList.remove("on");if(popEl)popEl.classList.remove("sel");popEl=null}
+/* ---------- player ---------- */
+const PLAY='<svg viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></svg>',PAUSE='<svg viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>';
+function paintPlayer(){$("#ppBtn").innerHTML=playing?PAUSE:PLAY;$("#spdBtn").textContent=S.spd+"×";if(cur)$("#plInfo").textContent=pi>=0?`Sentence ${pi+1} of ${cur.lines.length}`:`Listen · ${cur.lines.length} sentences`}
+function hl(){$$("#text .sent.cur").forEach(e=>e.classList.remove("cur"));if(pi>=0){const e=$(`#text .sent[data-li="${pi}"]`);if(e){e.classList.add("cur");const r=e.getBoundingClientRect();if(r.top<80||r.bottom>innerHeight-170)e.scrollIntoView({behavior:"smooth",block:"center"})}}}
+function playLine(i){if(!cur)return;if(i<0)i=0;if(i>=cur.lines.length){stopPlay();pi=-1;hl();paintPlayer();$("#endCard").scrollIntoView({behavior:"smooth"});return}pi=i;playing=true;readingOn=true;hl();paintPlayer();playSrc(cur.lines[i].a,S.spd);try{A&&A.keepAwake&&A.keepAwake(1)}catch(e){}}
+function stopPlay(){playing=false;try{AU.pause()}catch(e){}try{A&&A.keepAwake&&A.keepAwake(0)}catch(e){}paintPlayer()}
+AU.addEventListener("ended",()=>{if(playing&&AU.src.indexOf(cur&&cur.lines[pi]?cur.lines[pi].a:"~")>=0)setTimeout(()=>{if(playing)playLine(pi+1)},350)});
+/* ---------- words ---------- */
+let wTab="review",fc=null,fcShow=false;
+function renderWords(){$("#wLev").textContent=LANGS[L].n+" · "+LANGS[L].lv;const w=W();const learn=Object.entries(w).filter(([k,v])=>v.s==="learn"&&D[k]).sort((a,b)=>b[1].t-a[1].t),known=Object.entries(w).filter(([k,v])=>v.s==="known"&&D[k]).sort((a,b)=>b[1].t-a[1].t);const due=dueList();
+ $("#wTabs").innerHTML=[["review","Review"+(due.length?` (${due.length})`:"")],["learn","Learning ("+learn.length+")"],["known","Learned ("+known.length+")"]].map(([k,n])=>`<button class="${wTab===k?"on":""}" data-act="wtab" data-t="${k}">${n}</button>`).join("");
+ const row=([k,v])=>{const d=D[k];return `<div class="wrow"><button data-act="say" data-a="${d.a}" style="display:flex;align-items:center;gap:10px;flex:1;text-align:left"><b lang="${LANGS[L].html}">${esc(k)}</b><span class="m">${d.r?`<span class="r">${esc(d.r)}</span>`:""}${esc(d.m)}</span></button><button class="x" data-act="mark" data-s="${v.s==="learn"?"known":"learn"}" data-k="${esc(k)}">${v.s==="learn"?"Learned":"Relearn"}</button></div>`};
+ if(wTab==="learn")$("#wBody").innerHTML=learn.length?learn.map(row).join(""):`<div class="empty">Tap any word in a story and choose <b>Learn</b> to add it here.</div>`;
+ else if(wTab==="known")$("#wBody").innerHTML=known.length?known.map(row).join(""):`<div class="empty">Words you mark as <b>Learned</b> show up here.</div>`;
+ else{if(!due.length){fc=null;$("#wBody").innerHTML=`<div class="card empty"><div style="font-size:40px">🌿</div><p>Nothing to review right now.</p><p class="small">${learn.length?"Next words come back as they're due.":"Add words while reading by tapping them and choosing Learn."}</p></div>`;return}
+  if(!fc||!due.includes(fc)){fc=due[0];fcShow=false}const d=D[fc],ex=findEx(fc);
+  $("#wBody").innerHTML=`<div class="card flash" data-act="flip"><div class="lab">${due.length} to review</div><div class="fw" lang="${LANGS[L].html}" style="margin-top:14px">${esc(fc)}</div>${fcShow?`${d.r?`<div class="fr">${esc(d.r)}</div>`:""}<div class="fm">${esc(d.m)}</div>${ex?`<div class="fs" lang="${LANGS[L].html}">${esc(ex)}</div>`:""}`:`<div class="mute small" style="margin-top:18px">Tap to reveal</div>`}</div>
+  <div class="row2" style="margin-top:12px;gap:10px"><button class="btn ghost" style="flex:1" data-act="say" data-a="${d.a}">🔊 Listen</button>${fcShow?`<button class="btn ghost" style="flex:1" data-act="srs" data-g="0">Again</button><button class="btn" style="flex:1" data-act="srs" data-g="1">Got it</button>`:`<button class="btn" style="flex:2" data-act="flip">Show answer</button>`}</div>`}
+}
+function findEx(k){for(const s of ST)for(const l of s.lines)if(l.w.some(t=>t[1]===k))return l.w.map(t=>t[0]).join(L==="es"||L==="ko"?"":"");return ""}
+function srs(g){const v=W()[fc];if(!v)return;if(g){v.b=(v.b||0)+1;if(v.b>=IV.length){v.s="known";toast("Moved to Learned")}else v.due=Date.now()+IV[v.b]*864e5-36e5}else{v.b=0;v.due=Date.now()+60e3}save();fc=null;renderWords();renderBadge()}
+/* ---------- progress ---------- */
+function renderYou(){const days=Object.values(S.log).filter(e=>e.s>=60).length,tot=Math.round(Object.values(S.log).reduce((a,e)=>a+e.s,0)/60);
+ $("#stats").innerHTML=`<div class="card stat"><b>${streak()}</b><span class="mute small">day streak</span></div><div class="card stat"><b>${tot}</b><span class="mute small">minutes read</span></div><div class="card stat"><b>${days}</b><span class="mute small">days read</span></div>`;
+ $("#perLang").innerHTML=Object.keys(LANGS).map(l=>{const p=S.prog[l],st=SL[l].stories,dn=st.filter(s=>(p[s.id]||{}).done).length,kn=Object.values(S.words[l]).filter(v=>v.s==="known").length,le=Object.values(S.words[l]).filter(v=>v.s==="learn").length;return `<div class="row2" style="padding:10px 0;border-bottom:1px solid var(--line)"><span><b>${LANGS[l].n}</b> <span class="mute small">${LANGS[l].lv}</span></span><span class="mute small">${dn}/${st.length} stories · ${kn} learned · ${le} learning</span></div>`}).join("");
+ $("#goalChips").innerHTML=[5,10,15,20,30].map(m=>`<button class="chip ${S.goal===m?"on":""}" data-act="goal" data-m="${m}">${m} min</button>`).join("");
+ $("#spdChips").innerHTML=[0.75,0.9,1,1.15].map(v=>`<button class="chip ${S.spd===v?"on":""}" data-act="spd" data-v="${v}">${v}×</button>`).join("");
+ $("#fsRange").value=S.fs;paintRem()}
+/* ---------- reminder bridge ---------- */
+function remState(){if(!A||typeof A.getReminder!=="function")return null;const v=A.getReminder();return{on:v>=10000,h:Math.floor(v%10000/100),m:v%100}}
+const p2=n=>String(n).padStart(2,"0");
+function paintRem(){const r=remState();if(!r){$("#rState").textContent="Reminders work in the Android app.";$("#rBtn").style.display="none";return}if(r.on)$("#rTime").value=p2(r.h)+":"+p2(r.m);$("#rState").textContent=r.on?"On, every day at "+new Date(2000,0,1,r.h,r.m).toLocaleTimeString([],{hour:"numeric",minute:"2-digit"}):"Off";$("#rBtn").textContent=r.on?"Turn off":"Turn on"}
+function pushDays(){if(!A)return;const d=new Date();for(let i=0;i<30;i++){try{A.setDay(key(d),"Time for today's story. A few minutes is enough.")}catch(e){}d.setDate(d.getDate()+1)}}
+/* ---------- theme ---------- */
+const SUN='<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>',MOON='<svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>';
+function applyTheme(t){document.documentElement.dataset.theme=t;$("#tBtn").innerHTML=t==="dark"?SUN:MOON;try{A&&A.setBar&&A.setBar(t==="dark"?((255<<24)|0x151413):((255<<24)|0xf7f3ec))}catch(e){}}
+{let t=null;try{t=sessionStorage.getItem("sl-theme")}catch(e){}if(!t){let dark=matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches;try{if(A&&A.getUiMode)dark=A.getUiMode()===32}catch(e){}t=dark?"dark":"light"}applyTheme(t)}
+/* ---------- nav ---------- */
+function renderLangSeg(){$("#langSeg").innerHTML=Object.keys(LANGS).map(l=>`<button class="${L===l?"on":""}" data-act="lang" data-l="${l}" lang="${LANGS[l].html}">${LANGS[l].s}</button>`).join("")}
+function go(h){if(location.hash!=="#"+h)location.hash=h;else route()}
+function route(){closePop();let h=location.hash.slice(1)||"home",v=h;if(h.startsWith("read-"))v="read";if(!$("#v-"+v))v=h="home";
+ if(v!=="read"){readingOn=false;stopPlay();$("#player").classList.remove("on");cur=null}
+ if(v==="read")renderRead(h.slice(5));if(v==="home")renderHome();if(v==="library")renderLib();if(v==="words")renderWords();if(v==="you")renderYou();
+ $$(".view").forEach(x=>x.classList.toggle("on",x.id==="v-"+v));$$("nav.tabs a").forEach(a=>a.classList.toggle("on",a.dataset.v===(v==="read"?"library":v)));if(v!=="read")scrollTo(0,0)}
+addEventListener("hashchange",route);
+/* ---------- events ---------- */
+document.addEventListener("click",e=>{
+ const w=e.target.closest("#text .w");
+ if(w){e.stopPropagation();if(popEl===w){closePop();return}openPop(w);return}
+ const b=e.target.closest("[data-act]");
+ if(!b){if(!e.target.closest("#pop"))closePop();const s=e.target.closest("#text .sent");if(s&&playing)playLine(+s.dataset.li);return}
+ const a=b.dataset.act;
+ if(a==="lang"){if(b.dataset.l!==L){useLang(b.dataset.l);renderLangSeg();const h=location.hash;if(h.startsWith("#read-"))go("library");else route()}}
+ else if(a==="theme"){const t=document.documentElement.dataset.theme==="dark"?"light":"dark";try{sessionStorage.setItem("sl-theme",t)}catch(x){}applyTheme(t)}
+ else if(a==="open")location.hash="read-"+b.dataset.id;
+ else if(a==="go"){go(b.dataset.h);if(b.dataset.rev){wTab="review";renderWords()}}
+ else if(a==="back"){if(history.length>1)history.back();else go("library")}
+ else if(a==="libf"){libF=b.dataset.f;renderLib()}
+ else if(a==="tr"){S.tr[L]=!S.tr[L];save();$("#text").classList.toggle("tr",S.tr[L]);b.classList.toggle("on",S.tr[L])}
+ else if(a==="rb"||a==="rbp"){S.rb[L]=!S.rb[L];save();$("#text").classList.toggle("rb",S.rb[L]);$$('[data-act="rb"]').forEach(x=>x.classList.toggle("on",S.rb[L]));const sw=$("#pop .sw");if(sw)sw.classList.toggle("on",S.rb[L]);if(popEl&&a==="rbp"){const el=popEl;setTimeout(()=>openPop(el),0)}}
+ else if(a==="listen"||a==="pplay"){if(playing)stopPlay();else playLine(pi>=0?pi:(S.prog[L][cur.id]||{}).line>0&&!(S.prog[L][cur.id]||{}).done?S.prog[L][cur.id].line:0)}
+ else if(a==="pprev")playLine(Math.max(0,pi-1));
+ else if(a==="pnext")playLine(pi+1);
+ else if(a==="pspd"){const v=[0.75,0.9,1,1.15],i=(v.indexOf(S.spd)+1)%v.length;S.spd=v[i];save();AU.playbackRate=S.spd;paintPlayer()}
+ else if(a==="say")playSrc(b.dataset.a,1);
+ else if(a==="mark"){const k=b.dataset.k,cs=(W()[k]||{}).s;setWord(k,cs===b.dataset.s?null:b.dataset.s);if($("#pop").classList.contains("on")){toast(cs===b.dataset.s?"Removed":b.dataset.s==="known"?"Marked as learned":"Added to your words");closePop()}if($("#v-words").classList.contains("on"))renderWords()}
+ else if(a==="ans"){const q=b.closest(".q");if(q.dataset.done)return;q.dataset.done=1;const qi=+b.dataset.qi,ok=+b.dataset.i===cur.q[qi][2];b.classList.add(ok?"ok":"no");if(!ok)q.querySelector(`[data-i="${cur.q[qi][2]}"]`).classList.add("ok")}
+ else if(a==="finish"){const p=S.prog[L][cur.id];p.done=1;p.line=cur.lines.length;p.f=Date.now();save();const ls=[...new Set(cur.lines.flatMap(l=>l.w.filter(t=>t[1]&&(W()[t[1]]||{}).s==="learn").map(t=>t[1])))];$("#endWords").innerHTML=ls.length?`<div class="lab" style="margin-top:18px">Words you're learning from this story</div><div class="wl" lang="${LANGS[L].html}">${ls.map(k=>`<span>${esc(k)}</span>`).join("")}</div>`:"";$("#endNote").textContent="Story finished ✓";toast("Story finished");const nx=ST.find(s=>!(S.prog[L][s.id]||{}).done);b.textContent=nx?"Next story ›":"All done";b.dataset.act=nx?"open":"back";if(nx)b.dataset.id=nx.id}
+ else if(a==="wtab"){wTab=b.dataset.t;renderWords()}
+ else if(a==="flip"){fcShow=!fcShow;renderWords();if(fcShow)playSrc(D[fc].a,1)}
+ else if(a==="srs")srs(+b.dataset.g);
+ else if(a==="goal"){S.goal=+b.dataset.m;save();renderYou()}
+ else if(a==="spd"){S.spd=+b.dataset.v;save();renderYou()}
+ else if(a==="rtoggle"){const r=remState();if(!r)return;if(r.on)A.cancelReminder();else{const [h,m]=($("#rTime").value||"20:00").split(":").map(Number);A.setReminder(h,m);pushDays()}paintRem()}
+ else if(a==="rtest"){try{A&&A.test()}catch(x){}}
+ else if(a==="onb"){obStep(b)}
+});
+$("#fsRange").addEventListener("input",e=>{S.fs=+e.target.value;save()});
+$("#rTime").addEventListener("change",()=>{const r=remState();if(r&&r.on){const [h,m]=$("#rTime").value.split(":").map(Number);A.setReminder(h,m);paintRem()}});
+/* ---------- onboarding ---------- */
+let ob=0;
+function renderOnb(){const el=$("#onbIn");
+ if(ob===0)el.innerHTML=`<div style="font-size:64px">📖</div><h1>Read your way to fluency.</h1><p class="mute">Short stories written for your level, read aloud by natural voices. Tap any word for its meaning, reading and grammar, and keep the ones you want to learn.</p><div class="lgrid">${Object.keys(LANGS).map(l=>`<div><b lang="${LANGS[l].html}">${LANGS[l].n}</b><span class="mute small">${LANGS[l].lv} · ${SL[l].stories.length} stories</span></div>`).join("")}</div><button class="btn" data-act="onb" data-s="next" style="width:100%;margin-top:8px">Get started</button><p class="mute small" style="text-align:center">Everything works offline.</p>`;
+ else el.innerHTML=`<h1>A daily nudge?</h1><p class="mute">One reminder a day to read for ${S.goal} minutes. You can change it later in Progress.</p><input type="time" id="onbTime" value="20:00"><button class="btn" data-act="onb" data-s="rem" style="width:100%">Remind me</button><button class="btn ghost" data-act="onb" data-s="skip" style="width:100%">Not now</button>`}
+function obStep(b){const s=b.dataset.s;if(s==="next"){ob=1;renderOnb();return}if(s==="rem"){try{if(A&&A.setReminder){const [h,m]=($("#onbTime").value||"20:00").split(":").map(Number);A.setReminder(h,m);pushDays()}}catch(e){}}S.onb=1;save();$("#onb").classList.remove("on");route()}
+renderLangSeg();renderBadge();route();
+if(!S.onb){$("#onb").classList.add("on");renderOnb()}
+{const r=remState();if(r&&r.on)pushDays()}
+window.__SL={get S(){return S},AU};
+}
+</script>
+</body>
+</html>

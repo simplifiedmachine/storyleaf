@@ -1,0 +1,235 @@
+@ es1 | El hombre del sombrero azul | The Man in the Blue Hat | Mystery | bakery
+Cada mañana, Lucía abre la ventana de su pequeña panadería a las siete. || Every morning, Lucía opens the window of her little bakery at seven.
+Y cada mañana, a las siete y cinco, llega el mismo hombre. || And every morning, at five past seven, the same man arrives.
+Es un señor mayor, con un abrigo gris y un sombrero azul. || He is an older gentleman, with a grey coat and a blue hat.
+Siempre compra lo mismo: una barra de pan y un cruasán. || He always buys the same thing: a loaf of bread and a croissant.
+Nunca habla mucho. Solo dice: «Buenos días» y «Gracias». || He never talks much. He only says "Good morning" and "Thank you."
+Pero un lunes de invierno, el hombre no viene. || But one winter Monday, the man doesn't come.
+El martes tampoco. Ni el miércoles. || Not on Tuesday either. Nor on Wednesday.
+Lucía está preocupada. No sabe su nombre ni dónde vive. || Lucía is worried. She doesn't know his name or where he lives.
+El jueves, una niña entra en la panadería con una carta. || On Thursday, a girl comes into the bakery with a letter.
+—Mi abuelo está en el hospital —dice—. Me pidió traer esto. || "My grandfather is in the hospital," she says. "He asked me to bring this."
+Lucía abre la carta con las manos frías. || Lucía opens the letter with cold hands.
+«Querida Lucía: hace cuarenta años, yo trabajaba aquí. || "Dear Lucía: forty years ago, I worked here.
+Esta panadería era mía, y tu abuela era mi mejor aprendiz. || This bakery was mine, and your grandmother was my best apprentice.
+Cuando me fui a otra ciudad, ella se quedó con el horno y con mis recetas. || When I went away to another city, she kept the oven and my recipes.
+Ahora soy viejo y volví a vivir en este barrio. || Now I am old and I came back to live in this neighborhood.
+Cada mañana compro tu pan para saber si las recetas siguen vivas. || Every morning I buy your bread to know if the recipes are still alive.
+Y siguen vivas. Tu cruasán es mejor que el mío.» || And they are still alive. Your croissant is better than mine."
+Lucía lee la carta dos veces y sonríe. || Lucía reads the letter twice and smiles.
+Esa tarde, cierra la tienda temprano. || That afternoon, she closes the shop early.
+Pone en una bolsa una barra de pan y un cruasán, todavía calientes. || She puts a loaf of bread and a croissant, still warm, in a bag.
+Y camina hacia el hospital, con la niña de la mano. || And she walks toward the hospital, holding the girl's hand.
+? ¿Qué compra siempre el hombre? | Pan y un cruasán | Café y pan | Un pastel | 0
+? ¿Quién era el hombre? | El antiguo dueño de la panadería | El padre de Lucía | Un cocinero famoso | 0
+? ¿Adónde va Lucía al final? | Al hospital | A otra ciudad | A su casa | 0
+
+@ es2 | La maleta equivocada | The Wrong Suitcase | Comedy | suitcase
+Daniel llega al aeropuerto de Madrid muy cansado después de un viaje largo. || Daniel arrives at Madrid airport very tired after a long trip.
+Busca su maleta negra, la toma y sale rápido hacia el taxi. || He looks for his black suitcase, grabs it and hurries out to the taxi.
+En el hotel, abre la maleta y se queda sin palabras. || At the hotel, he opens the suitcase and is left speechless.
+No hay camisas ni zapatos. Hay un vestido rojo de flamenco, unas castañuelas y un libro de recetas. || There are no shirts or shoes. There is a red flamenco dress, some castanets and a recipe book.
+—¡Esta no es mi maleta! —grita. || "This isn't my suitcase!" he shouts.
+Dentro del libro hay un papel con un número de teléfono y un nombre: Carmen. || Inside the book there is a paper with a phone number and a name: Carmen.
+Daniel llama. Una mujer contesta, muy nerviosa. || Daniel calls. A woman answers, very nervous.
+—¡Por fin! Yo tengo tu maleta. Tienes muchos calcetines de colores, ¿verdad? || "Finally! I have your suitcase. You have a lot of colorful socks, right?"
+Daniel se pone rojo. —Sí, son mis calcetines de la suerte. || Daniel turns red. "Yes, they're my lucky socks."
+Carmen explica que esta noche baila en un concurso importante. || Carmen explains that tonight she is dancing in an important competition.
+Sin su vestido, no puede bailar. || Without her dress, she can't dance.
+El problema es que Carmen está en Sevilla, a quinientos kilómetros. || The problem is that Carmen is in Seville, five hundred kilometers away.
+Daniel mira el reloj. Son las dos de la tarde. || Daniel looks at the clock. It's two in the afternoon.
+Compra un billete de tren rápido y sale con la maleta roja de Carmen. || He buys a high-speed train ticket and leaves with Carmen's red suitcase.
+A las seis llega a Sevilla. Carmen lo espera en la estación con su maleta negra. || At six he arrives in Seville. Carmen is waiting for him at the station with his black suitcase.
+—Te invito a ver el concurso —dice ella—. Es lo mínimo. || "Let me invite you to see the competition," she says. "It's the least I can do."
+Esa noche, Carmen baila como el fuego y gana el primer premio. || That night, Carmen dances like fire and wins first prize.
+Después, en el escenario, toma el micrófono. || Afterwards, on the stage, she takes the microphone.
+—Gracias a mi familia, a mi profesora… y al hombre de los calcetines de colores. || "Thanks to my family, to my teacher… and to the man with the colorful socks."
+Todo el teatro aplaude, y Daniel, por primera vez, no se pone rojo. || The whole theater applauds, and Daniel, for the first time, doesn't turn red.
+? ¿Qué hay en la maleta equivocada? | Un vestido de flamenco | Camisas y zapatos | Calcetines de colores | 0
+? ¿Dónde está Carmen? | En Sevilla | En Madrid | En el aeropuerto | 0
+? ¿Qué pasa al final? | Carmen gana el concurso | Daniel pierde el tren | Carmen no baila | 0
+
+@ es3 | El perro del autobús 27 | The Dog on Bus 27 | City life | bus
+En Ciudad de México hay un perro que viaja en autobús. || In Mexico City there is a dog that travels by bus.
+Es café, tiene una oreja blanca y nadie sabe de quién es. || He is brown, has one white ear and nobody knows whose he is.
+Todos los días sube al autobús 27 a las ocho y media. || Every day he gets on bus 27 at eight thirty.
+Se sienta cerca de la puerta, mira por la ventana y no molesta a nadie. || He sits near the door, looks out the window and doesn't bother anyone.
+El conductor se llama don Ramón y le pone un nombre: Pasajero. || The driver is called Don Ramón and he gives him a name: Passenger.
+Los estudiantes le dan galletas. Una señora le trae agua. || The students give him cookies. A lady brings him water.
+Pero nadie entiende adónde va Pasajero. || But nobody understands where Passenger is going.
+Siempre baja en la misma parada, frente a un parque pequeño. || He always gets off at the same stop, across from a small park.
+Y a las cinco de la tarde, vuelve a subir para regresar. || And at five in the afternoon, he gets on again to come back.
+Un día, Sofía, una estudiante curiosa, decide seguirlo. || One day, Sofía, a curious student, decides to follow him.
+Pasajero cruza el parque y entra en una escuela de música. || Passenger crosses the park and goes into a music school.
+Sofía mira por la ventana. Hay un anciano que toca el violín. || Sofía looks through the window. There is an old man playing the violin.
+El perro se acuesta a sus pies y cierra los ojos. || The dog lies down at his feet and closes his eyes.
+—Antes, yo tocaba en el autobús 27 para ganar dinero —le explica el anciano a Sofía—. || "Before, I used to play on bus 27 to earn money," the old man explains to Sofía.
+Este perro me escuchaba todos los días. Ahora soy profesor aquí, y él viene a mis clases. || "This dog listened to me every day. Now I'm a teacher here, and he comes to my classes."
+—¿Y por qué no se queda con usted? —pregunta Sofía. || "And why doesn't he stay with you?" asks Sofía.
+El anciano sonríe. —Porque le gusta el viaje. Igual que a mí. || The old man smiles. "Because he likes the journey. Just like me."
+Desde ese día, Sofía también toma el autobús de las ocho y media. || From that day on, Sofía also takes the eight-thirty bus.
+Lleva su guitarra, y Pasajero, sentado cerca de la puerta, escucha. || She brings her guitar, and Passenger, sitting near the door, listens.
+? ¿Cómo se llama el perro? | Pasajero | Ramón | Sofía | 0
+? ¿Adónde va el perro? | A una escuela de música | A un hospital | A su casa | 0
+? ¿Qué hacía antes el anciano? | Tocaba el violín en el autobús | Conducía el autobús | Vendía galletas | 0
+
+@ es4 | El camino de flores | The Path of Flowers | Culture | marigold
+En el pueblo de Valeria, noviembre huele a flores naranjas. || In Valeria's town, November smells of orange flowers.
+Son cempasúchiles, las flores del Día de Muertos. || They are cempasúchil marigolds, the flowers of the Day of the Dead.
+Este año, Valeria tiene diez años y por primera vez prepara el altar sola. || This year, Valeria is ten years old and for the first time she is preparing the altar by herself.
+Es para su abuelo Tomás, que murió en primavera. || It is for her grandfather Tomás, who died in spring.
+Pone su foto en el centro, una vela y un vaso de agua. || She puts his photo in the center, a candle and a glass of water.
+Después pone las cosas que a él le gustaban: chocolate caliente, pan de muerto y un dominó viejo. || Then she puts the things he liked: hot chocolate, pan de muerto and an old domino set.
+—¿Por qué el agua, mamá? —pregunta. || "Why the water, Mom?" she asks.
+—Porque los muertos hacen un viaje largo y llegan con sed. || "Because the dead make a long journey and arrive thirsty."
+—¿Y cómo encuentran la casa? || "And how do they find the house?"
+—Por el olor de las flores. Por eso hacemos un camino de pétalos. || "By the smell of the flowers. That's why we make a path of petals."
+Valeria sale a la calle con una canasta llena de flores. || Valeria goes out to the street with a basket full of flowers.
+Hace un camino naranja desde la puerta hasta el altar, pétalo por pétalo. || She makes an orange path from the door to the altar, petal by petal.
+Por la noche, toda la familia se sienta junto al altar. || At night, the whole family sits beside the altar.
+Cuentan historias del abuelo, ríen y también lloran un poco. || They tell stories about grandfather, they laugh and also cry a little.
+Su tío recuerda que Tomás siempre perdía al dominó, pero siempre decía que ganaba. || Her uncle remembers that Tomás always lost at dominoes, but always said he won.
+Todos ríen otra vez. || Everyone laughs again.
+Antes de dormir, Valeria mira el altar. La vela se mueve, aunque no hay viento. || Before going to sleep, Valeria looks at the altar. The candle moves, although there is no wind.
+Las fichas del dominó están en otro lugar. || The domino tiles are in a different place.
+Valeria no tiene miedo. Sonríe y dice en voz baja: || Valeria isn't afraid. She smiles and says quietly:
+—Bienvenido, abuelo. Esta vez puedes ganar tú. || "Welcome, Grandpa. This time you can win."
+? ¿Para quién es el altar? | Para el abuelo Tomás | Para su tío | Para su mamá | 0
+? ¿Para qué es el camino de pétalos? | Para encontrar la casa | Para decorar la calle | Para vender flores | 0
+? ¿Qué cambia por la noche? | Las fichas del dominó | La foto | El agua | 0
+
+@ es5 | Don Quijote y los gigantes | Don Quixote and the Giants | Classic | windmill
+Hace mucho tiempo, en un pueblo de La Mancha, vivía un hombre llamado Alonso. || A long time ago, in a village in La Mancha, there lived a man named Alonso.
+Leía libros de caballeros día y noche, y casi no dormía. || He read books about knights day and night, and hardly slept.
+Un día decidió ser caballero. Se puso un nombre nuevo: don Quijote. || One day he decided to become a knight. He gave himself a new name: Don Quixote.
+Tomó una armadura vieja, un caballo muy delgado y salió a buscar aventuras. || He took an old suit of armor, a very thin horse and set out to look for adventures.
+Con él iba Sancho Panza, un campesino simple que montaba un burro. || With him went Sancho Panza, a simple farmer who rode a donkey.
+Sancho no buscaba gloria. Buscaba comida y, tal vez, una isla para gobernar. || Sancho wasn't looking for glory. He was looking for food and, maybe, an island to govern.
+Una mañana, en el campo, vieron treinta o cuarenta molinos de viento. || One morning, in the countryside, they saw thirty or forty windmills.
+—¡Mira, Sancho! —gritó don Quijote—. ¡Gigantes! Voy a luchar contra ellos. || "Look, Sancho!" shouted Don Quixote. "Giants! I'm going to fight them."
+—¿Qué gigantes? —preguntó Sancho—. Son molinos, señor. Esos son los brazos que mueve el viento. || "What giants?" asked Sancho. "They're windmills, sir. Those are the arms the wind moves."
+—Tú no sabes nada de aventuras —respondió don Quijote. || "You know nothing about adventures," replied Don Quixote.
+Y corrió con su lanza hacia el primer molino. || And he charged with his lance toward the first windmill.
+En ese momento, el viento movió las aspas. || At that moment, the wind moved the sails.
+La lanza se rompió, y caballo y caballero cayeron al suelo. || The lance broke, and horse and knight fell to the ground.
+Sancho llegó corriendo. —¿No le dije que eran molinos? || Sancho came running. "Didn't I tell you they were windmills?"
+Don Quijote se levantó despacio, con dolor en todo el cuerpo. || Don Quixote got up slowly, with pain all over his body.
+—Un mago malvado convirtió a los gigantes en molinos para quitarme la victoria. || "An evil wizard turned the giants into windmills to steal my victory."
+Sancho no dijo nada. Le dio la mano a su señor y lo ayudó a subir al caballo. || Sancho said nothing. He gave his master his hand and helped him onto the horse.
+Y los dos siguieron el camino, uno soñando con gigantes y el otro con la cena. || And the two continued along the road, one dreaming of giants and the other of dinner.
+? ¿Qué ve don Quijote en el campo? | Gigantes | Caballeros | Castillos | 0
+? ¿Qué son en realidad? | Molinos de viento | Árboles | Casas | 0
+? ¿Con qué sueña Sancho? | Con la cena | Con gigantes | Con libros | 0
+
+@ es6 | La última función | The Last Show | Village life | cinema
+El cine Paraíso tiene ochenta años y solo una sala. || The Paraíso cinema is eighty years old and has only one screen.
+Esta noche es su última función, porque el dueño, don Emilio, ya no puede pagar el alquiler. || Tonight is its last show, because the owner, Don Emilio, can no longer pay the rent.
+En la puerta hay un cartel: «Gracias por todo. Entrada gratis». || On the door there's a sign: "Thank you for everything. Free entry."
+A las nueve, la sala está llena. || At nine, the theater is full.
+Hay niños, abuelos, parejas jóvenes y viejas. Todo el pueblo está allí. || There are children, grandparents, young and old couples. The whole town is there.
+Don Emilio apaga las luces y empieza la película, una comedia en blanco y negro. || Don Emilio turns off the lights and the film begins, a black-and-white comedy.
+Pero a la mitad, la pantalla se pone negra. La máquina se rompió. || But halfway through, the screen goes black. The projector broke.
+La gente espera en silencio. Don Emilio intenta arreglarla, pero no puede. || People wait in silence. Don Emilio tries to fix it, but he can't.
+Entonces, una señora se levanta. || Then, a woman stands up.
+—Yo vi esta película aquí, en mi primera cita, en 1965 —dice—. Recuerdo el final. || "I saw this film here, on my first date, in 1965," she says. "I remember the ending."
+Y empieza a contarlo, con voces y gestos. || And she starts to tell it, with voices and gestures.
+Otro señor se levanta y la ayuda. Después, un niño que la vio en la tele. || Another man stands up and helps her. Then, a boy who saw it on TV.
+Pronto todo el pueblo cuenta la película juntos, y la sala se llena de risas. || Soon the whole town is telling the film together, and the theater fills with laughter.
+Cuando terminan, todos aplauden de pie durante cinco minutos. || When they finish, everyone gives a standing ovation for five minutes.
+Al día siguiente, la señora de 1965 llama a la puerta de don Emilio con una caja. || The next day, the woman from 1965 knocks on Don Emilio's door with a box.
+Dentro hay dinero. Mucho dinero. Lo juntó todo el pueblo esa misma noche. || Inside there is money. A lot of money. The whole town collected it that same night.
+—Para el alquiler y para una máquina nueva —dice ella—. || "For the rent and for a new projector," she says.
+Pero con una condición: el viernes queremos ver el final de verdad. || "But on one condition: on Friday we want to see the real ending."
+? ¿Por qué cierra el cine? | No puede pagar el alquiler | No hay películas | Don Emilio está enfermo | 0
+? ¿Qué pasa en medio de la película? | La máquina se rompe | Llueve | Se van todos | 0
+? ¿Qué trae la señora al día siguiente? | Dinero del pueblo | Una película nueva | Flores | 0
+
+@ es7 | El mensaje en la botella | The Message in the Bottle | Mystery | bottle
+Una mañana de verano, Marta camina por la playa de Valencia con su perro. || One summer morning, Marta walks along the beach in Valencia with her dog.
+El perro empieza a ladrar y corre hacia unas rocas. || The dog starts barking and runs toward some rocks.
+Entre las rocas hay una botella verde, vieja y sucia. || Among the rocks there is a green bottle, old and dirty.
+Dentro de la botella hay un papel enrollado. || Inside the bottle there is a rolled-up paper.
+Marta rompe la botella con cuidado y lee el papel. || Marta carefully breaks the bottle and reads the paper.
+«Me llamo Andrés. Tengo doce años y hoy es el 3 de agosto de 1986. || "My name is Andrés. I am twelve years old and today is August 3, 1986.
+Si encuentras esta botella, por favor, escríbeme. Quiero saber dónde llegó.» || "If you find this bottle, please write to me. I want to know where it arrived."
+Abajo hay una dirección de un pueblo pequeño de Mallorca. || Below there is an address in a small village in Mallorca.
+Marta piensa: «Han pasado cuarenta años. Andrés ya no es un niño.» || Marta thinks: "Forty years have passed. Andrés isn't a child anymore."
+Aun así, esa noche escribe una carta y la envía a la dirección. || Even so, that night she writes a letter and sends it to the address.
+Pasan tres semanas sin respuesta. Marta casi olvida la botella. || Three weeks pass without an answer. Marta almost forgets the bottle.
+Un sábado, suena el teléfono. Es un hombre con una voz alegre. || One Saturday, the phone rings. It is a man with a cheerful voice.
+—Hola, soy Andrés. Mi madre todavía vive en esa casa y me dio tu carta. || "Hi, I'm Andrés. My mother still lives in that house and she gave me your letter."
+Andrés le cuenta que tiró la botella al mar desde el barco de su abuelo. || Andrés tells her that he threw the bottle into the sea from his grandfather's boat.
+—Mi abuelo me dijo: «El mar siempre responde, pero a veces tarda.» || "My grandfather told me: 'The sea always answers, but sometimes it takes a while.'"
+Ahora Andrés es profesor de ciencias y usa la historia en sus clases. || Now Andrés is a science teacher and uses the story in his classes.
+Un mes después, Marta recibe un paquete de Mallorca. || A month later, Marta receives a package from Mallorca.
+Dentro hay una botella nueva, limpia, con un papel: «Ahora te toca a ti.» || Inside there is a new, clean bottle, with a paper: "Now it's your turn."
+? ¿Dónde encuentra Marta la botella? | En la playa | En el mar | En su casa | 0
+? ¿Cuándo escribió Andrés el mensaje? | En 1986 | Hace tres semanas | El año pasado | 0
+? ¿Qué recibe Marta al final? | Una botella nueva | Una carta de su madre | Un perro | 0
+
+@ es8 | La abuela famosa | The Famous Grandma | Comedy | paella
+La abuela Rosa tiene ochenta y dos años y cocina la mejor paella de Alicante. || Grandma Rosa is eighty-two years old and cooks the best paella in Alicante.
+Un domingo, su nieto Pablo graba un vídeo de ella en la cocina. || One Sunday, her grandson Pablo records a video of her in the kitchen.
+En el vídeo, Rosa explica la receta y dice: «¡Nada de chorizo en la paella!» || In the video, Rosa explains the recipe and says: "No chorizo in the paella!"
+Pablo sube el vídeo a internet y se va a dormir. || Pablo uploads the video to the internet and goes to sleep.
+Al día siguiente, el vídeo tiene dos millones de visitas. || The next day, the video has two million views.
+Personas de todo el mundo escriben comentarios en muchos idiomas. || People from all over the world write comments in many languages.
+Un chico de Japón pregunta: «¿Puedo usar arroz japonés?» || A boy from Japan asks: "Can I use Japanese rice?"
+Una mujer de Estados Unidos confiesa: «Yo siempre pongo chorizo.» || A woman from the United States confesses: "I always put chorizo in it."
+Rosa no entiende qué es un comentario, pero le gusta la atención. || Rosa doesn't understand what a comment is, but she likes the attention.
+—Pablo, graba otro vídeo. Hoy hacemos tortilla de patatas. || "Pablo, record another video. Today we're making potato omelet."
+Pronto Rosa tiene su propio canal y miles de seguidores. || Soon Rosa has her own channel and thousands of followers.
+Los vecinos la paran en la calle para hacerse fotos con ella. || The neighbors stop her in the street to take photos with her.
+Un día, un famoso cocinero de la televisión la invita a su programa. || One day, a famous TV chef invites her to his show.
+En el programa, el cocinero prepara una paella… con chorizo. || On the show, the chef prepares a paella… with chorizo.
+Rosa lo mira en silencio. Todo el país espera su reacción. || Rosa watches him in silence. The whole country waits for her reaction.
+Ella prueba la paella, sonríe y dice: «Está rica. Pero esto no es paella. Es arroz con cosas.» || She tastes the paella, smiles and says: "It's tasty. But this isn't paella. It's rice with things."
+Esa frase se hace famosa en toda España. || That phrase becomes famous all over Spain.
+Ahora, en las camisetas de los turistas en Alicante se lee: «Arroz con cosas». || Now, on the tourists' T-shirts in Alicante you can read: "Rice with things."
+? ¿Qué cocina mejor la abuela Rosa? | Paella | Tortilla de patatas | Chorizo | 0
+? ¿Quién graba el primer vídeo? | Su nieto Pablo | Un cocinero | Un vecino | 0
+? ¿Qué dice Rosa de la paella del cocinero? | Que es arroz con cosas | Que es la mejor | Que no tiene sal | 0
+
+@ es9 | El misterio del mercado | The Market Mystery | Mystery | market
+En el mercado de Oaxaca, doña Inés vende tortillas desde hace treinta años. || In the market in Oaxaca, Doña Inés has been selling tortillas for thirty years.
+Cada noche deja una cesta de tortillas en su puesto para la mañana siguiente. || Every night she leaves a basket of tortillas at her stall for the next morning.
+Pero un lunes, la cesta está vacía. || But one Monday, the basket is empty.
+El martes pasa lo mismo, y el miércoles también. || On Tuesday the same thing happens, and on Wednesday too.
+—Alguien roba mis tortillas —les dice a los otros vendedores. || "Someone is stealing my tortillas," she tells the other vendors.
+El vendedor de frutas piensa que es un niño con hambre. || The fruit seller thinks it's a hungry child.
+La señora de las flores dice que es un fantasma. || The flower lady says it's a ghost.
+Su nieto Diego, que tiene once años, decide resolver el misterio. || Her grandson Diego, who is eleven, decides to solve the mystery.
+Esa noche se esconde detrás de unas cajas con una linterna. || That night he hides behind some boxes with a flashlight.
+A medianoche oye un ruido. Algo pequeño se mueve cerca de la cesta. || At midnight he hears a noise. Something small is moving near the basket.
+Diego enciende la linterna y ve… un perro flaco con tres cachorros. || Diego turns on the flashlight and sees… a skinny dog with three puppies.
+La perra toma una tortilla con la boca y se la da a sus cachorros. || The mother dog takes a tortilla in her mouth and gives it to her puppies.
+Diego no grita. Se sienta despacio y les da el resto de su pan. || Diego doesn't shout. He sits down slowly and gives them the rest of his bread.
+Por la mañana, le cuenta todo a su abuela. || In the morning, he tells his grandmother everything.
+Doña Inés no está enojada. Pone un plato de agua y unas tortillas debajo de su puesto. || Doña Inés isn't angry. She puts a bowl of water and some tortillas under her stall.
+Ahora la perra se llama Tortilla y cuida el puesto toda la noche. || Now the dog is called Tortilla and she guards the stall all night.
+Y los tres cachorros tienen casa: uno con el vendedor de frutas, otro con la señora de las flores y el último con Diego. || And the three puppies have homes: one with the fruit seller, another with the flower lady and the last one with Diego.
+? ¿Qué vende doña Inés? | Tortillas | Frutas | Flores | 0
+? ¿Quién roba las tortillas? | Una perra con cachorros | Un niño | Un fantasma | 0
+? ¿Cómo se llama ahora la perra? | Tortilla | Diego | Inés | 0
+
+@ es10 | Los volcanes enamorados | The Volcanoes in Love | Legend | volcano
+Hace muchos siglos, en el valle de México, vivía una princesa llamada Iztaccíhuatl. || Many centuries ago, in the Valley of Mexico, there lived a princess named Iztaccíhuatl.
+Ella estaba enamorada de Popocatépetl, un joven guerrero valiente. || She was in love with Popocatépetl, a brave young warrior.
+Un día, empezó una guerra y Popocatépetl tuvo que ir a luchar. || One day, a war began and Popocatépetl had to go and fight.
+Antes de irse, le prometió a la princesa: «Voy a volver para casarme contigo.» || Before leaving, he promised the princess: "I will come back to marry you."
+El padre de la princesa aceptó, pero un hombre celoso no estaba contento. || The princess's father agreed, but a jealous man was not happy.
+Meses después, ese hombre le dijo a Iztaccíhuatl una mentira terrible: || Months later, that man told Iztaccíhuatl a terrible lie:
+«Popocatépetl murió en la batalla.» || "Popocatépetl died in the battle."
+La princesa lloró día y noche, y se murió de tristeza. || The princess cried day and night, and died of sadness.
+Poco después, Popocatépetl regresó victorioso. || Soon after, Popocatépetl returned victorious.
+Cuando supo lo que pasó, su corazón se rompió. || When he found out what had happened, his heart broke.
+Llevó el cuerpo de la princesa a lo alto de una montaña. || He carried the princess's body to the top of a mountain.
+La acostó con cuidado, se arrodilló a su lado y encendió una antorcha. || He laid her down carefully, knelt by her side and lit a torch.
+Allí se quedó, cuidándola, sin moverse nunca más. || There he stayed, watching over her, never moving again.
+Con el tiempo, la nieve los cubrió y los dos se convirtieron en volcanes. || With time, the snow covered them and the two turned into volcanoes.
+Hoy, desde la Ciudad de México, en los días claros se pueden ver. || Today, from Mexico City, on clear days you can see them.
+Iztaccíhuatl parece una mujer dormida bajo la nieve. || Iztaccíhuatl looks like a woman sleeping under the snow.
+Y a veces Popocatépetl echa humo. Dicen que todavía lleva su antorcha encendida. || And sometimes Popocatépetl gives off smoke. They say he is still carrying his torch, lit.
+? ¿Quién era Popocatépetl? | Un guerrero | Un rey | Un hombre celoso | 0
+? ¿Por qué murió la princesa? | De tristeza, por una mentira | En la guerra | Por el frío | 0
+? ¿Por qué echa humo Popocatépetl, según la leyenda? | Todavía lleva su antorcha | Está enojado | Tiene frío | 0

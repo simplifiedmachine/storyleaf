@@ -1,0 +1,923 @@
+우리 = we; our
+동네 = neighborhood
+시장에는 = at the market (topic)
+사과를 = apples (object)
+파는 = who sells | 팔다 (sell), ㄹ drops before -는
+할머니가 = grandmother (subject)
+계세요 = is there (honorific) | 있다 → 계시다 for elders
+할머니의 = grandmother's
+가게는 = the shop (topic)
+아주 = very
+작지만 = is small, but | 작다 + -지만 (but)
+사과는 = the apples (topic)
+정말 = really
+맛있어요 = are delicious | 맛있다
+저는 = I (topic, polite)
+학교에 = to school
+가기 = going | 가다 + -기 (noun form); -기 전에 = before doing
+전에 = before
+매일 = every day
+그 = that
+가게에 = to the shop
+가요 = go | 가다
+할머니는 = grandmother (topic)
+항상 = always
+웃으면서 = while smiling | 웃다 + -(으)면서 (while)
+학생 = student
+오늘도 = today too
+공부 = study
+열심히 = hard, diligently
+해요 = do | 하다; 공부 열심히 해요 = study hard
+라고 = (quote marker: "…") | direct quote + 라고
+말씀하세요 = says (honorific) | 말씀하시다
+그런데 = but, by the way
+지난주 = last week
+월요일에 = on Monday
+가게 = shop
+문이 = the door (subject)
+닫혀 = closed | 닫히다 (be closed); 닫혀 있다 = be closed (state)
+있었어요 = was; there was | 있다, past
+화요일에도 = on Tuesday too
+수요일에도 = on Wednesday too
+걱정이 = worry (subject)
+돼서 = became, so | 되다 + -어서; 걱정이 되다 = to get worried
+옆 = next to, side
+아저씨에게 = to the man (middle-aged)
+물어봤어요 = asked | 묻다 (ㄷ irregular → 물어) + 보다
+다리를 = leg (object)
+다쳐서 = hurt, so | 다치다 + -어서 (because)
+병원에 = at/to the hospital
+수업이 = class (subject)
+끝난 = finished | 끝나다 + -ㄴ (past modifier)
+후에 = after
+친구들과 = with friends
+같이 = together
+가기로 = to go | -기로 하다 = decide to
+했어요 = did; decided | 하다, past
+꽃을 = flowers (object)
+사고 = buy | 사다 + -고; -고 싶다 = want to
+싶었지만 = wanted to, but | 싶다 + past + -지만
+돈이 = money (subject)
+별로 = not really, not much (with negative)
+없었어요 = didn't have | 없다, past
+그래서 = so, therefore
+우리는 = we (topic)
+할머니에게 = to grandmother
+편지를 = letter (object)
+썼어요 = wrote | 쓰다 (ㅡ drops) + past
+할머니 = grandmother
+빨리 = quickly, soon
+나으세요 = please get well | 낫다 (ㅅ irregular: ㅅ drops) + -(으)세요
+사과가 = apples (subject)
+너무 = so, too
+먹고 = eat | 먹다 + -고; -고 싶다 = want to
+싶어요 = want to | 싶다
+갔을 = went | 가다, past + -(으)ㄹ; -았을 때 = when (past)
+때 = time, when
+침대에 = in bed
+누워 = lying down | 눕다 (ㅂ irregular → 누워)
+계셨어요 = was (honorific) | 계시다, past; 누워 계시다 = be lying down
+읽은 = (who) read | 읽다 + -은 (past modifier)
+눈물을 = tears (object)
+흘리면서 = while shedding | 흘리다 + -면서
+웃으셨어요 = smiled (honorific) | 웃다 + -(으)시 + past
+한 = one
+달 = month; moon
+후 = after, later
+가게가 = the shop (subject)
+다시 = again
+문을 = door (object); 문을 열다 = open for business
+열었어요 = opened | 열다, past
+앞에는 = in front (topic)
+새로운 = new | 새롭다 (ㅂ irregular)
+종이가 = paper; sign (subject)
+붙어 = stuck | 붙다; 붙어 있다 = be stuck on
+학생들은 = students (topic)
+사과 = apple
+개 = (counter for things)
+무료 = free (of charge)
+그날부터 = from that day
+학교 = school
+모두 = all, everyone
+시장에 = to the market
+시장 = market
+옛날 = old days, long ago
+옛날에 = once upon a time | 옛날 옛날에 = once upon a time
+흥부와 = Heungbu and
+놀부라는 = called Nolbu | 이름 + (이)라는 = named
+형제가 = brothers (subject)
+살았어요 = lived | 살다, past
+형 = older brother (of a male)
+놀부는 = Nolbu (topic)
+부자였지만 = was rich, but | 부자 + 이다 + past + -지만
+욕심이 = greed (subject)
+많고 = is a lot, and | 많다 + -고
+마음이 = heart, mind (subject)
+나빴어요 = was bad | 나쁘다 (ㅡ drops) + past
+동생 = younger sibling
+흥부는 = Heungbu (topic)
+가난했지만 = was poor, but | 가난하다 + past + -지만
+착하고 = kind, and | 착하다 + -고
+따뜻했어요 = was warm | 따뜻하다, past
+어느 = one, a certain
+봄날 = spring day
+다리가 = leg (subject)
+부러진 = broken | 부러지다 + -ㄴ
+제비를 = swallow (bird, object)
+발견했어요 = found | 발견하다
+제비의 = the swallow's
+정성껏 = with all one's heart, carefully
+치료해 = treat | 치료하다; 치료해 주다 = treat (for someone)
+주었어요 = gave; did for | 주다, past
+가을이 = autumn (subject)
+되자 = as soon as it became | 되다 + -자 (as soon as)
+제비는 = the swallow (topic)
+따뜻한 = warm | 따뜻하다 + -ㄴ
+남쪽 = south
+나라로 = to the country
+날아갔어요 = flew away | 날다 + 가다, past
+다음 = next
+해 = year; sun
+봄 = spring
+제비가 = the swallow (subject)
+박씨 = gourd seed
+하나를 = one (object)
+물고 = holding in its mouth, and | 물다 + -고
+돌아왔어요 = came back | 돌아오다, past
+흥부가 = Heungbu (subject)
+박씨를 = gourd seed (object)
+심자 = as soon as he planted | 심다 + -자
+지붕 = roof
+위에 = on top
+커다란 = huge | 커다랗다 (ㅎ irregular)
+박이 = gourds (subject)
+열렸어요 = grew, bore (fruit) | 열리다, past
+박을 = gourd (object)
+자르니까 = when (he) cut | 자르다 + -(으)니까 (when, discovery)
+안에서 = from inside
+금과 = gold and
+쌀과 = rice and
+비단이 = silk (subject)
+끝없이 = endlessly
+나왔어요 = came out | 나오다, past
+하루아침에 = overnight
+부자가 = rich man (subject)
+되었어요 = became | 되다, past
+이 = this
+이야기를 = story (object)
+들은 = (who) heard | 듣다 (ㄷ irregular → 들) + -은
+부러웠어요 = was jealous | 부럽다 (ㅂ irregular → 부러워)
+잡아서 = caught, and | 잡다 + -아서
+일부러 = on purpose
+부러뜨렸어요 = broke (it) | 부러뜨리다, past
+그리고 = and
+대충 = roughly, carelessly
+주고 = gave, and | 주다 + -고
+날려 = sending flying | 날리다
+보냈어요 = sent | 보내다, past; 날려 보내다 = set free
+제비도 = the swallow too
+가져왔어요 = brought | 가져오다, past
+신이 = excitement (subject) | 신이 나다 = be excited
+나서 = arose, so | 나다 + -아서
+잘랐어요 = cut | 자르다 (르 irregular → 잘라)
+박 = gourd
+도깨비들이 = goblins (subject)
+나와서 = came out, and | 나오다 + -아서
+놀부의 = Nolbu's
+집과 = house and
+돈을 = money (object)
+가져갔어요 = took away | 가져가다, past
+갈 = to go | 가다 + -(으)ㄹ (future modifier)
+곳이 = place (subject)
+없어진 = (who) came to have none | 없어지다 + -ㄴ
+흥부의 = Heungbu's
+집을 = house (object)
+찾아갔어요 = went to visit | 찾아가다, past
+형을 = older brother (object)
+반갑게 = gladly | 반갑다 + -게
+맞아 = welcoming | 맞다 (receive)
+주었고 = did (for him), and | 주다 + past + -고
+그때서야 = only then
+자기 = his own, oneself
+잘못을 = mistake, wrongdoing (object)
+깨달았어요 = realized | 깨닫다 (ㄷ irregular → 깨달아)
+놀부 = Nolbu
+민수는 = Minsu (topic)
+아침 = morning
+2호선 = Line 2 (subway) | 이호선
+지하철을 = subway (object)
+타고 = taking, and | 타다 + -고
+회사에 = to the company, to work
+지하철은 = the subway (topic)
+사람이 = people (subject)
+많아서 = there are many, so | 많다 + -아서
+앉을 = sit | 앉다 + -을; -(으)ㄹ 수 없다 = cannot
+수 = way, possibility | -(으)ㄹ 수 있다/없다 = can/cannot
+없어요 = there isn't; cannot | 없다
+비 = rain
+오는 = coming | 오다 + -는; 비 오는 = rainy
+민수 = Minsu (man's name)
+앞에 = in front of
+노란 = yellow | 노랗다 (ㅎ irregular)
+우산을 = umbrella (object)
+든 = holding | 들다 (ㄹ drops) + -ㄴ
+여자가 = woman (subject)
+서 = standing | 서다; 서 있다 = be standing
+여자는 = the woman (topic)
+책을 = book (object)
+읽고 = reading | 읽다 + -고; -고 있다 = be doing
+있었는데 = was (doing), and | 있다 + past + -는데 (background)
+민수가 = Minsu (subject)
+좋아하는 = liked | 좋아하다 + -는
+소설이었어요 = was a novel | 소설 + 이다, past
+말을 = words (object) | 말을 걸다 = speak to someone
+걸고 = speak to | 걸다 + -고
+부끄러웠어요 = was shy | 부끄럽다 (ㅂ irregular)
+그때 = at that time, just then
+강남역에서 = at Gangnam Station
+급하게 = in a hurry | 급하다 + -게
+내렸어요 = got off | 내리다, past
+의자 = seat, chair
+옆에 = next to
+우산이 = umbrella (subject)
+남아 = remaining | 남다; 남아 있다 = be left
+들고 = holding, and | 들다 + -고
+뛰어나갔지만 = ran out, but | 뛰어나가다 + past + -지만
+벌써 = already
+보이지 = be seen | 보이다 + -지 않다 (not)
+않았어요 = was not | 않다, past
+날부터 = from the day
+가지고 = carrying | 가지다; 가지고 다니다 = carry around
+다녔어요 = went around | 다니다, past
+같은 = same
+시간 = time
+칸에 = in the (subway) car
+탔지만 = rode, but | 타다 + past + -지만
+여자를 = woman (object)
+볼 = see | 보다 + -ㄹ; 볼 수 없다 = couldn't see
+일주일 = one week
+작은 = small | 작다 + -은
+종이에 = on paper
+메모를 = note (object)
+써서 = wrote, and | 쓰다 + -어서
+우산에 = on the umbrella
+붙였어요 = stuck, attached | 붙이다, past
+우산의 = the umbrella's
+주인을 = owner (object)
+찾습니다 = am looking for (formal) | 찾다 + -습니다
+소설의 = the novel's
+마지막 = last
+장이 = chapter (subject)
+궁금하시면 = if you're curious (honorific) | 궁금하다 + -시 + -면
+연락 = contact
+주세요 = please give | 주다 + -세요; 연락 주세요 = please contact me
+역의 = the station's
+분실물 = lost item
+센터에 = at the center
+맡겼어요 = left (in someone's care) | 맡기다, past
+며칠 = a few days
+모르는 = unknown | 모르다 + -는
+번호로 = from a number
+문자가 = text message (subject)
+왔어요 = came | 오다, past
+우산 = umbrella
+찾았어요 = found | 찾다, past
+감사합니다 = thank you (formal)
+장은 = the chapter (topic)
+이미 = already
+읽었어요 = read (past) | 읽다, past
+실망했어요 = was disappointed | 실망하다
+하나 = one
+더 = more
+대신 = instead
+작가의 = the author's
+새 = new
+책이 = book (subject)
+주에 = in the week | 다음 주에 = next week
+나와요 = comes out | 나오다
+서점에 = to the bookstore
+갈래요 = shall we go? want to go? | 가다 + -(으)ㄹ래요 (intention, offer)
+그날 = that day
+밤 = night
+기뻐서 = was happy, so | 기쁘다 (ㅡ drops) + -어서
+잠을 = sleep (object)
+잘 = sleep | 자다 + -ㄹ; 잘 수 없다 = couldn't sleep
+지하철의 = the subway's
+산골 = mountain valley
+마을에 = in a village
+엄마와 = mother and
+오누이가 = brother and sister (subject)
+엄마는 = mother (topic)
+고개 = hill pass
+너머 = over, beyond
+부잣집에 = to a rich house
+가서 = went, and | 가다 + -아서 (sequence)
+일을 = work (object)
+하고 = do, and | 하다 + -고
+떡을 = rice cake (object)
+받아 = receiving | 받다; 받아 오다 = bring back
+날 = day
+엄마가 = mother (subject)
+고개를 = hill pass (object)
+넘는데 = was crossing, when | 넘다 + -는데 (background)
+호랑이가 = tiger (subject)
+나타났어요 = appeared | 나타나다, past
+떡 = rice cake
+주면 = if (you) give | 주다 + -면
+안 = not
+잡아먹지 = won't eat (you) | 잡아먹다 + -지 (casual statement)
+하나씩 = one by one
+주었지만 = gave, but | 주다 + past + -지만
+호랑이는 = the tiger (topic)
+계속 = continuously
+따라왔어요 = followed | 따라오다, past
+결국 = in the end
+떡이 = rice cakes (subject)
+다 = all
+떨어지자 = as soon as (they) ran out | 떨어지다 + -자
+엄마를 = mother (object)
+잡아먹었어요 = ate (her) | 잡아먹다, past
+엄마 = mom
+옷을 = clothes (object)
+입고 = wearing, and | 입다 + -고
+오누이의 = the siblings'
+집으로 = to the house
+갔어요 = went | 가다, past
+얘들아 = kids! (calling) | 얘들 + 아 (vocative)
+왔다 = has come (plain) | 오다, past, plain style
+문 = door
+좀 = please, a little | softens requests
+열어라 = open! (plain command) | 열다 + -어라
+목소리가 = voice (subject)
+이상해서 = was strange, so | 이상하다 + -해서
+오빠가 = older brother (subject; said by a girl)
+손을 = hand (object)
+보여 = show | 보이다 → 보여
+달라고 = asking to (give/do) | 달라고 하다 = ask for
+문틈으로 = through the gap in the door
+들어온 = which came in | 들어오다 + -ㄴ
+손은 = the hand (topic)
+털이 = hair, fur (subject)
+거칠었어요 = was rough | 거칠다, past
+호랑이다 = it's a tiger! | 호랑이 + 이다
+오누이는 = the siblings (topic)
+뒷문으로 = through the back door
+도망가서 = ran away, and | 도망가다 + -아서
+우물가의 = by the well
+나무 = tree
+위로 = up (to the top)
+올라갔어요 = climbed up | 올라가다, past
+호랑이도 = the tiger too
+나무에 = the tree (to)
+오르려고 = trying to climb | 오르다 + -(으)려고 (in order to)
+했지만 = did, but | 하다 + past + -지만
+자꾸 = repeatedly
+미끄러졌어요 = slipped | 미끄러지다, past
+하늘을 = sky (object)
+보고 = looking at, and | 보다 + -고
+간절히 = earnestly
+기도했어요 = prayed | 기도하다
+하느님 = God
+저희를 = us (humble, object)
+살려 = save | 살리다; 살려 주다 = save (for someone)
+주시려면 = if you intend to (honorific) | 주다 + -시 + -려면
+튼튼한 = strong, sturdy | 튼튼하다 + -ㄴ
+동아줄을 = thick rope (object)
+내려 = lower, send down | 내리다; 내려 주세요 = please send down
+그러자 = then, thereupon
+하늘에서 = from the sky
+동아줄이 = rope (subject)
+내려왔어요 = came down | 내려오다, past
+똑같이 = in the same way
+기도했지만 = prayed, but
+호랑이에게는 = for the tiger (topic)
+썩은 = rotten | 썩다 + -은
+줄이 = rope (subject)
+줄을 = rope (object)
+올라가다가 = while climbing up (then…) | 올라가다 + -다가 (interrupted action)
+끊어져서 = snapped, so | 끊어지다 + -어서
+떨어졌어요 = fell | 떨어지다, past
+하늘로 = to the sky
+올라간 = who went up | 올라가다 + -ㄴ
+오빠는 = older brother (topic)
+달이 = moon (subject)
+되었고 = became, and | 되다 + past + -고
+동생은 = younger sibling (topic)
+해가 = sun (subject)
+밤이 = night (subject)
+무서워서 = was scared, so | 무섭다 (ㅂ irregular → 무서워) + -서
+오빠와 = with older brother
+서로 = each other
+바꿔서 = switched, and | 바꾸다 + -어서
+낮에 = in the daytime
+밝히게 = to light up | 밝히다 + -게 되다 (come to)
+되었대요 = they say (she) came to | 되다 + past + -대요 (hearsay)
+해님 = Mr. Sun | 해 + 님 (honorific)
+달님 = Mr. Moon
+11월 = November | 십일월
+말이 = end (subject) | 11월 말 = end of November
+되면 = when it becomes | 되다 + -면
+가족은 = family (topic)
+댁에 = at (grandma's) house (honorific of 집)
+모여서 = gather, and | 모이다 + -어서
+김장을 = kimjang (making winter kimchi) (object)
+김장은 = kimjang (topic)
+겨울 = winter
+동안 = during
+먹을 = to eat | 먹다 + -을 (future modifier)
+김치를 = kimchi (object)
+한꺼번에 = all at once
+많이 = a lot
+만드는 = making | 만들다 (ㄹ drops) + -는
+거예요 = it is (that…) | 것 + 이에요 = 거예요
+올해는 = this year (topic)
+배추를 = napa cabbage (object)
+백 = hundred
+포기나 = heads (of cabbage), as many as | 포기 + (이)나 (emphasis on quantity)
+준비했어요 = prepared | 준비하다
+일찍 = early
+삼촌들은 = uncles (topic)
+소금물에 = in salt water
+절였어요 = salted, soaked | 절이다, past
+이모들은 = aunts (mother's sisters, topic)
+고춧가루 = red chili powder
+마늘 = garlic
+생강을 = ginger (object)
+넣어서 = putting in, and | 넣다 + -어서
+빨간 = red | 빨갛다 (ㅎ irregular)
+양념을 = seasoning (object)
+만들었어요 = made | 만들다, past
+이번에 = this time
+처음으로 = for the first time
+도와주기로 = to help | 도와주다 + -기로 (decide to)
+고무장갑을 = rubber gloves (object)
+끼고 = putting on (gloves), and | 끼다 + -고
+배추 = napa cabbage
+사이사이에 = in between
+발랐어요 = spread, applied | 바르다 (르 irregular → 발라)
+생각보다 = than I thought
+힘들고 = was hard, and | 힘들다 + -고
+손이 = hands (subject)
+매웠어요 = stung (from spice) | 맵다 (ㅂ irregular → 매워)
+쉬지 = rest | 쉬다 + -지 않고 (without doing)
+않고 = without | -지 않고
+일하셨어요 = worked (honorific) | 일하다 + -시 + past
+힘들지 = tiring | 힘들다 + -지; (casual) of course it's tiring
+않으세요 = aren't you? (honorific) | 않다 + -(으)세요
+그래도 = even so, still
+가족들이 = family members (subject)
+맛있게 = deliciously | 맛있다 + -게
+생각을 = thought (object) | -(으)ㄹ 생각을 하면 = when I think of
+하면 = if/when (I) do | 하다 + -면
+괜찮아 = it's okay (casual) | 괜찮다
+점심에는 = for lunch (topic)
+갓 = freshly, just
+만든 = made | 만들다 (ㄹ drops) + -ㄴ
+김치와 = kimchi and
+수육을 = boiled pork slices (object)
+먹었어요 = ate | 먹다, past
+배추에 = in cabbage
+싸서 = wrapping, and | 싸다 + -아서
+먹으니까 = when (we) ate | 먹다 + -(으)니까
+맛있었어요 = was delicious | 맛있다, past
+저녁에는 = in the evening (topic)
+통에 = into containers
+담아서 = putting in, and | 담다 + -아서
+가족마다 = each family | -마다 = each, every
+나눴어요 = shared, divided | 나누다, past
+옆집 = next door
+할아버지와 = grandfather and; with the old man
+경비 = security guard
+아저씨에게도 = to the man too
+보내셨어요 = sent (honorific) | 보내다 + -시 + past
+김치는 = kimchi (topic)
+나눠 = sharing | 나누다 → 나눠
+먹어야 = must eat (to…) | 먹다 + -어야 (only if)
+맛있는 = delicious | 맛있다 + -는
+거야 = it is (casual) | 것 + 이야
+집에 = (to) home
+돌아오는 = coming back | 돌아오다 + -는
+차 = car
+손에서 = from (my) hands
+아직 = still
+김치 = kimchi
+냄새가 = smell (subject)
+났어요 = there was (a smell) | 나다, past; 냄새가 나다 = to smell
+하지만 = however
+싫지 = disliked | 싫다 + -지 않다 (not)
+냄새 = smell
+같았거든요 = because it was like | 같다 + past + -거든요 (because, you see)
+김장하는 = making kimchi | 김장하다 + -는
+한국에는 = in Korea (topic)
+재미있는 = interesting | 재미있다 + -는
+있어요 = there is | 있다
+첫눈이 = first snow (subject)
+사람을 = person (object)
+만나면 = if (you) meet | 만나다 + -면
+사랑이 = love (subject)
+이루어진대요 = they say comes true | 이루어지다 + -ㄴ대요 (hearsay)
+지민이와 = Jimin and | -이 added to names ending in a consonant (casual)
+서준이는 = Seojun (topic)
+초등학교 = elementary school
+때부터 = since the time
+가장 = most
+친한 = close (friends) | 친하다 + -ㄴ
+친구였어요 = were friends | 친구 + 이다, past
+고등학교를 = high school (object)
+졸업하던 = (the day they) graduated | 졸업하다 + -던 (past, recalled)
+두 = two
+사람은 = people (topic)
+약속을 = promise (object)
+십 = ten
+년 = year(s)
+첫눈 = first snow
+앞 = front
+떡볶이집에서 = at the tteokbokki shop
+만나자 = let's meet | 만나다 + -자 (let's, casual)
+지민이는 = Jimin (topic)
+서울로 = to Seoul
+부산으로 = to Busan
+대학을 = university (object)
+처음에는 = at first
+자주 = often
+연락했지만 = contacted, but | 연락하다 + past + -지만
+점점 = gradually
+바빠져서 = became busy, so | 바쁘다 → 바빠지다 + -어서
+연락이 = contact (subject)
+끊겼어요 = was cut off | 끊기다, past
+년이 = years (subject)
+지났어요 = passed | 지나다, past
+십이월의 = of December
+저녁 = evening
+회사에서 = from the office
+나온 = came out | 나오다 + -ㄴ
+깜짝 = with a start
+놀랐어요 = was surprised | 놀라다, past
+하얀 = white | 하얗다 (ㅎ irregular)
+눈이 = snow (subject)
+내리고 = falling | 내리다 + -고 있다
+첫눈이었어요 = it was the first snow
+약속이 = promise (subject)
+생각났어요 = came to mind | 생각나다, past
+설마 = surely not, could it be
+기억하고 = remembering | 기억하다 + -고 있다
+있을까 = would (he) be? | 있다 + -(으)ㄹ까 (wondering)
+고민하다가 = after hesitating | 고민하다 + -다가
+고향으로 = to her hometown
+가는 = going | 가다 + -는
+기차를 = train (object)
+탔어요 = took (a vehicle) | 타다, past
+아홉 = nine
+시 = o'clock
+떡볶이집은 = the tteokbokki shop (topic)
+전과 = (as) before | 전 + 과 (with)
+똑같았어요 = was exactly the same | 똑같다, past
+혼자 = alone
+떡볶이를 = tteokbokki (spicy rice cakes, object)
+시켰어요 = ordered | 시키다, past
+사장님이 = the owner (honorific, subject)
+봉투 = envelope
+주셨어요 = gave (honorific) | 주다 + -시 + past
+어떤 = a certain, some
+남자가 = man (subject)
+매년 = every year
+와서 = comes, and | 오다 + -아서
+이걸 = this (object) | 이것을 → 이걸
+맡기고 = leaves (in care), and | 맡기다 + -고
+오늘은 = today (topic)
+기차가 = train (subject)
+늦어서 = is late, so | 늦다 + -어서
+조금 = a little
+늦는대요 = he says he'll be late | 늦다 + -는대요 (reported speech)
+안에는 = inside (topic)
+편지가 = letters (subject)
+열 = ten
+통 = (counter for letters)
+들어 = inside | 들다; 들어 있다 = be contained
+첫 = first
+번째 = (ordinal) -th | 첫 번째 = the first
+열리고 = opened, and | 열리다 + -고
+눈을 = snow (object) | 눈을 맞다 = get snowed on
+맞은 = (who) got hit by | 맞다 + -은
+서준이가 = Seojun (subject)
+숨을 = breath (object)
+쉬며 = while breathing | 쉬다 + -며 (while)
+웃었어요 = smiled | 웃다, past
+기다렸어 = did you wait? (casual) | 기다리다, past
+가 = go | 가다 + -아; 가 보세요 = go and see
+가끔 = sometimes
+가는데 = are going, and | 가다 + -는데 (background)
+가르쳐 = teach | 가르치다 → 가르쳐; 가르쳐 줄래요? = will you teach me?
+가져가요 = take, bring (along) | 가져가다
+가져와야 = must bring | 가져오다 + -아야 하다 (must)
+가족을 = family (object)
+감고 = closing (eyes) | 감다 + -고; 눈을 감다 = close one's eyes
+거였어요 = it was (a thing that…) | 것 + 이다, past
+걱정하지 = worry | 걱정하다 + -지 마 (don't)
+것도 = (the act of…) too | 것 + 도
+것이 = thing (subject)
+결혼 = marriage, wedding
+결혼했어요 = married | 결혼하다, past
+계란을 = egg (object)
+계시죠 = you're (still) there, right? (honorific) | 계시다 + -죠 (confirming)
+계신 = who is (honorific) | 계시다 + -ㄴ
+고마워서 = because (it was) grateful | 고맙다 (ㅂ irregular → 고마워) + -서
+고맙다 = thank you (plain, to a younger person) | 고맙다
+고장 = breakdown | 고장 나다 = to break down
+고치기 = fixing | 고치다 + -기; 고치기 어렵다 = hard to fix
+공부하지만 = studies, but | 공부하다 + -지만
+공원에 = to the park
+공원에는 = at the park (topic)
+그럼 = then, in that case
+그리워서 = missed, so | 그립다 (ㅂ irregular → 그리워) + -서
+그만할래요 = I want to stop | 그만하다 + -(으)ㄹ래요
+김 = dried seaweed (gim)
+김밥 = kimbap (seaweed rice roll)
+김밥은 = kimbap (topic)
+김밥을 = kimbap (object)
+김밥이에요 = it's kimbap | 김밥 + 이에요
+꺼내 = taking out | 꺼내다; 꺼내 주다 = take out for someone
+꼭 = tightly; surely
+나갔어요 = went out, moved forward | 나가다, past
+나무꾼은 = the woodcutter (topic)
+나무꾼이 = the woodcutter (subject)
+나무를 = wood, tree (object) | 나무를 하다 = gather firewood
+나지 = come out | 나다 + -지 않다 (not); 소리가 나지 않다 = make no sound
+나타나서 = appeared, and | 나타나다 + -아서
+낳고 = gave birth, and | 낳다 + -고
+낳기 = giving birth | 낳다 + -기; -기 전에 = before
+내려오는 = coming down | 내려오다 + -는
+내려와요 = come down | 내려오다
+넘어졌어 = fell down (casual) | 넘어지다, past
+넘어졌어요 = fell down | 넘어지다, past
+넘어지는 = falling | 넘어지다 + -는
+넣고 = adding, and | 넣다 + -고
+노래가 = song (subject)
+노래를 = song (object)
+노을이 = sunset glow (subject)
+놓으면 = if (you) let go | 놓다 + -(으)면
+단무지 = yellow pickled radish
+당근 = carrot
+대답이 = answer (subject)
+도시락을 = packed lunch (object)
+돌려주면 = if (you) give back | 돌려주다 + -면
+돌아가신 = who passed away (honorific) | 돌아가시다 + -ㄴ
+돌아가지 = go back | 돌아가다 + -지 못하다 (cannot)
+돼 = (it's) okay; must not | 되다 → 돼; 안 돼 = must not
+돼요 = is okay; must not | 되다; 안 돼요 = you must not
+되셨어요 = became (honorific) | 되다 + -시 + past
+두레박을 = well bucket (object)
+둘을 = two (object)
+뒤를 = back (object); 뒤를 보다 = look back
+뒤에 = behind
+뒤에서 = from behind
+들려주세요 = please let (him) hear, play | 들려주다 + -세요
+들렸어요 = was heard | 들리다, past
+들으세요 = listen (honorific) | 듣다 (ㄷ irregular → 들으) + -세요
+들을 = listen | 듣다 + -을; 들을 수 있다 = can listen
+따라 = along | 따라 부르다 = sing along
+땅에 = on the ground, on earth
+땅콩버터 = peanut butter
+뚱뚱해서 = was fat, so | 뚱뚱하다 + -해서
+뛰어왔어요 = came running | 뛰어오다, past
+뜨는 = rising (moon) | 뜨다 + -는
+라디오 = radio
+라디오가 = radio (subject)
+라디오는 = radio (topic)
+라디오로 = on the radio
+라디오를 = radio (object)
+마 = don't | -지 마 = don't (casual command)
+마리가 = (counter for animals) (subject) | 사슴 한 마리 = one deer
+마음씨 = heart, nature | 마음씨 착한 = good-hearted
+만 = rolled | 말다 (ㄹ drops) + -ㄴ; 김밥을 말다 = roll kimbap
+만났어요 = met | 만나다, past
+만들어 = making | 만들다; 만들어 주다 = make for someone
+많았어요 = there were many | 많다, past
+말고 = not … but | 아래를 보지 말고 = don't look down
+말대로 = as (he) said | 말 + 대로 (as)
+말씀도 = words (honorific) too | 아무 말씀도 안 하다 = say nothing
+말씀드렸어요 = told (humble) | 말씀드리다, past
+말씀하셨어요 = said (honorific) | 말씀하시다, past
+말했어요 = said | 말하다, past
+맛있다 = it's tasty! (plain exclamation) | 맛있다
+먹어 = eat | 먹다; 먹어 보다 = try eating
+먼저 = first
+멀리서 = from far away
+멀리에서 = from far away
+몇 = several; how many
+모아서 = saving up, and | 모으다 (ㅡ drops → 모아) + -서
+목욕하러 = to bathe | 목욕하다 + -러 (in order to, with movement)
+몰래 = secretly
+못 = cannot | 못 + verb = can't do
+못한 = who couldn't | 못하다 + -ㄴ
+못해요 = can't do it | 못하다
+무릎이 = knee (subject)
+물었어요 = asked | 묻다 (ㄷ irregular → 물어), past
+뭘 = what (object) | 무엇을 → 뭘
+미국식 = American-style | -식 = style
+미국에서 = from America
+바람이 = wind (subject)
+박수를 = applause (object) | 박수를 치다 = clap
+반에 = in (our) class
+반에서 = in (our) class
+밟았어요 = stepped on, pedaled | 밟다, past
+밤마다 = every night | -마다 = every
+밤에 = at night
+밥에 = to the rice
+밥을 = rice (object)
+방법을 = method, way (object)
+방에는 = in the room (topic)
+방에서 = from the room
+배우는 = learning | 배우다 + -는; 배우는 거야 = it's (part of) learning
+배우자 = let's learn | 배우다 + -자
+번만 = only (one) time | 한 번만 = just once
+번은 = times (topic) | 백 번은 = at least a hundred times
+번이나 = as many as … times | 몇 번이나 = several times
+별을 = stars (object)
+보내면 = if (people) send | 보내다 + -면
+보니 = when (I) looked | 보다 + -니; 알고 보니 = it turned out
+보니까 = when (I) looked | 보다 + -니까 (discovery)
+보름달이 = full moon (subject)
+보며 = while looking | 보다 + -며
+보면서 = while looking | 보다 + -면서
+보세요 = (try) and see | 보다 + -세요; -아 보세요 = try doing
+보이셨어요 = looked (honorific) | 보이다 + -시 + past
+보지 = look | 보다 + -지 말고 (don't)
+보통 = usually
+봐 = look! (casual) | 보다 → 봐
+부르고 = singing | 부르다 + -고 있다
+부품을 = parts (object)
+부품이 = parts (subject)
+불려요 = is called | 부르다 → 불리다 (passive)
+불쌍해서 = felt sorry, so | 불쌍하다 + -해서
+비밀 = secret
+사 = buy | 사다 → 사; 사 주다 = buy for someone
+사냥꾼이 = hunter (subject)
+사람들이 = people (subject)
+사슴 = deer
+사슴은 = the deer (topic)
+사슴을 = the deer (object)
+사슴의 = the deer's
+사슴이 = the deer (subject)
+사연을 = story, letter (object) | 사연 = personal story sent to radio
+산속 = in the mountains
+산에서 = on the mountain
+살아났어요 = came back to life | 살아나다, past
+살인데 = am … years old, but | 살 + 이다 + -ㄴ데
+생각하다가 = after thinking (for a moment) | 생각하다 + -다가
+생각했대요 = they say (he) thought | 생각하다 + past + -대요 (hearsay)
+선녀는 = the fairy (topic)
+선녀들이 = fairies (subject)
+선녀와 = with the fairy; the fairy and
+선녀의 = the fairy's
+선물로 = as a gift
+선생님이 = teacher (subject)
+세 = three | 세 번째 = the third
+셋 = three
+소금을 = salt (object)
+소리가 = sound (subject)
+소리치셨어요 = shouted (honorific) | 소리치다 + -시 + past
+소풍 = picnic, school outing
+소풍에는 = on a picnic (topic)
+소풍을 = picnic (object) | 소풍을 가다 = go on a picnic
+수리점 = repair shop
+수리점에 = to the repair shop
+숨겨 = hiding | 숨기다 → 숨겨; 숨겨 주다 = hide for someone
+숨기면 = if (you) hide | 숨기다 + -면
+슬퍼 = sad | 슬프다 (ㅡ drops → 슬퍼); 슬퍼 보이다 = look sad
+슬픈 = sad | 슬프다 + -ㄴ
+시금치 = spinach
+시에 = at … o'clock
+시원했어요 = was cool, refreshing | 시원하다, past
+시작했어요 = began | 시작하다, past
+싸 = pack | 싸다 → 싸; 싸 오다 = pack and bring
+아내가 = wife (subject)
+아니면 = if not | 아니다 + -면; …가 아니면 안 돼 = it has to be…
+아니야 = no (casual) | 아니다
+아래를 = down, below (object)
+아무 = any | 아무 말씀도 안 하다 = say nothing at all
+아빠 = dad
+아빠가 = dad (subject)
+아빠는 = dad (topic)
+아빠도 = dad too
+아이 = child
+아이를 = child (object)
+아이스크림을 = ice cream (object)
+아저씨는 = the man (topic)
+아팠어요 = hurt | 아프다 (ㅡ drops) + past
+안고 = holding in arms | 안다 + -고
+안아 = hugging | 안다 → 안아; 안아 주다 = hug
+안에 = inside
+앉아서 = sat, and | 앉다 + -아서
+알고 = knowing | 알다 + -고; 알고 보니 = it turned out
+알려 = let know | 알리다 → 알려; 알려 주다 = tell, inform
+앞으로 = forward
+앞을 = ahead (object)
+얇게 = thinly | 얇다 + -게
+어 = huh? oh?
+어려워요 = is difficult | 어렵다 (ㅂ irregular → 어려워)
+어려워해요 = finds (it) difficult | 어렵다 → 어려워하다
+어렸을 = was young | 어리다 + past + -을; 어렸을 때 = when (I was) young
+어머니가 = mother (subject)
+어머니를 = mother (object)
+어머니와 = with (his) mother
+얼굴을 = face (object) | 얼굴을 하다 = make a face
+엄마들이 = moms (subject)
+없어서 = since there aren't | 없다 + -어서
+없어졌어요 = disappeared | 없어지다, past
+엠마 = Emma
+엠마가 = Emma (subject)
+엠마는 = Emma (topic)
+엠마도 = Emma too
+엠마라는 = named Emma | 엠마 + (이)라는
+엠마의 = Emma's
+여기 = here
+연못에 = to the pond
+예뻤어요 = was pretty | 예쁘다 (ㅡ drops) + past
+오늘 = today
+오래된 = old | 오래되다 + -ㄴ
+온 = who came | 오다 + -ㄴ
+올라가서 = went up, and | 올라가다 + -아서
+올라가세요 = go up (honorific/please) | 올라가다 + -세요
+올랐어요 = got on, climbed | 오르다 (르 irregular → 올라) + past
+올렸어요 = put on top | 올리다, past
+와 = come | 오다 → 와; 싸 와 = pack and bring
+용돈을 = allowance, pocket money (object)
+울었어요 = cried | 울다, past
+이라고 = called | (이)라고 불리다 = be called
+이상한 = strange | 이상하다 + -ㄴ
+인생에서 = in (my) life
+인터넷으로 = on the internet
+읽기 = reading | 읽다 + -기; 읽기 시작하다 = start reading
+읽어 = read | 읽다 → 읽어; 읽어 주다 = read (for someone)
+입어 = wear | 입다 → 입어; 입어 보다 = try on
+입자마자 = as soon as (she) put on | 입다 + -자마자 (as soon as)
+있다고 = that (one) can | 있다 + -다고 (reported)
+있어 = am (here, doing) (casual) | 있다; 잡고 있어 = I'm holding
+있을 = be | 있다 + -을; -고 있을 때 = while (doing)
+자전거 = bicycle
+자전거가 = bicycle (subject)
+자전거를 = bicycle (object)
+자전거에 = on the bicycle
+잠깐 = for a moment
+잡고 = holding | 잡다 + -고 있다
+잡아 = holding | 잡다 → 잡아; 잡아 주다 = hold for someone
+저 = I (humble); that, over there | 저 멀리 = far over there
+저를 = me (humble, object)
+저에게 = to me (humble)
+전에는 = before (topic)
+전화가 = phone call (subject)
+절대 = never, absolutely (not)
+제 = my (humble)
+제일 = the most
+조용히 = quietly
+좋아하시던 = (whom she) used to like (honorific) | 좋아하다 + -시 + -던
+주는 = giving, doing for | 주다 + -는
+주셔 = do for (us) (honorific, casual) | 주시다 → 주셔
+주시고 = did for (me), and (honorific) | 주시다 + -고
+주시면서 = while doing for (me) (honorific) | 주시다 + -면서
+주신 = (that she) gave (honorific) | 주시다 + -ㄴ
+줄래요 = will you (do for me)? | 주다 + -(으)ㄹ래요
+직접 = directly, oneself
+진행자가 = host, presenter (subject)
+쫓아오고 = chasing (after) | 쫓아오다 + -고 있다
+쭉쭉 = smoothly, steadily (onomatopoeia)
+착한 = kind | 착하다 + -ㄴ
+참기름과 = sesame oil and
+처음 = first
+치셨어요 = clapped (honorific) | 치다 + -시 + past; 박수를 치다 = clap
+치즈와 = cheese and
+친구가 = friend (subject)
+친구들은 = friends (topic)
+크게 = loudly, greatly | 크다 + -게
+타는 = riding | 타다 + -는
+타서 = ride, and | 타다 + -아서 (often contracts to 타서)
+타요 = ride | 타다
+타죠 = ride, right? | 타다 + -죠 (seeking agreement)
+터졌어요 = burst | 터지다, past
+토요일 = Saturday
+토요일에 = on Saturday
+틀어 = play (music) | 틀다 → 틀어; 틀어 주다 = play for someone
+페달을 = pedal (object)
+편의점에서 = at the convenience store
+폈어요 = spread out | 펴다, past
+프로그램에 = to the program
+프로그램을 = program (object)
+프로그램이에요 = it's a program | 프로그램 + 이에요
+하셨어요 = said, did (honorific) | 하다 + -시 + past
+하셨지만 = did (honorific), but | 하다 + -시 + past + -지만
+학교에서 = at school
+한강 = the Han River (in Seoul)
+한강의 = of the Han River
+한국어를 = Korean (language) (object)
+한번 = once; give it a try | 한번 먹어 보세요 = try it
+할아버지 = grandfather
+할아버지가 = grandfather (subject)
+할아버지께 = to grandfather (honorific) | 께 = honorific of 에게
+할아버지는 = grandfather (topic)
+함께 = together
+햄과 = ham and
+했고 = did, and | 하다 + past + -고
+행복하게 = happily | 행복하다 + -게
+흔들고 = waving | 흔들다 + -고 있다
+흘러나왔어요 = flowed out, began to play | 흘러나오다, past

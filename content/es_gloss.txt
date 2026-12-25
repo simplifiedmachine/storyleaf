@@ -1,0 +1,733 @@
+cada = each, every
+mañana = morning; tomorrow | f. noun; "por la mañana" = in the morning
+lucía = Lucía | name
+abre = opens | abrir, present, he/she
+la = the; her/it | f. article or object pronoun
+ventana = window | f.
+de = of, from | "de su panadería" = of her bakery
+su = his, her, their, your (formal) | possessive
+pequeña = small, little | f. of pequeño
+panadería = bakery | f.; panadero = baker
+a = to, at | "a las siete" = at seven
+las = the | f. pl. article
+siete = seven
+y = and
+cinco = five | "las siete y cinco" = 7:05
+llega = arrives | llegar, present
+el = the | m. article
+mismo = same | "el mismo hombre"
+hombre = man | m.
+es = is | ser, present: identity, description
+un = a, an | m.
+señor = gentleman, Mr. | m.
+mayor = older; elderly | polite word for an old person
+con = with
+abrigo = coat | m.
+gris = grey
+sombrero = hat | m.
+azul = blue
+siempre = always
+compra = buys | comprar, present
+lo = it; the | "lo mismo" = the same thing
+una = a, an; one | f.
+barra = bar; loaf | "barra de pan" = loaf of bread
+pan = bread | m.
+cruasán = croissant | m.
+nunca = never | before the verb, no "no" needed
+habla = talks, speaks | hablar, present
+mucho = a lot, much
+solo = only; alone | adverb here
+dice = says | decir, present (irregular)
+buenos = good | m. pl. of bueno
+días = days | "buenos días" = good morning
+gracias = thank you
+pero = but
+lunes = Monday | days are lowercase in Spanish
+invierno = winter | m.
+no = no; not | goes before the verb
+viene = comes | venir, present (irregular: vengo, vienes, viene)
+martes = Tuesday
+tampoco = not either, neither | negative of también
+ni = nor, not even
+miércoles = Wednesday
+está = is | estar, present: state or location
+preocupada = worried | f.; estar preocupado/a
+sabe = knows | saber, present
+nombre = name | m.
+dónde = where | with accent in questions
+vive = lives | vivir, present
+jueves = Thursday
+niña = girl | f.; niño = boy
+entra = enters, comes in | entrar, present; "entrar en"
+en = in, on, at
+carta = letter | f.
+mi = my
+abuelo = grandfather | m.
+hospital = hospital | m.
+me = me, to me | object pronoun
+pidió = asked (for) | pedir, preterite, he/she: e→i
+traer = to bring | infinitive
+esto = this (thing) | neuter
+manos = hands | la mano is feminine
+frías = cold | f. pl. of frío
+querida = dear | f.; letter opening
+hace = ago; does, makes | "hace cuarenta años" = forty years ago
+cuarenta = forty
+años = years | m.
+yo = I
+trabajaba = used to work | trabajar, imperfect: past habit
+aquí = here
+esta = this | f.
+era = was | ser, imperfect: past description
+mía = mine | f.
+tu = your | informal
+abuela = grandmother | f.
+mejor = best; better
+aprendiz = apprentice
+cuando = when | no accent when not a question
+fui = I went | ir, preterite (same form as ser: I was)
+otra = another, other | f.
+ciudad = city | f.
+ella = she
+se = himself/herself; (reflexive) | "se quedó con" = kept
+quedó = stayed; kept | quedarse, preterite; "quedarse con" = keep
+horno = oven | m.
+mis = my | pl.
+recetas = recipes | f.
+ahora = now
+soy = I am | ser, present
+viejo = old | m.
+volví = I came back | volver, preterite; "volver a + inf" = do again
+vivir = to live | infinitive
+este = this | m.
+barrio = neighborhood | m.
+compro = I buy | comprar, present, yo
+para = for; in order to | "para saber" = in order to know
+saber = to know | infinitive
+si = if, whether | no accent
+siguen = continue, are still | seguir, present, they: e→i
+vivas = alive | f. pl.
+que = that; than | "mejor que" = better than
+mío = mine | m.
+lee = reads | leer, present
+dos = two
+veces = times | sing. vez; "dos veces" = twice
+sonríe = smiles | sonreír, present
+esa = that | f.
+tarde = afternoon; late | f. noun "la tarde"
+cierra = closes | cerrar, present: e→ie
+tienda = shop | f.
+temprano = early
+pone = puts | poner, present
+bolsa = bag | f.
+todavía = still, yet
+calientes = warm, hot | pl.
+camina = walks | caminar, present
+hacia = toward
+mano = hand | "de la mano" = holding hands
+del = of the | de + el
+daniel = Daniel | name
+al = to the | a + el
+aeropuerto = airport | m.
+madrid = Madrid
+muy = very
+cansado = tired | estar cansado
+después = after, afterwards | "después de" = after
+viaje = trip, journey | m.
+largo = long | false friend: not "large"
+busca = looks for | buscar, present
+maleta = suitcase | f.
+negra = black | f.
+toma = takes | tomar, present
+sale = goes out, leaves | salir, present
+rápido = fast, quickly
+taxi = taxi
+hotel = hotel
+queda = stays, is left | "se queda sin palabras" = is left speechless
+sin = without
+palabras = words | f.
+hay = there is, there are | from haber
+camisas = shirts | f.
+zapatos = shoes | m.
+vestido = dress | m.
+rojo = red | m.
+flamenco = flamenco | dance from Andalusia
+unas = some | f. pl.
+castañuelas = castanets | f.
+libro = book | m.
+grita = shouts | gritar, present
+dentro = inside | "dentro de" = inside of
+papel = paper | m.
+número = number | m.
+teléfono = telephone | m.
+carmen = Carmen | name
+llama = calls | llamar, present
+mujer = woman; wife | f.
+contesta = answers | contestar, present
+nerviosa = nervous | f.
+por = by, for, through | "por fin" = finally
+fin = end | "por fin" = at last
+tengo = I have | tener, present (irregular)
+tienes = you have | tener, present, tú
+muchos = many | m. pl.
+calcetines = socks | m.
+colores = colors | "de colores" = colorful
+verdad = truth | "¿verdad?" = right?
+sí = yes | with accent
+son = are | ser, present, they
+suerte = luck | f.
+explica = explains | explicar, present
+noche = night | f.; "esta noche" = tonight
+baila = dances | bailar, present
+concurso = competition, contest | m.
+importante = important
+puede = can | poder, present: o→ue
+bailar = to dance | infinitive
+problema = problem | m. (despite -a)
+sevilla = Seville | city in Andalusia
+quinientos = five hundred
+kilómetros = kilometers
+mira = looks at | mirar, present
+reloj = clock, watch | m.
+billete = ticket | m. (Spain); boleto in Latin America
+tren = train | m.
+roja = red | f.
+seis = six
+espera = waits (for) | esperar, present; also "hopes"
+estación = station | f.
+te = you, to you | informal object pronoun
+invito = I invite; it's on me | invitar, present, yo
+ver = to see; to watch | infinitive
+mínimo = minimum | "es lo mínimo" = it's the least (I can do)
+como = like, as | no accent
+fuego = fire | m.
+gana = wins; earns | ganar, present
+primer = first | before m. noun (primero)
+premio = prize | m.
+escenario = stage | m.
+micrófono = microphone | m.
+familia = family | f.
+profesora = teacher | f.
+los = the | m. pl.
+todo = all, the whole | "todo el teatro"
+teatro = theater | m.
+aplaude = applauds | aplaudir, present
+primera = first | f.
+vez = time, occasion | "por primera vez" = for the first time
+equivocada = wrong | f.; equivocarse = to make a mistake
+méxico = Mexico | "Ciudad de México" = Mexico City
+perro = dog | m.
+viaja = travels | viajar, present
+autobús = bus | m.
+café = brown (Mexico); coffee | color word in Mexico
+tiene = has | tener, present
+oreja = ear | f.
+blanca = white | f.
+nadie = nobody
+quién = who | "de quién" = whose
+todos = all, everyone | "todos los días" = every day
+sube = gets on, goes up | subir, present
+27 = 27 | veintisiete
+ocho = eight
+media = half | "las ocho y media" = 8:30
+sienta = sits | "se sienta" = sits down; sentarse
+cerca = near | "cerca de" = near
+puerta = door | f.
+molesta = bothers | molestar, present
+conductor = driver | m.
+don = Don | respectful title before a first name
+ramón = Ramón | name
+le = to him/her | indirect object pronoun
+pasajero = passenger | m.
+estudiantes = students
+dan = give | dar, present, they
+galletas = cookies | f.
+señora = lady, Mrs. | f.
+trae = brings | traer, present
+agua = water | f. but "el agua"
+entiende = understands | entender, present: e→ie
+adónde = where (to) | with motion verbs
+va = goes | ir, present
+baja = gets off, goes down | bajar, present
+misma = same | f.
+parada = stop | f.; bus stop
+frente = front | "frente a" = across from
+parque = park | m.
+pequeño = small | m.
+vuelve = returns; again | "vuelve a subir" = gets on again
+subir = to get on, go up | infinitive
+regresar = to return | infinitive
+día = day | m. (despite -a)
+sofía = Sofía | name
+estudiante = student
+curiosa = curious | f.
+decide = decides | decidir, present
+seguirlo = to follow him | seguir + lo
+cruza = crosses | cruzar, present
+escuela = school | f.
+música = music | f.
+anciano = old man | m.
+toca = plays (instrument) | tocar, present
+violín = violin | m.
+acuesta = lies down | "se acuesta"; acostarse: o→ue
+sus = his, her, their | pl.
+pies = feet | sing. pie
+ojos = eyes | m.
+antes = before; earlier
+tocaba = used to play | tocar, imperfect
+ganar = to earn; to win | infinitive
+dinero = money | m.
+escuchaba = used to listen | escuchar, imperfect
+profesor = teacher | m.
+él = he; him | with accent
+clases = classes | f.
+qué = what; why | "¿por qué?" = why?
+usted = you (formal)
+pregunta = asks | preguntar, present
+porque = because | one word, no accent
+gusta = is pleasing | "le gusta" = he likes; gustar
+igual = equal, the same | "igual que a mí" = just like me
+mí = me | after a preposition, with accent
+desde = since, from | "desde ese día" = from that day
+ese = that | m.
+también = also, too
+lleva = carries, brings | llevar, present
+guitarra = guitar | f.
+sentado = seated, sitting | past participle of sentar
+escucha = listens | escuchar, present
+pueblo = town, village; people | m.
+valeria = Valeria | name
+noviembre = November
+huele = smells | oler, present: o→hue (irregular)
+flores = flowers | f.; sing. flor
+naranjas = orange (color) | also "oranges" (fruit)
+cempasúchiles = marigolds | Mexican flower of the Day of the Dead
+muertos = the dead | "Día de Muertos" = Day of the Dead
+año = year | m.
+diez = ten
+prepara = prepares | preparar, present
+altar = altar | m.; home altar with offerings
+sola = alone | f.
+tomás = Tomás | name
+murió = died | morir, preterite: o→u
+primavera = spring | f.
+foto = photo | f. (short for fotografía)
+centro = center | m.
+vela = candle | f.
+vaso = glass (for drinking) | m.
+cosas = things | f.
+gustaban = (he) liked | gustar, imperfect pl.: "le gustaban"
+chocolate = chocolate | hot chocolate is traditional
+caliente = hot, warm
+muerto = dead | "pan de muerto" = sweet bread for the Day of the Dead
+dominó = dominoes | m.
+mamá = mom
+hacen = do, make | hacer, present, they
+llegan = arrive | llegar, present, they
+sed = thirst | "llegar con sed" = arrive thirsty
+cómo = how | with accent in questions
+encuentran = find | encontrar, present: o→ue
+casa = house, home | f.
+olor = smell | m.
+eso = that | neuter; "por eso" = that's why
+hacemos = we make, we do | hacer, present, nosotros
+camino = path, road | m.
+pétalos = petals | m.
+calle = street | f.
+canasta = basket | f.
+llena = full | f.; "llena de" = full of
+naranja = orange | color or fruit
+hasta = until, up to
+pétalo = petal | "pétalo por pétalo" = petal by petal
+toda = all, the whole | f.
+junto = next to | "junto al altar" = beside the altar
+cuentan = tell; count | contar, present: o→ue
+historias = stories | f.
+ríen = laugh | reír, present, they
+lloran = cry | llorar, present, they
+poco = little | "un poco" = a little
+tío = uncle | m.
+recuerda = remembers | recordar: o→ue
+perdía = used to lose | perder, imperfect
+decía = used to say | decir, imperfect
+ganaba = was winning; used to win | ganar, imperfect
+dormir = to sleep | "antes de dormir" = before sleeping
+mueve = moves | "se mueve" = moves (by itself); mover
+aunque = although, even though
+viento = wind | m.
+fichas = tiles, pieces | f.
+están = are | estar, present, they: location
+otro = another, other | m.
+lugar = place | m.
+miedo = fear | "tener miedo" = to be afraid
+voz = voice | f.; "en voz baja" = quietly
+bienvenido = welcome | m.
+puedes = you can | poder, present, tú
+tú = you | informal, with accent
+tiempo = time; weather | "hace mucho tiempo" = a long time ago
+mancha = La Mancha | region in central Spain
+vivía = lived, used to live | vivir, imperfect
+llamado = named, called | participle of llamar
+alonso = Alonso | name
+leía = used to read | leer, imperfect
+libros = books
+caballeros = knights; gentlemen | m.
+casi = almost | "casi no" = hardly
+dormía = used to sleep | dormir, imperfect
+decidió = decided | decidir, preterite
+ser = to be; to become | infinitive
+caballero = knight | m.
+puso = put; gave (a name) | poner, preterite (irregular); "se puso un nombre"
+nuevo = new | m.
+quijote = Quixote | Don Quixote, hero of Cervantes' novel (1605)
+tomó = took | tomar, preterite
+armadura = armor | f.
+vieja = old | f.
+caballo = horse | m.
+delgado = thin | m.
+salió = went out, set out | salir, preterite
+buscar = to look for | infinitive
+aventuras = adventures | f.
+iba = was going | ir, imperfect
+sancho = Sancho | Sancho Panza, Don Quixote's squire
+panza = Panza (belly) | surname; panza = belly
+campesino = farmer, peasant | m.
+simple = simple
+montaba = rode | montar, imperfect
+burro = donkey | m.
+buscaba = was looking for | buscar, imperfect
+gloria = glory | f.
+comida = food; meal | f.
+tal = such | "tal vez" = maybe
+isla = island | f.
+gobernar = to govern | infinitive
+campo = countryside; field | m.
+vieron = they saw | ver, preterite
+treinta = thirty
+o = or
+molinos = mills | "molinos de viento" = windmills
+gritó = shouted | gritar, preterite
+gigantes = giants
+voy = I go; I'm going | "voy a luchar" = I'm going to fight
+luchar = to fight | infinitive
+contra = against
+ellos = them, they | m. pl.
+preguntó = asked | preguntar, preterite
+esos = those | m. pl.
+brazos = arms | m.
+sabes = you know | saber, present, tú
+nada = nothing
+respondió = answered | responder, preterite
+corrió = ran, charged | correr, preterite
+lanza = lance, spear | f.
+molino = mill | m.
+momento = moment | m.
+movió = moved | mover, preterite
+aspas = sails, blades (of a windmill) | f.
+rompió = broke | romper, preterite; "se rompió" = broke (itself)
+cayeron = fell | caer, preterite, they
+suelo = ground, floor | m.
+llegó = arrived | llegar, preterite
+corriendo = running | gerund of correr
+dije = I said | decir, preterite (irregular)
+eran = were | ser, imperfect, they
+levantó = got up | "se levantó"; levantarse, preterite
+despacio = slowly
+dolor = pain | m.
+cuerpo = body | m.
+mago = wizard, magician | m.
+malvado = evil, wicked
+convirtió = turned, converted | convertir, preterite: e→i
+quitarme = to take from me | quitar + me
+victoria = victory | f.
+dijo = said | decir, preterite (irregular)
+dio = gave | dar, preterite
+ayudó = helped | ayudar, preterite
+siguieron = continued, followed | seguir, preterite, they
+uno = one | "uno… el otro" = one… the other
+soñando = dreaming | soñar, gerund; "soñar con" = dream of
+cena = dinner | f.
+cine = cinema, movie theater | m.
+paraíso = paradise | m.
+ochenta = eighty
+sala = room; theater (screen) | f.
+última = last | f.
+función = show, screening | f.
+dueño = owner | m.
+emilio = Emilio | name
+ya = already; anymore | "ya no puede" = can no longer
+pagar = to pay | infinitive
+alquiler = rent | m.
+cartel = sign, poster | m.
+entrada = entry; ticket | f.
+gratis = free (of charge)
+nueve = nine
+niños = children | m. pl.
+abuelos = grandparents | m. pl.
+parejas = couples | f.
+jóvenes = young | pl. of joven
+viejas = old | f. pl.
+allí = there
+apaga = turns off | apagar, present
+luces = lights | sing. luz
+empieza = begins | empezar, present: e→ie
+película = film, movie | f.
+comedia = comedy | f.
+blanco = white | "en blanco y negro" = in black and white
+negro = black | m.
+mitad = half; middle | "a la mitad" = halfway
+pantalla = screen | f.
+máquina = machine; projector here | f.
+gente = people | f. singular noun
+silencio = silence | "en silencio" = silently
+intenta = tries | intentar, present
+arreglarla = to fix it | arreglar + la
+entonces = then
+levanta = stands up | "se levanta"; levantarse
+vi = I saw | ver, preterite, yo
+cita = date; appointment | f.
+1965 = 1965 | mil novecientos sesenta y cinco
+recuerdo = I remember | recordar, present, yo: o→ue
+final = ending; end | m.
+contarlo = to tell it | contar + lo
+voces = voices | pl. of voz
+gestos = gestures | m.
+ayuda = helps | ayudar, present
+niño = boy, child | m.
+vio = saw | ver, preterite
+tele = TV | short for televisión
+pronto = soon
+cuenta = tells | contar, present
+juntos = together | m. pl.
+risas = laughter | f.
+terminan = finish | terminar, present
+aplauden = applaud | aplaudir, present, they
+pie = foot | "de pie" = standing
+durante = during, for
+minutos = minutes
+siguiente = next, following | "al día siguiente" = the next day
+caja = box | f.
+juntó = collected, gathered | juntar, preterite
+nueva = new | f.
+condición = condition | f.
+viernes = Friday
+queremos = we want | querer, present, nosotros
+quién = who | with accent in questions
+1986 = 1986 | mil novecientos ochenta y seis
+3 = 3 | tres; "el 3 de agosto" = August 3
+abajo = below, down
+algo = something
+alguien = someone
+alicante = Alicante | city on Spain's east coast
+andrés = Andrés | name
+arroz = rice | m.
+aun = even | "aun así" = even so
+dicen = they say | decir, present, they
+diego = Diego | name
+doña = Doña | respectful title before a woman's first name
+entre = between, among
+españa = Spain
+estados = states | "Estados Unidos" = United States
+han = have | haber, present, they; "han pasado" = have passed
+hola = hello
+hoy = today
+inés = Inés | name
+iztaccíhuatl = Iztaccíhuatl | "white woman" in Nahuatl; volcano near Mexico City
+japón = Japan
+llevó = carried, took | llevar, preterite
+mallorca = Mallorca | Spanish island in the Mediterranean
+marta = Marta | name
+meses = months
+oaxaca = Oaxaca | city and state in southern Mexico
+pablo = Pablo | name
+pasan = pass | pasar, present, they
+personas = people | f. pl.
+popocatépetl = Popocatépetl | "smoking mountain" in Nahuatl; active volcano
+puedo = I can | poder, present, yo: o→ue
+quiero = I want | querer, present, yo: e→ie
+rosa = Rosa | name
+tortilla = tortilla; omelet | in Spain: potato omelet; in Mexico: corn flatbread
+unidos = united | "Estados Unidos"
+valencia = Valencia | city on Spain's east coast
+aceptó = accepted, agreed | aceptar, preterite
+acostó = laid down | acostar, preterite
+agosto = August
+alegre = cheerful, happy
+alto = high, tall | "lo alto de" = the top of
+antorcha = torch | f.
+arrodilló = knelt | "se arrodilló"; arrodillarse, preterite
+así = like this, so | "aun así" = even so
+atención = attention | f.
+bajo = under, beneath
+barco = boat, ship | m.
+batalla = battle | f.
+boca = mouth | f.
+botella = bottle | f.
+cachorros = puppies | m.
+cajas = boxes | f.
+camisetas = T-shirts | f.
+canal = channel | m.
+casarme = to marry (me) | casarse + me; "casarme contigo" = marry you
+celoso = jealous
+cesta = basket | f.
+chico = boy, guy | m.
+chorizo = chorizo (spicy sausage) | m.
+ciencias = science(s) | f. pl.
+claros = clear | m. pl.
+cocina = kitchen; cooks | f. noun, or cocinar present
+cocinero = cook, chef | m.
+comentario = comment | m.
+comentarios = comments
+confiesa = confesses | confesar, present: e→ie
+contento = happy, pleased
+contigo = with you | con + ti
+convirtieron = turned into | "se convirtieron en"; convertir, preterite, they
+corazón = heart | m.
+corre = runs | correr, present
+cubrió = covered | cubrir, preterite
+cuida = takes care of, guards | cuidar, present
+cuidado = care | "con cuidado" = carefully
+cuidándola = watching over her | gerund cuidando + la
+da = gives | dar, present
+debajo = under | "debajo de" = underneath
+deja = leaves (something) | dejar, present
+detrás = behind | "detrás de" = behind
+dirección = address; direction | f.
+doce = twelve
+domingo = Sunday
+dormida = asleep | f.
+echa = gives off, throws | echar, present; "echar humo" = give off smoke
+empezó = began | empezar, preterite
+enamorada = in love | f.; "enamorada de" = in love with
+encendida = lit, on | f.
+encendió = lit | encender, preterite
+enciende = turns on | encender, present: e→ie
+encuentras = you find | encontrar, present, tú: o→ue
+enojada = angry | f. (Mexico); enfadada in Spain
+enrollado = rolled up | m.
+envía = sends | enviar, present
+esconde = hides | "se esconde" = hides himself; esconderse
+escribe = writes | escribir, present
+escriben = write | escribir, present, they
+escríbeme = write to me | escribir, command + me
+estaba = was | estar, imperfect: ongoing state
+famosa = famous | f.
+famoso = famous | m.
+fantasma = ghost | m. (despite -a)
+favor = favor | "por favor" = please
+flaco = skinny, thin
+fotos = photos | "hacerse fotos" = take photos (of oneself)
+frase = sentence, phrase | f.
+frutas = fruit(s) | f.
+graba = records, films | grabar, present
+guerra = war | f.
+guerrero = warrior | m.
+hacerse = to become; to have done | "hacerse famosa" = to become famous
+hambre = hunger | f. but "el hambre"; "con hambre" = hungry
+historia = story; history | f.
+humo = smoke | m.
+idiomas = languages | m.
+internet = internet
+invita = invites | invitar, present
+ir = to go | infinitive
+irse = to leave, go away | ir + se
+japonés = Japanese
+joven = young
+lado = side | "a su lado" = by his/her side
+ladrar = to bark | infinitive
+les = to them | indirect object pronoun, pl.
+limpia = clean | f.
+linterna = flashlight | f.
+llamada = named, called | f.
+llamo = I'm called | "me llamo" = my name is; llamarse
+lloró = cried | llorar, preterite
+madre = mother | f.
+mar = sea | m.
+medianoche = midnight | f.
+mentira = lie | f.
+mercado = market | m.
+mes = month | m.
+miles = thousands
+millones = millions | "dos millones de" = two million
+misterio = mystery | m.
+montaña = mountain | f.
+moverse = to move (oneself) | mover + se
+mundo = world | "todo el mundo" = everyone / the whole world
+más = more | "nunca más" = never again
+nieto = grandson | m.
+nieve = snow | f.
+olvida = forgets | olvidar, present
+once = eleven | false friend: not "once"
+otros = other | m. pl.
+oye = hears | oír, present (irregular)
+padre = father | m.
+paella = paella | rice dish from Valencia
+paquete = package, parcel | m.
+paran = stop | parar, present, they
+parece = seems, looks like | parecer, present
+pasa = happens; passes | pasar, present
+pasado = passed | participle of pasar
+pasó = happened | pasar, preterite
+patatas = potatoes | f. (Spain); papas in Latin America
+país = country | m.
+perra = female dog | f.
+piensa = thinks | pensar, present: e→ie
+plato = plate, bowl; dish | m.
+playa = beach | f.
+pongo = I put | poner, present, yo (irregular)
+princesa = princess | f.
+programa = program, show | m. (despite -a)
+prometió = promised | prometer, preterite
+propio = own | "su propio canal" = her own channel
+prueba = tries, tastes | probar, present: o→ue
+pueden = can | "se pueden ver" = can be seen; poder
+puesto = stall, stand | m.
+reacción = reaction | f.
+receta = recipe | f.
+recibe = receives | recibir, present
+regresó = returned | regresar, preterite
+resolver = to solve | infinitive
+responde = answers | responder, present
+respuesta = answer | f.
+resto = rest | m.
+rica = tasty; rich | f.; "está rica" = it tastes good
+roba = steals | robar, present
+rocas = rocks | f.
+rompe = breaks | romper, present
+ruido = noise | m.
+seguidores = followers
+semanas = weeks | f.
+siglos = centuries | m.
+sucia = dirty | f.
+suena = rings, sounds | sonar, present: o→ue
+supo = found out | saber, preterite (irregular): "supo" = found out
+sábado = Saturday
+tarda = takes (time) | tardar, present
+televisión = television | f.
+terrible = terrible
+ti = you | after a preposition; "a ti" = to you
+tienen = have | tener, present, they
+tiró = threw | tirar, preterite
+tortillas = tortillas | corn flatbreads (Mexico)
+tres = three
+tristeza = sadness | f.
+turistas = tourists
+tuvo = had | tener, preterite (irregular); "tuvo que" = had to
+usa = uses | usar, present
+usar = to use | infinitive
+vacía = empty | f.
+valiente = brave
+valle = valley | m.
+ve = sees | ver, present
+vecinos = neighbors | m.
+vende = sells | vender, present
+vendedor = seller, vendor | m.
+vendedores = sellers, vendors
+verano = summer | m.
+verde = green
+victorioso = victorious
+visitas = views; visits | f.
+volcanes = volcanoes | m.
+volver = to return | "voy a volver" = I'm going to come back
+vídeo = video | m. (Spain); video in Latin America
+último = last | m.

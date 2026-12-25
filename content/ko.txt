@@ -1,0 +1,231 @@
+@ ko1 | 시장 할머니의 사과 | The Market Grandma's Apples | Kindness | market
+우리 동네 시장에는 사과를 파는 할머니가 계세요. || In our neighborhood market, there is a grandmother who sells apples.
+할머니의 가게는 아주 작지만, 사과는 정말 맛있어요. || Grandma's stall is very small, but her apples are really delicious.
+저는 학교에 가기 전에 매일 그 가게에 가요. || Every day before going to school, I go to that stall.
+할머니는 항상 웃으면서 "학생, 오늘도 공부 열심히 해요!"라고 말씀하세요. || Grandma always says with a smile, "Student, study hard today too!"
+그런데 지난주 월요일에 가게 문이 닫혀 있었어요. || But last Monday, the stall was closed.
+화요일에도, 수요일에도 문이 닫혀 있었어요. || On Tuesday and on Wednesday too, it was closed.
+저는 걱정이 돼서 옆 가게 아저씨에게 물어봤어요. || I was worried, so I asked the man at the stall next door.
+"할머니가 다리를 다쳐서 병원에 계세요." || "Grandma hurt her leg, so she's in the hospital."
+저는 수업이 끝난 후에 친구들과 같이 병원에 가기로 했어요. || I decided to go to the hospital with my friends after class.
+꽃을 사고 싶었지만 돈이 별로 없었어요. || I wanted to buy flowers, but I didn't have much money.
+그래서 우리는 할머니에게 편지를 썼어요. || So we wrote a letter to Grandma.
+"할머니, 빨리 나으세요. 할머니 사과가 너무 먹고 싶어요." || "Grandma, please get well soon. We really want to eat your apples."
+병원에 갔을 때, 할머니는 침대에 누워 계셨어요. || When we went to the hospital, Grandma was lying in bed.
+편지를 읽은 할머니는 눈물을 흘리면서 웃으셨어요. || After reading the letter, Grandma smiled with tears in her eyes.
+한 달 후, 할머니의 가게가 다시 문을 열었어요. || A month later, Grandma's stall opened again.
+가게 앞에는 새로운 종이가 붙어 있었어요. || A new sign was stuck on the front of the stall.
+"학생들은 사과 한 개 무료! 공부 열심히 해요!" || "One free apple for students! Study hard!"
+그날부터 우리 학교 학생들은 모두 그 시장에 가요. || From that day, all the students at our school go to that market.
+? 할머니는 무엇을 팔아요? | 사과 | 꽃 | 편지 | 0
+? 할머니는 왜 병원에 계셨어요? | 다리를 다쳐서 | 감기에 걸려서 | 시장이 닫혀서 | 0
+? 학생들은 할머니에게 무엇을 줬어요? | 편지 | 꽃 | 돈 | 0
+
+@ ko2 | 흥부와 놀부 | Heungbu and Nolbu | Folktale | swallow
+옛날 옛날에 흥부와 놀부라는 형제가 살았어요. || Once upon a time, there lived two brothers named Heungbu and Nolbu.
+형 놀부는 부자였지만 욕심이 많고 마음이 나빴어요. || The older brother Nolbu was rich, but he was greedy and mean.
+동생 흥부는 가난했지만 착하고 마음이 따뜻했어요. || The younger brother Heungbu was poor, but kind and warm-hearted.
+어느 봄날, 흥부는 다리가 부러진 제비를 발견했어요. || One spring day, Heungbu found a swallow with a broken leg.
+흥부는 제비의 다리를 정성껏 치료해 주었어요. || Heungbu carefully treated the swallow's leg.
+가을이 되자 제비는 따뜻한 남쪽 나라로 날아갔어요. || When autumn came, the swallow flew to a warm southern land.
+다음 해 봄, 제비가 박씨 하나를 물고 돌아왔어요. || The next spring, the swallow came back holding a gourd seed in its beak.
+흥부가 박씨를 심자, 지붕 위에 커다란 박이 열렸어요. || When Heungbu planted the seed, huge gourds grew on the roof.
+박을 자르니까 그 안에서 금과 쌀과 비단이 끝없이 나왔어요. || When he cut the gourds open, gold, rice and silk came pouring out endlessly.
+흥부는 하루아침에 부자가 되었어요. || Heungbu became rich overnight.
+이 이야기를 들은 놀부는 너무 부러웠어요. || Nolbu, who heard this story, was very jealous.
+놀부는 제비를 잡아서 일부러 다리를 부러뜨렸어요. || Nolbu caught a swallow and broke its leg on purpose.
+그리고 대충 치료해 주고 날려 보냈어요. || Then he treated it carelessly and sent it flying off.
+다음 해 봄, 그 제비도 박씨를 가져왔어요. || The next spring, that swallow also brought a gourd seed.
+놀부는 신이 나서 박을 잘랐어요. || Nolbu excitedly cut open the gourds.
+그런데 박 안에서 도깨비들이 나와서 놀부의 집과 돈을 모두 가져갔어요. || But goblins came out of the gourds and took all of Nolbu's house and money.
+갈 곳이 없어진 놀부는 흥부의 집을 찾아갔어요. || Nolbu, who now had nowhere to go, went to Heungbu's house.
+흥부는 형을 반갑게 맞아 주었고, 놀부는 그때서야 자기 잘못을 깨달았어요. || Heungbu welcomed his brother warmly, and only then did Nolbu realize his own wrongdoing.
+? 흥부는 어떤 사람이에요? | 가난하지만 착한 사람 | 부자지만 욕심이 많은 사람 | 도깨비 | 0
+? 제비는 흥부에게 무엇을 가져왔어요? | 박씨 | 금 | 쌀 | 0
+? 놀부의 박에서 무엇이 나왔어요? | 도깨비들 | 비단 | 제비 | 0
+
+@ ko3 | 지하철의 우산 | The Umbrella on the Subway | Romance | subway
+민수는 매일 아침 2호선 지하철을 타고 회사에 가요. || Every morning, Minsu takes subway Line 2 to work.
+지하철은 항상 사람이 많아서 앉을 수 없어요. || The subway is always crowded, so he can't sit down.
+어느 비 오는 아침, 민수 앞에 노란 우산을 든 여자가 서 있었어요. || One rainy morning, a woman holding a yellow umbrella was standing in front of Minsu.
+그 여자는 책을 읽고 있었는데, 민수가 좋아하는 소설이었어요. || The woman was reading a book, and it was a novel Minsu liked.
+민수는 말을 걸고 싶었지만 너무 부끄러웠어요. || Minsu wanted to talk to her, but he was too shy.
+그때 여자가 강남역에서 급하게 내렸어요. || Just then, the woman got off in a hurry at Gangnam Station.
+의자 옆에 노란 우산이 남아 있었어요. || A yellow umbrella was left beside the seat.
+민수는 우산을 들고 뛰어나갔지만, 여자는 벌써 보이지 않았어요. || Minsu grabbed the umbrella and ran out, but the woman was already out of sight.
+다음 날부터 민수는 매일 그 우산을 가지고 다녔어요. || From the next day, Minsu carried that umbrella with him every day.
+같은 시간, 같은 칸에 탔지만 여자를 다시 볼 수 없었어요. || He rode at the same time, in the same car, but he couldn't see the woman again.
+일주일 후, 민수는 작은 종이에 메모를 써서 우산에 붙였어요. || A week later, Minsu wrote a note on a small piece of paper and stuck it on the umbrella.
+"이 우산의 주인을 찾습니다. 그 소설의 마지막 장이 궁금하시면 연락 주세요." || "Looking for the owner of this umbrella. If you're curious about the last chapter of that novel, please contact me."
+그리고 우산을 역의 분실물 센터에 맡겼어요. || Then he left the umbrella at the station's lost and found center.
+며칠 후, 모르는 번호로 문자가 왔어요. || A few days later, a text message came from an unknown number.
+"우산 찾았어요. 감사합니다. 그런데 마지막 장은 이미 읽었어요." || "I found my umbrella. Thank you. But I've already read the last chapter."
+민수는 실망했어요. 그런데 문자가 하나 더 왔어요. || Minsu was disappointed. But one more message came.
+"대신 그 작가의 새 책이 다음 주에 나와요. 같이 서점에 갈래요?" || "Instead, that author's new book comes out next week. Do you want to go to the bookstore together?"
+그날 밤 민수는 너무 기뻐서 잠을 잘 수 없었어요. || That night, Minsu was so happy that he couldn't sleep.
+? 여자는 무엇을 두고 내렸어요? | 노란 우산 | 책 | 가방 | 0
+? 민수는 우산을 어디에 맡겼어요? | 분실물 센터 | 회사 | 서점 | 0
+? 여자는 민수에게 무엇을 제안했어요? | 같이 서점에 가기 | 우산 사기 | 지하철 타기 | 0
+
+@ ko4 | 해님 달님 | The Sun and the Moon | Folktale | moon
+옛날 어느 산골 마을에 엄마와 오누이가 살았어요. || Long ago, in a mountain village, there lived a mother with her son and daughter.
+엄마는 매일 고개 너머 부잣집에 가서 일을 하고 떡을 받아 왔어요. || Every day, the mother went over the hill to work at a rich house and came back with rice cakes.
+어느 날 밤, 엄마가 고개를 넘는데 커다란 호랑이가 나타났어요. || One night, as the mother was crossing the hill, a huge tiger appeared.
+"떡 하나 주면 안 잡아먹지!" || "Give me a rice cake and I won't eat you!"
+엄마는 떡을 하나씩 주었지만, 호랑이는 계속 따라왔어요. || The mother gave him rice cakes one by one, but the tiger kept following her.
+결국 떡이 다 떨어지자 호랑이는 엄마를 잡아먹었어요. || In the end, when the rice cakes ran out, the tiger ate the mother.
+그리고 엄마 옷을 입고 오누이의 집으로 갔어요. || Then he put on the mother's clothes and went to the children's house.
+"얘들아, 엄마 왔다. 문 좀 열어라." || "Children, Mother is home. Open the door."
+목소리가 이상해서 오빠가 손을 보여 달라고 했어요. || The voice was strange, so the older brother asked to see a hand.
+문틈으로 들어온 손은 털이 많고 거칠었어요. || The hand that came through the crack in the door was hairy and rough.
+"호랑이다!" 오누이는 뒷문으로 도망가서 우물가의 나무 위로 올라갔어요. || "It's a tiger!" The siblings ran out the back door and climbed up a tree beside the well.
+호랑이도 나무에 오르려고 했지만 자꾸 미끄러졌어요. || The tiger tried to climb the tree too, but kept slipping.
+오누이는 하늘을 보고 간절히 기도했어요. || The siblings looked up at the sky and prayed earnestly.
+"하느님, 저희를 살려 주시려면 튼튼한 동아줄을 내려 주세요." || "God, if you want to save us, please send down a strong rope."
+그러자 하늘에서 새 동아줄이 내려왔어요. || Then a new rope came down from the sky.
+호랑이도 똑같이 기도했지만, 호랑이에게는 썩은 줄이 내려왔어요. || The tiger prayed the same way, but a rotten rope came down for the tiger.
+호랑이는 줄을 타고 올라가다가 줄이 끊어져서 떨어졌어요. || The tiger climbed the rope, but it snapped and he fell.
+하늘로 올라간 오빠는 달이 되었고, 동생은 해가 되었어요. || The older brother, who went up to the sky, became the moon, and the younger sister became the sun.
+동생은 밤이 무서워서, 오빠와 서로 바꿔서 낮에 하늘을 밝히게 되었대요. || They say the sister was afraid of the night, so she switched with her brother and came to light up the sky by day.
+? 호랑이는 처음에 엄마에게 무엇을 달라고 했어요? | 떡 | 옷 | 돈 | 0
+? 오누이는 어디로 도망갔어요? | 나무 위 | 산 너머 | 부잣집 | 0
+? 동생은 무엇이 되었어요? | 해 | 달 | 별 | 0
+
+@ ko5 | 김장하는 날 | Kimjang Day | Culture | kimchi
+11월 말이 되면 우리 가족은 할머니 댁에 모여서 김장을 해요. || At the end of November, our family gathers at Grandma's house to make kimchi.
+김장은 겨울 동안 먹을 김치를 한꺼번에 많이 만드는 거예요. || Kimjang is making a lot of kimchi all at once to eat during the winter.
+올해는 배추를 백 포기나 준비했어요. || This year, we prepared as many as a hundred heads of napa cabbage.
+아침 일찍 삼촌들은 배추를 소금물에 절였어요. || Early in the morning, my uncles soaked the cabbage in salt water.
+엄마와 이모들은 고춧가루, 마늘, 생강을 넣어서 빨간 양념을 만들었어요. || Mom and my aunts made red seasoning by adding chili powder, garlic and ginger.
+저는 이번에 처음으로 김장을 도와주기로 했어요. || This time, I decided to help with the kimjang for the first time.
+고무장갑을 끼고 배추 사이사이에 양념을 발랐어요. || I put on rubber gloves and spread the seasoning between the cabbage leaves.
+생각보다 힘들고 손이 너무 매웠어요. || It was harder than I thought, and my hands burned from the spice.
+그런데 할머니는 쉬지 않고 계속 일하셨어요. || But Grandma kept working without resting.
+"할머니, 힘들지 않으세요?" || "Grandma, aren't you tired?"
+"힘들지. 그래도 가족들이 맛있게 먹을 생각을 하면 괜찮아." || "Of course I'm tired. But when I think of the family enjoying it, it's okay."
+점심에는 갓 만든 김치와 따뜻한 수육을 먹었어요. || For lunch, we ate freshly made kimchi with warm boiled pork.
+배추에 수육을 싸서 먹으니까 정말 맛있었어요. || Wrapping the pork in cabbage and eating it was really delicious.
+저녁에는 김치를 통에 담아서 가족마다 나눴어요. || In the evening, we packed the kimchi into containers and shared it with each family.
+할머니는 옆집 할아버지와 경비 아저씨에게도 김치를 보내셨어요. || Grandma also sent kimchi to the old man next door and to the security guard.
+"김치는 나눠 먹어야 더 맛있는 거야." || "Kimchi tastes better when you share it."
+집에 돌아오는 차 안에서 손에서 아직 김치 냄새가 났어요. || In the car on the way home, my hands still smelled of kimchi.
+하지만 저는 그 냄새가 싫지 않았어요. 할머니 냄새 같았거든요. || But I didn't mind that smell. Because it smelled like Grandma.
+? 김장은 무엇이에요? | 겨울 김치를 많이 만드는 것 | 김치를 파는 것 | 배추를 심는 것 | 0
+? 점심에 무엇을 먹었어요? | 김치와 수육 | 떡 | 라면 | 0
+? 할머니는 왜 김치를 나눠요? | 나눠 먹어야 더 맛있어서 | 김치가 싫어서 | 돈을 벌려고 | 0
+
+@ ko6 | 첫눈 오는 날 | The Day of the First Snow | Friendship | snow
+한국에는 재미있는 말이 있어요. || There's an interesting saying in Korea.
+첫눈이 오는 날 좋아하는 사람을 만나면 그 사랑이 이루어진대요. || They say if you meet the person you like on the day of the first snow, that love will come true.
+지민이와 서준이는 초등학교 때부터 가장 친한 친구였어요. || Jimin and Seojun had been best friends since elementary school.
+고등학교를 졸업하던 날, 두 사람은 약속을 했어요. || On the day they graduated from high school, the two made a promise.
+"십 년 후 첫눈 오는 날, 학교 앞 떡볶이집에서 만나자." || "Ten years from now, on the day of the first snow, let's meet at the tteokbokki shop in front of the school."
+그 후 지민이는 서울로, 서준이는 부산으로 대학을 갔어요. || After that, Jimin went to university in Seoul, and Seojun in Busan.
+처음에는 자주 연락했지만, 점점 바빠져서 연락이 끊겼어요. || At first they kept in touch often, but they got busier and busier and lost contact.
+그리고 십 년이 지났어요. || And ten years passed.
+십이월의 어느 저녁, 회사에서 나온 지민이는 깜짝 놀랐어요. || One December evening, Jimin came out of the office and was startled.
+하늘에서 하얀 눈이 내리고 있었어요. 첫눈이었어요. || White snow was falling from the sky. It was the first snow.
+지민이는 그 약속이 생각났어요. || Jimin remembered that promise.
+"설마 기억하고 있을까?" || "Could he possibly remember?"
+지민이는 고민하다가 고향으로 가는 기차를 탔어요. || After hesitating, Jimin took a train to her hometown.
+밤 아홉 시, 떡볶이집은 십 년 전과 똑같았어요. || At nine at night, the tteokbokki shop was exactly the same as ten years ago.
+하지만 서준이는 없었어요. 지민이는 혼자 떡볶이를 시켰어요. || But Seojun wasn't there. Jimin ordered tteokbokki by herself.
+그때 가게 사장님이 봉투 하나를 주셨어요. || Just then, the shop owner handed her an envelope.
+"어떤 남자가 매년 첫눈 오는 날 와서 이걸 맡기고 가요. 오늘은 기차가 늦어서 조금 늦는대요." || "Every year on the day of the first snow, a man comes and leaves this. Today he says he'll be a little late because his train is delayed."
+봉투 안에는 편지가 열 통 들어 있었어요. 지민이는 첫 번째 편지를 열었어요. || There were ten letters in the envelope. Jimin opened the first letter.
+그때 가게 문이 열리고, 눈을 맞은 서준이가 숨을 쉬며 웃었어요. "많이 기다렸어?" || Just then, the shop door opened, and Seojun, covered in snow, smiled, out of breath. "Did you wait long?"
+? 두 사람은 어디에서 만나기로 했어요? | 학교 앞 떡볶이집 | 서울역 | 부산 | 0
+? 봉투 안에는 무엇이 있었어요? | 편지 열 통 | 사진 | 돈 | 0
+? 서준이는 왜 늦었어요? | 기차가 늦어서 | 잊어버려서 | 회사 일 때문에 | 0
+
+@ ko7 | 선녀와 나무꾼 | The Fairy and the Woodcutter | Folktale | fairy
+옛날에 마음씨 착한 나무꾼이 어머니와 함께 살았어요. || Long ago, a kind-hearted woodcutter lived with his mother.
+어느 날 나무꾼이 산에서 나무를 하고 있을 때, 사슴 한 마리가 뛰어왔어요. || One day, while the woodcutter was cutting wood on the mountain, a deer came running.
+"살려 주세요! 사냥꾼이 저를 쫓아오고 있어요." || "Please save me! A hunter is chasing me."
+나무꾼은 사슴을 나무 뒤에 숨겨 주었어요. || The woodcutter hid the deer behind a tree.
+사슴은 고마워서 비밀 하나를 알려 주었어요. || Grateful, the deer told him a secret.
+"보름달이 뜨는 밤에 산속 연못에 가 보세요. 하늘에서 선녀들이 목욕하러 내려와요." || "Go to the pond in the mountains on a full-moon night. Fairies come down from the sky to bathe."
+"선녀의 옷을 하나 숨기면, 그 선녀는 하늘로 돌아가지 못해요." || "If you hide one fairy's robe, she can't go back to the sky."
+"하지만 아이를 셋 낳기 전에는 절대 옷을 돌려주면 안 돼요." || "But you must never give the robe back before she has three children."
+나무꾼은 사슴의 말대로 했고, 하늘로 돌아가지 못한 선녀와 결혼했어요. || The woodcutter did as the deer said and married the fairy who couldn't return to the sky.
+두 사람은 아이 둘을 낳고 행복하게 살았어요. || The two had two children and lived happily.
+그런데 선녀는 가끔 하늘을 보면서 슬픈 얼굴을 했어요. || But sometimes the fairy looked up at the sky with a sad face.
+"한 번만 그 옷을 입어 보고 싶어요." || "I'd like to try on that robe just once."
+나무꾼은 아내가 불쌍해서 결국 옷을 꺼내 주었어요. || Feeling sorry for his wife, the woodcutter finally took out the robe for her.
+선녀는 옷을 입자마자 두 아이를 안고 하늘로 날아갔어요. || As soon as the fairy put on the robe, she held the two children and flew up to the sky.
+나무꾼은 매일 연못에 가서 울었어요. || The woodcutter went to the pond every day and cried.
+사슴이 다시 나타나서 말했어요. "하늘에서 내려오는 두레박을 타고 올라가세요." || The deer appeared again and said, "Ride up in the bucket that comes down from the sky."
+나무꾼은 두레박을 타고 하늘로 올라가서 가족을 다시 만났어요. || The woodcutter rode the bucket up to the sky and met his family again.
+하지만 땅에 혼자 계신 어머니가 그리워서, 밤마다 별을 보며 어머니를 생각했대요. || But they say he missed his mother, who was alone on the earth, and thought of her every night while looking at the stars.
+? 나무꾼은 누구를 도와주었어요? | 사슴 | 사냥꾼 | 선녀 | 0
+? 선녀는 왜 하늘로 돌아가지 못했어요? | 나무꾼이 옷을 숨겨서 | 아이가 있어서 | 길을 잃어서 | 0
+? 나무꾼은 어떻게 하늘로 올라갔어요? | 두레박을 타고 | 사슴을 타고 | 옷을 입고 | 0
+
+@ ko8 | 한강의 자전거 | The Bicycle by the Han River | Family | bicycle
+저는 열 살인데 아직 자전거를 못 타요. || I'm ten years old, but I still can't ride a bicycle.
+친구들은 모두 자전거를 잘 타서 너무 부러웠어요. || All my friends ride bicycles well, so I was really jealous.
+토요일 아침, 아빠가 "오늘 한강 공원에 가서 자전거를 배우자."라고 하셨어요. || On Saturday morning, Dad said, "Let's go to the Han River park today and learn to ride a bike."
+한강 공원에는 자전거를 타는 사람들이 정말 많았어요. || There were really many people riding bicycles at the Han River park.
+아빠가 자전거 뒤를 잡아 주시고, 저는 페달을 밟았어요. || Dad held the back of the bike, and I pushed the pedals.
+"아빠, 절대 놓으면 안 돼요!" || "Dad, you must never let go!"
+"걱정하지 마. 아빠가 잡고 있어." || "Don't worry. Dad's holding on."
+하지만 저는 몇 번이나 넘어졌어요. 무릎이 아팠어요. || But I fell down several times. My knee hurt.
+"그만할래요. 저는 못 해요." || "I want to stop. I can't do it."
+아빠는 편의점에서 아이스크림을 사 주시고, 옆에 앉아서 말씀하셨어요. || Dad bought me ice cream at a convenience store, sat next to me and said:
+"아빠도 어렸을 때 백 번은 넘어졌어. 넘어지는 것도 배우는 거야." || "When I was little, I fell down at least a hundred times too. Falling is part of learning."
+아이스크림을 다 먹고 저는 다시 자전거에 올랐어요. || After finishing the ice cream, I got on the bike again.
+"앞을 봐. 아래를 보지 말고!" 아빠가 뒤에서 소리치셨어요. || "Look ahead. Don't look down!" Dad shouted from behind.
+바람이 시원했어요. 자전거가 쭉쭉 앞으로 나갔어요. || The wind was cool. The bike kept going forward.
+"아빠, 저 잘 타죠? 계속 잡고 계시죠?" || "Dad, I'm doing well, right? You're still holding on, right?"
+그런데 대답이 멀리서 들렸어요. "아빠는 여기 있어!" || But the answer came from far away. "Dad's over here!"
+뒤를 보니까 아빠가 저 멀리에서 손을 흔들고 계셨어요. || When I looked back, Dad was waving his hand from far away.
+저는 혼자 타고 있었어요! 그날 한강의 노을이 제 인생에서 제일 예뻤어요. || I was riding by myself! The sunset over the Han River that day was the most beautiful of my life.
+? 아이는 몇 살이에요? | 열 살 | 일곱 살 | 열두 살 | 0
+? 아빠는 왜 아이스크림을 사 주셨어요? | 아이가 넘어져서 그만하고 싶어 해서 | 날씨가 더워서 | 생일이라서 | 0
+? 마지막에 아빠는 어디에 계셨어요? | 멀리에서 손을 흔들고 계셨어요 | 자전거 뒤를 잡고 계셨어요 | 편의점에 계셨어요 | 0
+
+@ ko9 | 할아버지의 라디오 | Grandpa's Radio | Family | radio
+할아버지 방에는 아주 오래된 라디오가 있어요. || In Grandpa's room, there is a very old radio.
+할아버지는 매일 밤 열 시에 그 라디오로 같은 프로그램을 들으세요. || Every night at ten o'clock, Grandpa listens to the same program on that radio.
+사람들이 사연을 보내면 진행자가 읽어 주고 노래를 틀어 주는 프로그램이에요. || It's a program where the host reads the stories people send in and plays songs.
+어느 날 라디오가 고장 났어요. 소리가 나지 않았어요. || One day, the radio broke. No sound came out.
+할아버지는 아무 말씀도 안 하셨지만, 많이 슬퍼 보이셨어요. || Grandpa didn't say anything, but he looked very sad.
+저는 인터넷으로 같은 프로그램을 들을 수 있다고 말씀드렸어요. || I told him he could listen to the same program on the internet.
+"아니야. 그 라디오가 아니면 안 돼." || "No. It has to be that radio."
+알고 보니 그 라디오는 돌아가신 할머니가 결혼 선물로 주신 거였어요. || It turned out that the radio was a wedding gift from Grandma, who had passed away.
+저는 용돈을 모아서 동네 수리점에 라디오를 가져갔어요. || I saved my allowance and took the radio to a repair shop in the neighborhood.
+수리점 아저씨는 "부품이 없어서 고치기 어려워요."라고 하셨어요. || The man at the repair shop said, "It's hard to fix because there are no parts."
+하지만 일주일 후에 전화가 왔어요. "부품을 찾았어요!" || But a week later, a call came. "I found the parts!"
+그날 밤, 저는 몰래 라디오 프로그램에 사연을 보냈어요. || That night, I secretly sent a story to the radio program.
+"할머니의 라디오가 다시 살아났어요. 할아버지께 할머니가 좋아하시던 노래를 들려주세요." || "Grandma's radio has come back to life. Please play Grandma's favorite song for Grandpa."
+다음 날 밤 열 시, 할아버지 방에서 라디오 소리가 들렸어요. || The next night at ten, the sound of the radio came from Grandpa's room.
+진행자가 제 사연을 읽기 시작했어요. || The host started reading my story.
+그리고 오래된 노래가 흘러나왔어요. || And an old song began to play.
+문틈으로 보니까, 할아버지가 눈을 감고 노래를 따라 부르고 계셨어요. || Looking through the gap in the door, I saw Grandpa singing along to the song with his eyes closed.
+그날 밤 할아버지는 저를 꼭 안아 주시면서 "고맙다."라고 하셨어요. || That night, Grandpa hugged me tight and said, "Thank you."
+? 할아버지는 언제 라디오를 들으세요? | 매일 밤 열 시 | 매일 아침 | 주말에만 | 0
+? 그 라디오는 누가 준 선물이에요? | 할머니 | 아버지 | 수리점 아저씨 | 0
+? 아이는 라디오 프로그램에 무엇을 보냈어요? | 사연 | 라디오 | 돈 | 0
+
+@ ko10 | 외국인 친구의 김밥 | My Foreign Friend's Kimbap | School | kimbap
+우리 반에 미국에서 온 엠마라는 친구가 있어요. || In our class, there's a friend named Emma who came from America.
+엠마는 한국어를 열심히 공부하지만 아직 조금 어려워해요. || Emma studies Korean hard, but she still finds it a little difficult.
+다음 주에 학교에서 소풍을 가는데, 모두 도시락을 가져와야 해요. || Next week, our school is going on a picnic, and everyone has to bring a lunch box.
+엠마가 저에게 조용히 물었어요. "소풍에는 보통 뭘 가져가요?" || Emma asked me quietly, "What do people usually bring on a picnic?"
+"보통 김밥을 싸 와. 엄마들이 아침 일찍 만들어 주셔." || "Usually we bring kimbap. Moms make it early in the morning."
+엠마는 잠깐 생각하다가 "그럼 김밥 만드는 방법을 가르쳐 줄래요?"라고 했어요. || Emma thought for a moment and said, "Then will you teach me how to make kimbap?"
+토요일에 엠마가 우리 집에 왔어요. 우리 엄마가 선생님이 되셨어요. || On Saturday, Emma came to our house. My mom became the teacher.
+밥에 참기름과 소금을 넣고, 김 위에 밥을 얇게 폈어요. || We added sesame oil and salt to the rice, and spread the rice thinly on the seaweed.
+그 위에 단무지, 시금치, 당근, 계란을 올렸어요. || On top, we put pickled radish, spinach, carrot and egg.
+엠마가 처음 만 김밥은 너무 뚱뚱해서 터졌어요. || The first kimbap Emma rolled was so fat that it burst.
+우리는 모두 크게 웃었어요. 엠마도 웃었어요. || We all laughed loudly. Emma laughed too.
+세 번째 김밥은 정말 예뻤어요. 엄마가 박수를 치셨어요. || The third kimbap was really pretty. My mom clapped.
+소풍 날, 엠마는 직접 만든 김밥을 가져왔어요. || On the day of the picnic, Emma brought kimbap she had made herself.
+그런데 김밥 안에 이상한 것이 들어 있었어요. 치즈와 햄과… 땅콩버터! || But there was something strange inside the kimbap. Cheese, ham and… peanut butter!
+"미국식 김밥이에요. 한번 먹어 보세요!" || "It's American-style kimbap. Try it!"
+친구들은 처음에는 이상한 얼굴을 했지만, 먹어 보고 깜짝 놀랐어요. || At first, our friends made strange faces, but they tried it and were surprised.
+"어? 맛있다!" 엠마의 김밥은 제일 먼저 없어졌어요. || "Huh? It's tasty!" Emma's kimbap was the first to disappear.
+그날부터 우리 반에서 땅콩버터 김밥은 '엠마 김밥'이라고 불려요. || From that day on, peanut-butter kimbap has been called "Emma kimbap" in our class.
+? 엠마는 어디에서 왔어요? | 미국 | 일본 | 중국 | 0
+? 누가 김밥 만드는 방법을 가르쳤어요? | 우리 엄마 | 선생님 | 엠마 | 0
+? 엠마의 김밥에는 무엇이 들어 있었어요? | 치즈, 햄, 땅콩버터 | 김치 | 불고기 | 0

@@ -1,0 +1,213 @@
+@ zh1 | 小猫去哪儿了？ | Where Did the Kitten Go? | Mystery | cat
+我家有一个小猫。 || My family has a little cat.
+它叫米米，很小，也很漂亮。 || Her name is Mimi. She is very small and very pretty.
+米米喜欢睡觉，也喜欢吃鱼。 || Mimi likes to sleep, and she also likes to eat fish.
+今天上午，我没看见米米。 || This morning, I didn't see Mimi.
+我在桌子下面找，没有。 || I looked under the table. She wasn't there.
+我在椅子上面找，也没有。 || I looked on the chair. She wasn't there either.
+我很不高兴。妈妈说："没关系，她会回来。" || I was very unhappy. Mom said, "It's okay, she will come back."
+中午，我去前面的商店买水果。 || At noon, I went to the shop in front to buy fruit.
+商店的老王说："你好！你的猫在我这儿。" || Old Wang at the shop said, "Hello! Your cat is here with me."
+我说："什么？她在哪儿？" || I said, "What? Where is she?"
+老王说："你看，她在那儿，在苹果后面。" || Old Wang said, "Look, she's over there, behind the apples."
+米米在苹果后面睡觉呢！ || Mimi was sleeping behind the apples!
+老王说："她每天都来。我给她吃鱼。" || Old Wang said, "She comes every day. I give her fish to eat."
+我说："谢谢你！对不起！" || I said, "Thank you! I'm sorry!"
+老王说："没关系。她是我的朋友。" || Old Wang said, "It's okay. She's my friend."
+现在我知道了：米米有两个家。 || Now I know: Mimi has two homes.
+? 米米喜欢吃什么？ | 鱼 | 苹果 | 米饭 | 0
+? 米米在哪儿？ | 在商店里 | 在桌子下面 | 在学校 | 0
+? 米米有几个家？ | 两个 | 一个 | 三个 | 0
+
+@ zh2 | 妈妈的生日 | Mom's Birthday | Family | cake
+明天是妈妈的生日。 || Tomorrow is Mom's birthday.
+我和爸爸想给妈妈一个好东西。 || Dad and I want to give Mom something nice.
+爸爸说："我们去商店买衣服，怎么样？" || Dad said, "Let's go to the store and buy clothes, how about it?"
+我说："不好。妈妈的衣服太多了。" || I said, "No. Mom has too many clothes."
+爸爸说："那我们买一本书？" || Dad said, "Then shall we buy a book?"
+我说："妈妈的书也很多。" || I said, "Mom has a lot of books too."
+我们想了很多时候。 || We thought for a long time.
+我说："爸爸，你会做菜吗？" || I said, "Dad, can you cook?"
+爸爸说："我不会。你会吗？" || Dad said, "I can't. Can you?"
+我说："我也不会。我们学习吧！" || I said, "I can't either. Let's learn!"
+下午，我们看电脑，学习做菜。 || In the afternoon, we watched the computer and learned to cook.
+我们做了米饭和三个菜。 || We made rice and three dishes.
+第二天中午，妈妈回家了。 || The next day at noon, Mom came home.
+桌子上有很多菜。妈妈很高兴。 || There were many dishes on the table. Mom was very happy.
+她吃了一个菜，说："很好吃……也很热！" || She ate one dish and said, "It's delicious… and very hot!"
+爸爸说："对不起，我们的菜太辣了。" || Dad said, "Sorry, our dish is too spicy."
+妈妈喝了很多水，说："谢谢你们，这是最好的生日。" || Mom drank a lot of water and said, "Thank you both. This is the best birthday."
+? 明天是谁的生日？ | 妈妈 | 爸爸 | 我 | 0
+? 他们给妈妈什么？ | 做菜 | 衣服 | 书 | 0
+? 菜怎么样？ | 太辣了 | 太冷了 | 太少了 | 0
+
+@ zh3 | 我的新朋友 | My New Friend | School | classroom
+今天我们学校来了一个新学生。 || Today a new student came to our school.
+他叫大卫，是美国人。 || His name is David. He is American.
+他会说一点儿汉语。 || He can speak a little Chinese.
+老师说："大卫，你坐在小月前面。" || The teacher said, "David, you sit in front of Xiaoyue."
+我是小月。我说："你好，我叫小月。" || I'm Xiaoyue. I said, "Hello, my name is Xiaoyue."
+大卫说："你好！很高兴认识你。" || David said, "Hello! Nice to meet you."
+中午，我们去饭馆吃饭。 || At noon, we went to a restaurant to eat.
+大卫说："我想吃'水饺'。" || David said, "I want to eat 'shuǐjiǎo' (boiled dumplings)."
+可是他说成了"睡觉"。 || But he said it as "shuìjiào" (sleep).
+饭馆的人说："你想在这儿睡觉？" || The restaurant person said, "You want to sleep here?"
+我们都笑了。大卫也笑了。 || We all laughed. David laughed too.
+我告诉他："水饺，睡觉。不一样！" || I told him, "Shuǐjiǎo, shuìjiào. They're different!"
+大卫读了十次。 || David read it ten times.
+下午，他写了一个字给我："谢"。 || In the afternoon, he wrote a character for me: "谢".
+他说："我写得不好。" || He said, "My writing isn't good."
+我说："很好！明天我教你写'朋友'。" || I said, "It's very good! Tomorrow I'll teach you to write 'friend'."
+? 大卫是哪国人？ | 美国人 | 中国人 | 日本人 | 0
+? 大卫想吃什么？ | 水饺 | 米饭 | 苹果 | 0
+? 明天小月教大卫写什么？ | 朋友 | 谢谢 | 水饺 | 0
+
+@ zh4 | 下雨了 | It's Raining | Everyday | rain
+星期六上午，天气很好。 || On Saturday morning, the weather was very nice.
+我和朋友想去看电影。 || My friend and I wanted to go see a movie.
+我们坐出租车去电影院。 || We took a taxi to the cinema.
+电影很好看。我们都很喜欢。 || The movie was very good. We both liked it a lot.
+下午三点，我们出来了。 || At three in the afternoon, we came out.
+啊！下雨了！ || Oh! It was raining!
+雨很大，我们没有伞。 || The rain was heavy, and we didn't have an umbrella.
+我们在电影院前面等。 || We waited in front of the cinema.
+等了二十分钟，雨还在下。 || We waited twenty minutes, and it was still raining.
+这个时候，一个小姐来了。 || At this time, a young woman came over.
+她说："你们没有伞吗？我有两个。" || She said, "You don't have an umbrella? I have two."
+她给了我们一个伞。 || She gave us an umbrella.
+我说："谢谢！我们怎么给你呢？" || I said, "Thank you! How can we give it back to you?"
+她说："没关系。下次下雨的时候，你们给别人吧。" || She said, "It's okay. Next time it rains, give it to someone else."
+上个星期，又下雨了。 || Last week, it rained again.
+我在学校前面看见一个小学生，他没有伞。 || I saw a schoolchild in front of the school. He didn't have an umbrella.
+我把伞给了他，说："下次，你给别人吧。" || I gave him the umbrella and said, "Next time, give it to someone else."
+? 他们去看什么？ | 电影 | 电视 | 朋友 | 0
+? 谁给了他们伞？ | 一个小姐 | 老师 | 妈妈 | 0
+? 最后伞给了谁？ | 一个小学生 | 那个小姐 | 朋友 | 0
+
+@ zh5 | 星期天去北京 | Sunday in Beijing | Travel | city
+我和爸爸妈妈住在天津。 || My mom, dad and I live in Tianjin.
+天津离北京不远，坐火车只要三十分钟。 || Tianjin isn't far from Beijing. By train it takes only thirty minutes.
+这个星期天，我们去北京。 || This Sunday, we're going to Beijing.
+上午八点，我们坐上了火车。 || At eight in the morning, we got on the train.
+九点，我们到了北京。北京很大，人很多。 || At nine, we arrived in Beijing. Beijing is very big, and there are many people.
+我们先去看天安门。 || First we went to see Tiananmen.
+爸爸说："我小的时候，你爷爷也带我来这儿。" || Dad said, "When I was little, your grandpa also brought me here."
+中午，我们在一个小饭馆吃北京烤鸭。 || At noon, we ate Peking duck at a small restaurant.
+烤鸭很好吃，我吃了很多。 || The roast duck was delicious, and I ate a lot.
+下午，我们去公园。 || In the afternoon, we went to the park.
+公园里有很多老人，他们在唱歌、跳舞。 || In the park there were many old people. They were singing and dancing.
+一个老奶奶说："小朋友，你几岁了？" || An old grandma said, "Little one, how old are you?"
+我说："我八岁了。" || I said, "I'm eight."
+她说："来，和我们一起跳舞！" || She said, "Come, dance with us!"
+我和妈妈都去跳了。爸爸在后面看，他不会跳。 || Mom and I both went to dance. Dad watched from behind. He can't dance.
+晚上，在火车上，我很累，可是很高兴。 || In the evening, on the train, I was very tired, but very happy.
+我对爸爸说："下个星期天，我们再来，你也学跳舞吧！" || I said to Dad, "Next Sunday, let's come again, and you learn to dance too!"
+? 他们住在哪儿？ | 天津 | 北京 | 上海 | 0
+? 中午他们吃了什么？ | 北京烤鸭 | 米饭 | 水饺 | 0
+? 谁不会跳舞？ | 爸爸 | 妈妈 | 我 | 0
+
+@ zh6 | 会说话的鹦鹉 | The Talking Parrot | Comedy | parrot
+王先生有一个鹦鹉，叫小绿。 || Mr. Wang has a parrot called Little Green.
+小绿会说很多话。 || Little Green can say a lot of things.
+它会说"你好"，会说"谢谢"，也会说"再见"。 || It can say "hello," it can say "thank you," and it can also say "goodbye."
+王先生每天和小绿说话。 || Mr. Wang talks with Little Green every day.
+早上，王先生说："我去工作了。" || In the morning, Mr. Wang says, "I'm going to work."
+小绿说："再见！早点儿回来！" || Little Green says, "Goodbye! Come back early!"
+有一天，王先生的女儿来了。 || One day, Mr. Wang's daughter came.
+她问："爸爸，你一个人住，不累吗？" || She asked, "Dad, you live alone. Aren't you tired?"
+王先生说："我不是一个人，我有小绿。" || Mr. Wang said, "I'm not alone. I have Little Green."
+这个时候，电话响了。 || At this moment, the phone rang.
+小绿说："喂？你好！王先生不在家！" || Little Green said, "Hello? Hi! Mr. Wang isn't home!"
+女儿看着爸爸。爸爸看着鹦鹉。 || The daughter looked at her dad. Dad looked at the parrot.
+王先生说："它不喜欢打电话的人。" || Mr. Wang said, "It doesn't like people who call."
+晚上，女儿要回家了。 || In the evening, the daughter was going home.
+小绿说："再见！早点儿回来！" || Little Green said, "Goodbye! Come back early!"
+女儿笑了，说："好，下个星期我再来。" || The daughter laughed and said, "Okay, I'll come again next week."
+王先生对小绿说："谢谢你。" 小绿说："不客气！" || Mr. Wang said to Little Green, "Thank you." Little Green said, "You're welcome!"
+? 鹦鹉叫什么？ | 小绿 | 王先生 | 米米 | 0
+? 电话响了，小绿说什么？ | 王先生不在家 | 谢谢 | 我去工作了 | 0
+? 女儿什么时候再来？ | 下个星期 | 明天 | 今天晚上 | 0
+
+@ zh7 | 奶奶的茶 | Grandma's Tea | Family | tea
+我的奶奶很喜欢喝茶。 || My grandma loves drinking tea.
+她每天早上都喝三杯茶。 || She drinks three cups of tea every morning.
+我不喜欢喝茶。我喜欢喝水。 || I don't like drinking tea. I like drinking water.
+星期天，奶奶说："我们去茶馆吧。" || On Sunday, Grandma said, "Let's go to the teahouse."
+茶馆里有很多人。他们喝茶、说话、看书。 || There were many people in the teahouse. They were drinking tea, talking, and reading.
+一个老先生在写字，他写得很漂亮。 || An old gentleman was writing characters. He wrote them beautifully.
+奶奶给我买了一杯花茶。 || Grandma bought me a cup of flower tea.
+我喝了一点儿。啊，很好喝！ || I drank a little. Oh, it was delicious!
+奶奶笑了："你看，你也喜欢喝茶。" || Grandma laughed. "See, you like tea too."
+老先生看见我们，说："小朋友，你会写字吗？" || The old gentleman saw us and said, "Little one, can you write characters?"
+我说："我会写我的名字。" || I said, "I can write my name."
+他给我一支笔。我写了我的名字。 || He gave me a pen. I wrote my name.
+老先生说："写得很好！" || The old gentleman said, "Very well written!"
+他写了一个字给我："茶"。 || He wrote a character for me: "茶" (tea).
+他说："你看，茶是人在草木中间。" || He said, "Look, tea is a person between grass and trees."
+回家的时候，我对奶奶说："明天早上，我也想喝一杯茶。" || On the way home, I said to Grandma, "Tomorrow morning, I want to drink a cup of tea too."
+? 奶奶每天早上喝几杯茶？ | 三杯 | 一杯 | 两杯 | 0
+? 他们星期天去哪儿了？ | 茶馆 | 商店 | 学校 | 0
+? 老先生写了什么字？ | 茶 | 水 | 人 | 0
+
+@ zh8 | 谁的书？ | Whose Book? | School | book
+星期一下午，我在学校前面看见一本书。 || On Monday afternoon, I saw a book in front of the school.
+书很新，是一本汉语书。 || The book was new. It was a Chinese book.
+书里写着一个名字："李小雨"。 || A name was written in the book: "Li Xiaoyu."
+我不认识李小雨。她是谁呢？ || I don't know Li Xiaoyu. Who is she?
+我问老师："老师，您认识李小雨吗？" || I asked the teacher, "Teacher, do you know Li Xiaoyu?"
+老师说："认识。她是三年级的学生。" || The teacher said, "Yes. She is a third-year student."
+我去三年级找她。 || I went to the third year to look for her.
+一个女孩子在桌子上找东西，她很不高兴。 || A girl was looking for something on her desk. She was very unhappy.
+我问："你是李小雨吗？这是你的书吗？" || I asked, "Are you Li Xiaoyu? Is this your book?"
+她看见书，很高兴："是我的！谢谢你！" || She saw the book and was very happy. "It's mine! Thank you!"
+她说："明天有考试，没有书，我不能学习。" || She said, "There's a test tomorrow. Without the book, I can't study."
+我说："不客气。我也有考试。" || I said, "You're welcome. I have a test too."
+她说："那我们一起学习，好吗？" || She said, "Then shall we study together?"
+那天下午，我们在学校里一起学习。 || That afternoon, we studied together at school.
+第二天，我们的考试都很好。 || The next day, we both did very well on our tests.
+现在，小雨是我最好的朋友。 || Now, Xiaoyu is my best friend.
+? 那本书是谁的？ | 李小雨的 | 老师的 | 我的 | 0
+? 小雨为什么不高兴？ | 她的书没有了 | 她不喜欢学校 | 她很累 | 0
+? 第二天怎么样？ | 她们的考试都很好 | 下雨了 | 她们没去学校 | 0
+
+@ zh9 | 月亮上的兔子 | The Rabbit on the Moon | Legend | moon
+很久以前，天上有十个太阳。 || A long time ago, there were ten suns in the sky.
+天气太热了，人们没有水喝，也没有饭吃。 || The weather was too hot. People had no water to drink and no food to eat.
+一个叫后羿的人，用弓射下了九个太阳。 || A man named Houyi shot down nine of the suns with his bow.
+人们都很高兴，后羿是大家的朋友。 || Everyone was very happy. Houyi was everyone's friend.
+后羿有一个漂亮的妻子，叫嫦娥。 || Houyi had a beautiful wife named Chang'e.
+有一天，一个老人给了后羿一个药。 || One day, an old man gave Houyi a medicine.
+老人说："吃了这个药，你会飞到天上。" || The old man said, "If you eat this medicine, you will fly up to the sky."
+后羿不想去天上，他想和嫦娥在一起。 || Houyi didn't want to go to the sky. He wanted to be with Chang'e.
+一个坏人想要这个药。 || A bad man wanted this medicine.
+后羿不在家的时候，坏人来了。 || When Houyi wasn't home, the bad man came.
+嫦娥不想给他，就自己吃了药。 || Chang'e didn't want to give it to him, so she ate the medicine herself.
+她飞起来，飞到了月亮上。 || She flew up, all the way to the moon.
+月亮上只有一只白兔子。 || There was only a white rabbit on the moon.
+从那天开始，嫦娥和兔子住在月亮上。 || From that day on, Chang'e and the rabbit lived on the moon.
+后羿很想她，每年八月十五都看月亮。 || Houyi missed her very much. Every year on the fifteenth of the eighth month, he looked at the moon.
+现在，中国人在这一天吃月饼，看月亮，想家里的人。 || Now, Chinese people eat mooncakes on this day, look at the moon, and think of their family.
+? 天上以前有几个太阳？ | 十个 | 九个 | 一个 | 0
+? 谁吃了药？ | 嫦娥 | 后羿 | 坏人 | 0
+? 月亮上有什么？ | 一只白兔子 | 一个老人 | 十个太阳 | 0
+
+@ zh10 | 去医院 | Going to the Hospital | Everyday | hospital
+星期三早上，我不想起床。 || On Wednesday morning, I didn't want to get up.
+我很热，也很累，不想吃饭。 || I was very hot, very tired, and didn't want to eat.
+妈妈说："你病了。我们去医院吧。" || Mom said, "You're sick. Let's go to the hospital."
+我说："我不想去医院！医生会给我打针。" || I said, "I don't want to go to the hospital! The doctor will give me a shot."
+妈妈说："没关系，妈妈和你一起去。" || Mom said, "It's okay. Mom will go with you."
+我们坐出租车去医院。医院里人很多。 || We took a taxi to the hospital. There were many people at the hospital.
+我们等了四十分钟。 || We waited forty minutes.
+医生是一个女医生，她很漂亮，也很好。 || The doctor was a woman. She was pretty and very kind.
+她问我："小朋友，你叫什么名字？几岁了？" || She asked me, "Little one, what's your name? How old are you?"
+我说："我叫明明，七岁。医生，您会给我打针吗？" || I said, "My name is Mingming, I'm seven. Doctor, will you give me a shot?"
+医生笑了："不用打针。你多喝水，多睡觉，就会好。" || The doctor laughed. "No shot needed. Drink lots of water and sleep a lot, and you'll get better."
+我很高兴，说："谢谢医生！" || I was very happy and said, "Thank you, doctor!"
+回家以后，我喝了很多水，睡了很多觉。 || After going home, I drank lots of water and slept a lot.
+星期五，我好了，可以去学校了。 || On Friday, I was better and could go to school.
+我对妈妈说："我不怕医院了。" || I said to Mom, "I'm not afraid of the hospital anymore."
+妈妈问："为什么？" 我说："因为医生说不用打针！" || Mom asked, "Why?" I said, "Because the doctor said no shot!"
+? 明明为什么不想去医院？ | 怕打针 | 很累 | 想去学校 | 0
+? 医生说明明要做什么？ | 多喝水，多睡觉 | 打针 | 吃药 | 0
+? 明明什么时候好了？ | 星期五 | 星期三 | 星期天 | 0

@@ -1,0 +1,12 @@
+{
+  "package": "com.storyleaf.app",
+  "label": "Storyleaf",
+  "versionCode": 1,
+  "versionName": "1.0",
+  "colors": {
+    "statusLight": "fff7f3ec",
+    "bgLight": "fff7f3ec",
+    "bgDark": "ff151413",
+    "notification": "ffc4643c"
+  }
+}

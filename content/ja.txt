@@ -1,0 +1,240 @@
+@ ja1 | 窓際の席 | The Window Seat | Mystery | cafe
+駅前の古い喫茶店には、誰も座らない窓際の席がある。 || At an old coffee shop in front of the station, there is a window seat where no one sits.
+マスターは毎朝、その席にだけ水の入ったグラスを置いていく。 || Every morning, the owner places a glass of water only at that seat.
+常連客の間では、亡くなった奥さんのための席だと噂されていた。 || Among the regulars, it was rumored to be a seat for his late wife.
+大学生の美咲は、その話を聞いて以来、気になって仕方がなかった。 || Ever since Misaki, a university student, heard that story, she couldn't stop thinking about it.
+ある雨の日、思い切ってマスターに聞いてみることにした。 || One rainy day, she decided to work up the courage and ask the owner.
+「あの席は、奥様のための席なんですか。」 || "Is that seat for your wife?"
+マスターは少し驚いたような顔をして、それから笑い出した。 || The owner looked a little surprised, and then burst out laughing.
+「妻なら元気ですよ。今ごろ家でテレビを見ているはずです。」 || "My wife is perfectly fine. She should be watching TV at home right now."
+美咲は顔が赤くなるのを感じた。 || Misaki felt her face turning red.
+「あの席はね、三十年前に約束した人のための席なんです。」 || "That seat, you see, is for someone I made a promise to thirty years ago."
+開店したばかりのころ、毎朝来てくれる高校生がいたという。 || He said that right after the shop opened, there was a high school student who came every morning.
+彼はいつも窓際に座って、コーヒー一杯で何時間も小説を書いていた。 || He always sat by the window and wrote novels for hours over a single cup of coffee.
+「いつか本が出たら、最初にここに持ってきます」と言い残して、彼は東京へ行った。 || Saying, "If my book ever comes out, I'll bring it here first," he left for Tokyo.
+「それっきり、一度も来ていません。もう忘れてしまったのかもしれませんね。」 || "He hasn't come once since. Maybe he's forgotten by now."
+それにもかかわらず、マスターは三十年間、毎朝水を置き続けてきたのだ。 || Despite that, the owner had kept placing water there every morning for thirty years.
+一週間後、美咲が店に入ると、窓際の席に初老の男性が座っていた。 || A week later, when Misaki entered the shop, an elderly man was sitting in the window seat.
+テーブルの上には、一冊の新しい本が置かれていた。 || On the table, a new book had been placed.
+男性は照れくさそうに言った。「遅くなって、すみません。」 || The man said bashfully, "I'm sorry I'm late."
+マスターは何も言わずに、コーヒーを二杯いれた。 || Without saying anything, the owner made two cups of coffee.
+本の最後のページには、こう書かれていた。「窓際の席と、水のグラスに捧げる。」 || On the last page of the book, it was written: "Dedicated to the window seat and the glass of water."
+? 窓際の席は誰のための席でしたか。 | 昔の常連の高校生 | マスターの奥さん | 美咲 | 0
+? マスターの奥さんは今どうしていますか。 | 家で元気に過ごしている | 亡くなった | 店で働いている | 0
+? 最後に男性は何を持ってきましたか。 | 自分の本 | 水のグラス | コーヒー | 0
+
+@ ja2 | 忘れ物センター | The Lost and Found Office | Workplace | station
+東京駅の忘れ物センターには、一日に数千もの落とし物が届く。 || Thousands of lost items arrive every day at the Tokyo Station lost and found office.
+傘や財布はもちろん、入れ歯や生きた金魚まで届くことがある。 || Not just umbrellas and wallets, but sometimes even dentures and live goldfish.
+ここで働き始めて三年になる佐藤さんは、たいていのことには驚かない。 || Ms. Sato, who has been working here for three years, isn't surprised by most things.
+ところが、その日届いたものは少し変わっていた。 || However, the thing that arrived that day was a little unusual.
+古い木の箱で、中には手書きの手紙が百通以上入っていたのだ。 || It was an old wooden box, and inside were more than a hundred handwritten letters.
+宛名はすべて同じで、「春子へ」とだけ書いてある。 || They were all addressed the same way, with just "To Haruko" written on them.
+差出人の名前も住所も、どこにも見当たらない。 || The sender's name and address were nowhere to be found.
+規則では、中身を読むわけにはいかない。 || According to the rules, she couldn't read the contents.
+佐藤さんは箱を棚にしまい、持ち主が現れるのを待つことにした。 || Ms. Sato put the box on a shelf and decided to wait for the owner to appear.
+二週間が過ぎても、誰も取りに来なかった。 || Even after two weeks had passed, no one came to collect it.
+保管期間が終わりに近づいたある夕方、一人のおばあさんが窓口に来た。 || One evening as the storage period was nearing its end, an old woman came to the counter.
+「主人が、毎年この季節になると箱を持って出かけるんです。」 || "Every year around this season, my husband goes out carrying a box."
+「今年は帰ってきたら、手ぶらでした。ここにあるんじゃないかと思って。」 || "This year when he came back, he was empty-handed. I thought it might be here."
+おばあさんの名前を聞いて、佐藤さんははっとした。春子さんだったのだ。 || When she heard the old woman's name, Ms. Sato gasped. It was Haruko.
+「ご主人は、毎年何をしに出かけていたんですか。」 || "What did your husband go out to do every year?"
+「さあ。でも、出会った日がちょうど今ごろなんです。」 || "I wonder. But the day we met was right around this time of year."
+箱を受け取った春子さんは、一番上の手紙をそっと開いた。 || Haruko took the box and gently opened the top letter.
+そして読みながら、少女のように笑った。 || And as she read, she laughed like a young girl.
+「あの人、五十年間ずっと、渡せなかったラブレターを書いていたのね。」 || "That man has been writing love letters he couldn't hand over, for fifty years."
+その夜、佐藤さんは久しぶりに、遠くに住む母に電話をかけた。 || That night, for the first time in a while, Ms. Sato called her mother, who lives far away.
+? 箱の中には何が入っていましたか。 | 百通以上の手紙 | 金魚 | 財布 | 0
+? 春子さんの夫は毎年何をしていましたか。 | 渡せなかったラブレターを書いていた | 駅で働いていた | 旅行していた | 0
+? 最後に佐藤さんは何をしましたか。 | 母に電話をかけた | 手紙を書いた | 仕事を辞めた | 0
+
+@ ja3 | 浦島太郎 | Urashima Taro | Folktale | sea
+昔々、海辺の小さな村に、浦島太郎という若い漁師が住んでいた。 || Long, long ago, a young fisherman named Urashima Taro lived in a small village by the sea.
+ある日、浜辺で子どもたちが一匹の亀をいじめているのを見かけた。 || One day, on the beach, he saw children bullying a turtle.
+太郎は見過ごすわけにはいかず、子どもたちにお金を渡して亀を助けてやった。 || Taro couldn't just ignore it, so he gave the children money and saved the turtle.
+数日後、太郎が釣りをしていると、あの亀が海から顔を出した。 || A few days later, while Taro was fishing, that turtle poked its head out of the sea.
+「先日のお礼に、竜宮城へご案内いたします。」 || "As thanks for the other day, I will guide you to the Dragon Palace."
+亀の背中に乗ると、太郎はあっという間に深い海の底へと運ばれていった。 || When he climbed onto the turtle's back, Taro was carried down to the bottom of the deep sea in the blink of an eye.
+竜宮城は、この世のものとは思えないほど美しい宮殿だった。 || The Dragon Palace was a palace so beautiful it seemed not of this world.
+乙姫様が太郎を迎え、毎日ごちそうと踊りでもてなしてくれた。 || Princess Otohime welcomed Taro and entertained him every day with feasts and dancing.
+楽しい日々を過ごすうちに、太郎は時間がたつのも忘れていた。 || As he spent his happy days, Taro forgot even that time was passing.
+三年ほどたったころ、太郎はふと村に残してきた母のことを思い出した。 || After about three years had passed, Taro suddenly remembered the mother he had left behind in the village.
+帰ると言う太郎に、乙姫様は美しい玉手箱を渡した。 || To Taro, who said he would go home, Princess Otohime gave a beautiful jeweled box.
+「決して開けてはいけません。」 || "You must never open it."
+村に戻った太郎は、自分の目を疑った。 || When Taro returned to the village, he couldn't believe his eyes.
+家も、知っている人も、どこにも見当たらなかったのだ。 || His house and the people he knew were nowhere to be found.
+ある老人に母の名前を尋ねると、こう言われた。「その人なら、三百年も前に亡くなったそうだ。」 || When he asked an old man about his mother's name, he was told, "That person apparently died three hundred years ago."
+竜宮城での三年は、地上の三百年だったのである。 || Three years in the Dragon Palace had been three hundred years on land.
+途方に暮れた太郎は、思わず玉手箱を開けてしまった。 || At a complete loss, Taro opened the jeweled box without thinking.
+すると、白い煙が立ちのぼり、太郎はたちまち白髪のおじいさんになった。 || Then white smoke rose up, and Taro instantly became a white-haired old man.
+箱の中に入っていたのは、太郎が失った三百年の時間だったのかもしれない。 || Perhaps what had been inside the box was the three hundred years of time Taro had lost.
+? 太郎はなぜ竜宮城に行きましたか。 | 亀を助けたお礼に | 魚を釣りに | 母を探しに | 0
+? 竜宮城の三年は地上で何年でしたか。 | 三百年 | 三十年 | 三年 | 0
+? 玉手箱を開けると、どうなりましたか。 | おじいさんになった | 若くなった | 竜宮城に戻った | 0
+
+@ ja4 | 深夜のコンビニ | The Late-Night Convenience Store | Slice of life | store
+健太は大学に通いながら、深夜のコンビニでアルバイトをしている。 || Kenta works part-time at a late-night convenience store while attending university.
+午前二時を過ぎると、客はほとんど来ない。 || After two in the morning, almost no customers come.
+ただ一人、毎晩二時半ちょうどに現れる女性を除いては。 || Except for one woman, who appears every night at exactly two thirty.
+彼女はいつもスーツ姿で、鮭のおにぎりを一つだけ買っていく。 || She is always in a suit and buys just one salmon rice ball.
+会話はない。「温めますか」と聞いても、首を横に振るだけだ。 || There's no conversation. Even when he asks, "Shall I heat it up?" she just shakes her head.
+疲れ切った顔を見るたびに、健太は少し心配になった。 || Every time he saw her exhausted face, Kenta grew a little worried.
+ある夜、鮭のおにぎりが売り切れていた。 || One night, the salmon rice balls were sold out.
+女性は棚の前でしばらく立ち尽くしていた。 || The woman stood frozen in front of the shelf for a while.
+まるで世界が終わったかのような顔をしている。 || She looked as if the world had ended.
+健太は思わず声をかけた。「明日は一つ、取っておきましょうか。」 || Kenta spoke up without thinking. "Shall I keep one aside for you tomorrow?"
+女性は初めて健太の顔を見て、小さくうなずいた。 || The woman looked at Kenta's face for the first time and nodded slightly.
+次の夜から、健太はレジの下に鮭のおにぎりを一つ取っておくようになった。 || From the next night, Kenta began keeping one salmon rice ball under the register.
+そのうち、二人は少しずつ話すようになった。 || Before long, the two of them began to talk little by little.
+彼女は病院で働く研修医で、夜勤明けの帰り道だということがわかった。 || He learned that she was a resident doctor working at a hospital, on her way home after the night shift.
+「鮭のおにぎりは、子どものころ母がいつも作ってくれたんです。」 || "My mother always used to make salmon rice balls for me when I was a child."
+「これを食べると、もう少し頑張れる気がして。」 || "When I eat this, I feel like I can hang in there a little longer."
+春になって、健太はアルバイトを辞めることになった。 || When spring came, it was decided that Kenta would quit his part-time job.
+最後の夜、二時半になっても、女性は来なかった。 || On the last night, even at two thirty, the woman didn't come.
+がっかりしてレジの下を見ると、そこには見覚えのない封筒が置いてあった。 || Disappointed, he looked under the register, and there was an envelope he didn't recognize.
+中には手作りのおにぎりと、一言だけのメモが入っていた。「今度は私の番です。」 || Inside was a homemade rice ball and a note with just one line: "Now it's my turn."
+? 女性はいつも何を買いましたか。 | 鮭のおにぎり | コーヒー | パン | 0
+? 女性の仕事は何でしたか。 | 研修医 | 会社員 | 学生 | 0
+? 最後の夜、封筒の中には何がありましたか。 | 手作りのおにぎりとメモ | お金 | 写真 | 0
+
+@ ja5 | 雪女 | The Snow Woman | Folktale | snow
+昔、ある村に、茂作と巳之吉という二人の木こりが住んでいた。 || Long ago, in a certain village, there lived two woodcutters named Mosaku and Minokichi.
+ある冬の日、二人は山の帰りにひどい吹雪にあい、川辺の小屋に逃げ込んだ。 || One winter day, on their way back from the mountain, the two were caught in a terrible blizzard and took refuge in a hut by the river.
+夜中、巳之吉は顔に冷たいものを感じて目を覚ました。 || In the middle of the night, Minokichi woke up feeling something cold on his face.
+戸が開いていて、白い着物を着た美しい女が立っていた。 || The door was open, and a beautiful woman in a white kimono was standing there.
+女が茂作に白い息を吹きかけると、茂作はそのまま凍ってしまった。 || When the woman blew her white breath on Mosaku, he froze just like that.
+次に女は巳之吉の上にかがみこんだが、しばらく見つめてから言った。 || Next the woman bent over Minokichi, but after gazing at him for a while, she said:
+「お前はまだ若い。だから助けてやろう。」 || "You are still young. So I will spare you."
+「ただし、今夜のことを誰かに話したら、その時はお前の命はない。」 || "However, if you tell anyone about tonight, at that moment your life will be over."
+翌年の冬、巳之吉はお雪という色の白い娘と出会った。 || The next winter, Minokichi met a fair-skinned young woman named Oyuki.
+二人はやがて結婚し、十人の子どもに恵まれた。 || The two eventually married and were blessed with ten children.
+不思議なことに、お雪は何年たっても少しも年をとらなかった。 || Strangely, no matter how many years passed, Oyuki didn't age at all.
+ある晩、行灯の明かりで縫い物をするお雪を見ているうちに、巳之吉はあの夜のことを思い出した。 || One evening, while watching Oyuki sewing by the light of a paper lantern, Minokichi remembered that night.
+「お前を見ていると、昔会った不思議な女を思い出すよ。」 || "When I look at you, I remember a mysterious woman I met long ago."
+そして、吹雪の夜のことをすべて話してしまった。 || And he ended up telling her everything about the night of the blizzard.
+お雪は縫い物を置き、静かに立ち上がった。 || Oyuki put down her sewing and quietly stood up.
+「それは私でした。話したら命はないと言ったはずです。」 || "That was me. I told you that if you spoke of it, your life would be over."
+「でも、子どもたちのことを思うと、あなたを殺すことはできません。」 || "But when I think of the children, I cannot kill you."
+「どうか子どもたちを大切にしてください。」 || "Please take good care of the children."
+そう言うと、お雪の姿は白い霧になり、窓から消えていった。 || With those words, Oyuki's form turned into white mist and vanished through the window.
+それ以来、雪の夜になると、巳之吉は窓を少しだけ開けておくのだという。 || They say that ever since, on snowy nights, Minokichi leaves the window open just a little.
+? 吹雪の夜、茂作はどうなりましたか。 | 凍ってしまった | 逃げた | 結婚した | 0
+? お雪の不思議なところは何ですか。 | 年をとらない | 子どもがいない | 話さない | 0
+? 巳之吉は雪の夜に何をしますか。 | 窓を少し開けておく | 山へ行く | 手紙を書く | 0
+
+@ ja6 | 祖母のレシピ帳 | Grandmother's Recipe Notebook | Family | kitchen
+祖母が亡くなって一か月後、遺品を整理していた私は、一冊の古いノートを見つけた。 || A month after my grandmother died, while sorting through her belongings, I found an old notebook.
+表紙には、祖母の丁寧な字で「レシピ帳」と書いてある。 || On the cover, "Recipe Notebook" was written in my grandmother's neat handwriting.
+中を開くと、肉じゃがや筑前煮など、子どものころによく食べた料理が並んでいた。 || When I opened it, there was a row of dishes I often ate as a child, like nikujaga and chikuzen-ni.
+懐かしさのあまり、その晩さっそく肉じゃがを作ってみることにした。 || Overwhelmed with nostalgia, I decided to try making nikujaga that very evening.
+ところが、レシピ通りに作ったにもかかわらず、何かが違う。 || However, even though I made it exactly according to the recipe, something was different.
+まずいわけではないが、祖母の味にはどうしても届かないのだ。 || It's not that it tasted bad, but it just couldn't reach my grandmother's flavor.
+よく見ると、どのレシピの最後にも同じ一行が書かれていた。 || Looking closely, the same line was written at the end of every recipe.
+「最後に、ひとつまみの〇〇。」 || "Finally, a pinch of ○○."
+肝心の材料の名前が、丸で隠されている。 || The name of the crucial ingredient is hidden by circles.
+塩だろうか。砂糖だろうか。それとも、隠し味の醤油だろうか。 || Is it salt? Sugar? Or perhaps soy sauce as a secret ingredient?
+私は一週間、毎晩いろいろ試してみたが、答えは見つからなかった。 || I tried various things every night for a week, but couldn't find the answer.
+週末、母にその話をすると、母は懐かしそうに笑った。 || On the weekend, when I told my mother about it, she laughed fondly.
+「お母さん、私が子どものころも同じことを言っていたわ。」 || "Mother said the same thing when I was a child too."
+母によると、祖母は料理をするとき、いつも鼻歌を歌っていたそうだ。 || According to my mother, my grandmother always hummed while she cooked.
+そして、家族の誰かが台所をのぞくと、必ず味見をさせてくれた。 || And whenever someone in the family peeked into the kitchen, she always let them taste.
+「おいしい?」と聞いて、相手が笑うまで味を直したのだという。 || She would ask, "Is it good?" and adjust the flavor until the other person smiled.
+その夜、私は母を台所に呼んで、一緒に肉じゃがを作った。 || That night, I called my mother into the kitchen and we made nikujaga together.
+味見をした母が「おいしい」と笑ったとき、ようやく分かった気がした。 || When my mother tasted it and smiled, saying "It's delicious," I felt I finally understood.
+私はレシピ帳を開き、丸の横に小さな字で書き足した。 || I opened the recipe notebook and added in small letters next to the circles:
+「ひとつまみの、誰かと食べる時間。」 || "A pinch of time spent eating with someone."
+? 主人公は何を見つけましたか。 | 祖母のレシピ帳 | 古い写真 | 手紙 | 0
+? 祖母は料理するとき何をしていましたか。 | 鼻歌を歌っていた | テレビを見ていた | 本を読んでいた | 0
+? 「〇〇」の答えは何だと思いましたか。 | 誰かと食べる時間 | 塩 | 醤油 | 0
+
+@ ja7 | 鶴の恩返し | The Crane's Gratitude | Folktale | crane
+昔、雪深い山の村に、貧しいけれど心の優しい若者が住んでいた。 || Long ago, in a snowy mountain village, there lived a young man who was poor but kind-hearted.
+ある冬の朝、彼は罠にかかって苦しんでいる一羽の鶴を見つけた。 || One winter morning, he found a crane caught in a trap and suffering.
+若者はかわいそうに思い、そっと罠を外して逃がしてやった。 || Feeling sorry for it, the young man gently removed the trap and set it free.
+その夜、激しい雪の中、一人の美しい娘が戸をたたいた。 || That night, in heavy snow, a beautiful young woman knocked on his door.
+「道に迷ってしまいました。一晩だけ泊めていただけませんか。」 || "I have lost my way. Could you let me stay for just one night?"
+娘は次の日も、その次の日も帰らず、やがて二人は夫婦になった。 || She didn't leave the next day or the day after, and before long the two became husband and wife.
+ある日、娘は言った。「機を織りたいので、部屋を貸してください。」 || One day, she said, "I'd like to weave cloth, so please lend me a room."
+「ただし、私が織っている間は、決して中をのぞかないでください。」 || "However, while I am weaving, please never look inside."
+三日後、娘はこの世のものとは思えないほど美しい布を持って出てきた。 || Three days later, she came out with cloth so beautiful it seemed not of this world.
+町で売ると、布は驚くほど高い値段で売れた。 || When he sold it in town, the cloth sold for a surprisingly high price.
+若者は喜んだが、娘は前よりやせて、疲れているように見えた。 || The young man was delighted, but she looked thinner and more tired than before.
+もう一枚織ってほしいと頼まれ、娘は再び部屋にこもった。 || Asked to weave one more piece, she shut herself in the room again.
+若者はどうしても気になって、約束を破り、戸のすき間からのぞいてしまった。 || Unable to resist his curiosity, the young man broke his promise and peeked through the gap in the door.
+そこにいたのは、自分の羽を抜いて布を織る一羽の鶴だった。 || What was there was a crane, pulling out its own feathers to weave the cloth.
+鶴は若者に気づくと、悲しそうに娘の姿に戻った。 || When the crane noticed him, it sadly returned to the form of the young woman.
+「私はあの日助けていただいた鶴です。姿を見られた以上、ここにはいられません。」 || "I am the crane you saved that day. Now that you have seen my true form, I cannot stay here."
+娘は最後の布を若者に渡すと、鶴になって空へ飛び立った。 || She handed him the last cloth, became a crane, and flew off into the sky.
+若者はその布を一生売らずに、大切に持っていたという。 || It is said that the young man never sold that cloth and kept it dear all his life.
+? 若者は最初に何をしましたか。 | 罠にかかった鶴を助けた | 布を売った | 町へ行った | 0
+? 娘は何を約束させましたか。 | 織っている間はのぞかない | 布を売らない | 家に帰らない | 0
+? 娘の正体は何でしたか。 | 鶴 | 雪女 | 狐 | 0
+
+@ ja8 | 最後の配達 | The Last Delivery | Slice of life | mail
+山あいの小さな村で、郵便配達の田中さんは四十年間、毎日手紙を届けてきた。 || In a small village among the mountains, Mr. Tanaka the mail carrier had delivered letters every day for forty years.
+雨の日も雪の日も、赤いバイクで同じ坂道を上ってきたのだ。 || Rain or snow, he had ridden up the same hilly road on his red motorbike.
+明日でついに定年を迎える。 || Tomorrow, he would finally reach retirement age.
+最後の配達の日、田中さんはいつもより少し早く家を出た。 || On the day of his last delivery, Mr. Tanaka left home a little earlier than usual.
+ところが、その日のかばんの中身はいつもとまったく違っていた。 || However, the contents of his bag that day were completely different from usual.
+手紙のあて先が、すべて「田中様」になっていたのである。 || Every letter was addressed to "Mr. Tanaka."
+不思議に思いながら、最初の家に着くと、おばあさんが玄関で待っていた。 || Puzzled, he arrived at the first house, where an old woman was waiting at the entrance.
+「田中さん、手紙は自分で受け取ってくださいね。」 || "Mr. Tanaka, please receive the letter yourself."
+家に入ると、テーブルの上にお茶とまんじゅうが用意されていた。 || When he went inside, tea and sweet buns had been prepared on the table.
+手紙には、四十年前に孫の誕生を知らせる手紙を届けてもらった時のことが書かれていた。 || The letter described the time, forty years earlier, when he had delivered the letter announcing her grandchild's birth.
+次の家でも、その次の家でも、同じようなことが起こった。 || At the next house, and the one after that, the same kind of thing happened.
+合格通知、入院中の励まし、遠くに住む息子からの便り。 || Exam acceptance letters, encouragement during a hospital stay, news from a son living far away.
+村の人々は、田中さんが運んできた大切な瞬間を一つ一つ覚えていたのだ。 || The villagers remembered, one by one, the precious moments Mr. Tanaka had carried to them.
+すべての家を回り終えたのは、日が暮れてからだった。 || It was after sunset by the time he had finished going around to every house.
+最後に郵便局に戻ると、局長が一通の手紙を差し出した。 || When he finally returned to the post office, the postmaster held out a letter.
+差出人は、村の小学生全員だった。 || The senders were all the elementary school children in the village.
+「田中さん、今度は私たちが手紙を届けに行きます。お元気で。」 || "Mr. Tanaka, now it's our turn to come and deliver letters to you. Take care."
+田中さんは赤いバイクの横で、しばらく顔を上げることができなかった。 || Next to his red motorbike, Mr. Tanaka couldn't lift his face for a while.
+? 田中さんは何年間配達をしてきましたか。 | 四十年間 | 十年間 | 二十年間 | 0
+? 最後の日の手紙は誰あてでしたか。 | 田中さん | 村の小学生 | 局長 | 0
+? 最後の手紙の差出人は誰でしたか。 | 村の小学生全員 | 田中さんの孫 | おばあさん | 0
+
+@ ja9 | 止まった時計 | The Stopped Clocks | Mystery | clock
+商店街の奥に、古い時計屋がある。 || At the far end of the shopping street, there is an old clock shop.
+店の中には数えきれないほどの時計が並んでいるが、なぜかすべて三時十五分で止まっている。 || Countless clocks line the shop, but for some reason they have all stopped at 3:15.
+近所の子どもたちは「お化け時計屋」と呼んで、近づこうとしなかった。 || The neighborhood children called it "the haunted clock shop" and wouldn't go near it.
+高校生の陽介は、祖父の形見の腕時計を直してもらうため、その店を訪れた。 || Yosuke, a high school student, visited the shop to have his late grandfather's wristwatch repaired.
+店主は白いひげの老人で、陽介の時計を手に取ると、しばらく黙っていた。 || The owner was an old man with a white beard. When he picked up Yosuke's watch, he was silent for a while.
+「この時計は、私が五十年前に作ったものです。」 || "I made this watch fifty years ago."
+陽介は驚いた。祖父はそんなことを一度も話さなかった。 || Yosuke was surprised. His grandfather had never once mentioned it.
+店主によると、二人は若いころ、同じ師匠のもとで時計作りを学んだ親友だったという。 || According to the owner, the two had been best friends who learned watchmaking under the same master when they were young.
+ところが、ささいなことでけんかをして以来、一度も会っていなかった。 || However, since a trivial argument, they had never met again.
+「けんかをしたのが、ちょうど三時十五分でした。」 || "The argument happened at exactly 3:15."
+「謝ろうと思いながら、時間だけが過ぎてしまいました。」 || "I kept meaning to apologize, but only time went by."
+店主は、謝るまで自分の時間は進まない気がして、店の時計を止めたのだった。 || Feeling that his own time wouldn't move forward until he apologized, the owner had stopped the clocks in his shop.
+陽介は、祖父が亡くなる前に言った言葉を思い出した。 || Yosuke remembered the words his grandfather said before he died.
+「この時計をくれた友達に、ありがとうと伝えてくれ。」 || "Tell the friend who gave me this watch thank you."
+陽介がその言葉を伝えると、店主の目から涙がこぼれた。 || When Yosuke passed on those words, tears spilled from the owner's eyes.
+店主は黙って立ち上がり、店じゅうの時計のねじを一つずつ巻き始めた。 || The owner silently stood up and began winding every clock in the shop, one by one.
+やがて、何百もの時計が一斉に時を刻み始めた。 || Soon, hundreds of clocks began ticking all at once.
+その音は、まるで五十年分の拍手のように聞こえた。 || The sound was like fifty years' worth of applause.
+? 店の時計はなぜ止まっていましたか。 | 店主が友達に謝れなかったから | 電池がなかったから | 壊れていたから | 0
+? 陽介の腕時計は誰が作りましたか。 | 店主 | 祖父 | 師匠 | 0
+? 最後に店主は何をしましたか。 | 時計のねじを巻いた | 店を閉めた | 陽介に時計をあげた | 0
+
+@ ja10 | ロボットと俳句 | The Robot and the Haiku | Sci-fi | robot
+ある介護施設に、新しく案内用のロボットがやって来た。 || A new guide robot arrived at a care home.
+名前はハルといい、入居者の薬の時間を知らせたり、天気を伝えたりするのが仕事だった。 || Its name was Haru, and its job was to remind residents of their medicine times and tell them the weather.
+入居者の中に、元国語教師の松本さんという気難しいおじいさんがいた。 || Among the residents was Mr. Matsumoto, a grumpy old man who used to be a Japanese teacher.
+松本さんはロボットが大嫌いで、ハルが話しかけても返事をしなかった。 || Mr. Matsumoto hated robots and didn't respond when Haru spoke to him.
+ある朝、ハルは松本さんのノートに短い詩がたくさん書かれているのに気づいた。 || One morning, Haru noticed that many short poems were written in Mr. Matsumoto's notebook.
+「それは何ですか。」と聞くと、松本さんは面倒くさそうに答えた。 || When Haru asked, "What is that?", Mr. Matsumoto answered, looking bothered.
+「俳句だ。五・七・五で季節を詠む。機械には分からんよ。」 || "Haiku. You capture a season in five-seven-five. A machine wouldn't understand."
+その日から、ハルは毎日一句ずつ俳句を作って、松本さんに見せるようになった。 || From that day, Haru began writing one haiku a day and showing it to Mr. Matsumoto.
+最初の句は、季語もなく、ただ天気予報を並べただけだった。 || The first poem had no season word; it just listed the weather forecast.
+松本さんは鼻で笑ったが、赤ペンで直して返した。 || Mr. Matsumoto snorted, but he corrected it with a red pen and handed it back.
+それから毎朝、二人の間で俳句のやり取りが続いた。 || After that, every morning, the two exchanged haiku.
+ひと月が過ぎるころには、松本さんはハルを待つようになっていた。 || By the time a month had passed, Mr. Matsumoto had come to wait for Haru.
+ある日、松本さんが体調を崩して寝込んでしまった。 || One day, Mr. Matsumoto fell ill and was confined to bed.
+ハルはいつものように、ベッドのそばで一句を読み上げた。 || As always, Haru read a haiku aloud at his bedside.
+「窓あけて　君のいない日　風の音」 || "Opening the window / on a day without you / the sound of the wind"
+松本さんはしばらく目を閉じていたが、やがて小さく笑った。 || Mr. Matsumoto kept his eyes closed for a while, but eventually smiled faintly.
+「季語がないな。でも、いい句だ。」 || "There's no season word. But it's a good poem."
+一週間後、元気になった松本さんは、施設の俳句クラブを作り、初代顧問にハルを選んだ。 || A week later, Mr. Matsumoto, recovered, started a haiku club at the home and chose Haru as its first advisor.
+? ハルの仕事は何でしたか。 | 薬の時間や天気を知らせること | 料理を作ること | 掃除をすること | 0
+? 松本さんは昔何をしていましたか。 | 国語の教師 | 医者 | ロボットの技術者 | 0
+? 最後に松本さんは何を作りましたか。 | 俳句クラブ | ロボット | 新しい施設 | 0
