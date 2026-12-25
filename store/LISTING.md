@@ -1,7 +1,7 @@
 # Storyleaf: Google Play listing kit
 
 ## App details
-- **App name** (30 chars max): Storyleaf: Read in 4 Languages
+- **App name** (30 chars max): Storyleaf: Learn by Reading
 - **Package name:** com.simplifiedmachine.storyleaf
 - **Category:** Education
 - **Tags:** Language learning, Reading
@@ -10,7 +10,7 @@
 - **Target audience:** 18 and over (this keeps the app out of the Families program requirements)
 
 ## Short description (80 chars max)
-Graded stories in Spanish, Chinese, Japanese and Korean. Tap any word. Offline.
+Graded stories with tap-any-word help and natural audio. Works offline.
 
 ## Full description (4,000 chars max)
 Learn a language the way readers do: with stories you actually want to finish.
