@@ -31,3 +31,6 @@ Bump `versionCode`/`versionName` in `app.json`, add a `CHANGELOG.md` entry, buil
 
 ## Credits
 Voices: Supertonic 3 by Supertone (OpenRAIL-M), Kokoro-82M (Apache 2.0), run with sherpa-onnx. Folk tales and classics are retold from public-domain sources.
+
+## Downloads
+The latest signed APK is in `dist/` (e.g. `dist/storyleaf-1.0.apk`). Open it on an Android phone to install.
